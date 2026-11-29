@@ -29,7 +29,8 @@ function blk(rm: RecordMap, id: string): Block | undefined {
 
 const root = resolve(import.meta.dirname, "..");
 const config = JSON.parse(readFileSync(resolve(root, "quiz.config.json"), "utf8"));
-type Source = { url?: string; pdf?: string; title?: string; id?: string; chapter?: string; chapterLevel?: number };
+/** `chapters` (PDF only): split the PDF into topic chapters by page ranges, e.g. [{ "title": "Hormony", "pages": "17-21" }]. */
+type Source = { url?: string; pdf?: string; title?: string; id?: string; chapter?: string; chapterLevel?: number; chapters?: { title: string; pages: string }[] };
 /** `sources` entries are URLs or { url, title?, id? }. `title` replaces the page title (used as the
  *  fallback book title) and `id` names the output file; both are needed when two pages share a title. */
 const sources: Source[] = (config.sources ?? (config.notionUrl ? [config.notionUrl] : [])).map((x: string | Source) => (typeof x === "string" ? { url: x } : x));
@@ -286,14 +287,21 @@ mkdirSync(resolve(root, "source"), { recursive: true });
  */
 function renderPdf(src: Source): string {
   if (!existsSync(src.pdf!)) throw new Error(`PDF not found: ${src.pdf}`);
-  const text = execFileSync("pdftotext", ["-layout", src.pdf!, "-"], { encoding: "utf8", maxBuffer: 64 * 1024 * 1024 })
-    .replace(/\f/g, "\n\n")
-    .split("\n")
-    .map((l) => l.replace(/\s+$/, "").replace(/^(\s*)#/, "$1\\#"))
-    .join("\n")
-    .replace(/\n{3,}/g, "\n\n")
-    .trim();
-  return `# ${src.title}\n\n## ${src.chapter ?? "slajdy"}\n\n${text}\n`;
+  const pdfText = (pages?: string) => {
+    const [first, last] = (pages ?? "").split(/[-–]/).map(Number);
+    const range = pages ? ["-f", String(first), "-l", String(last || first)] : [];
+    return execFileSync("pdftotext", ["-layout", ...range, src.pdf!, "-"], { encoding: "utf8", maxBuffer: 64 * 1024 * 1024 })
+      .replace(/\f/g, "\n\n")
+      .split("\n")
+      .map((l) => l.replace(/\s+$/, "").replace(/^(\s*)#/, "$1\\#"))
+      .join("\n")
+      .replace(/\n{3,}/g, "\n\n")
+      .trim();
+  };
+  // topic chapters by page range: every h2 is a chapter (the splitter reads the directive)
+  if (src.chapters?.length)
+    return `# ${src.title}\n\n<!-- chapters: h2 -->\n\n${src.chapters.map((c) => `## ${c.title}\n\n${pdfText(c.pages)}\n`).join("\n")}`;
+  return `# ${src.title}\n\n## ${src.chapter ?? "slajdy"}\n\n${pdfText()}\n`;
 }
 
 /** Google Slides shared "anyone with the link": download the deck as PDF (no auth) to a temp file. */
@@ -312,6 +320,14 @@ for (const src of sources) {
   const slides = src.url && /docs\.google\.com\/presentation\//.test(src.url);
   if (src.pdf || slides) {
     if (!src.id || !src.title) throw new Error("PDF and Google Slides sources need `id` and `title`");
+    if (src.pdf && !existsSync(src.pdf)) {
+      // the PDF was moved or deleted: keep the text extracted earlier instead of failing the whole run
+      if (existsSync(resolve(root, `source/${src.id}.md`))) {
+        console.warn(`WARN PDF not found, keeping source/${src.id}.md: ${src.pdf}`);
+        continue;
+      }
+      throw new Error(`PDF not found: ${src.pdf}`);
+    }
     const md = renderPdf(slides ? { ...src, pdf: await downloadSlides(src.url!) } : src);
     const dest = resolve(root, `source/${src.id}.md`);
     writeFileSync(dest, md);

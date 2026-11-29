@@ -1,0 +1,815 @@
+{
+  "bookId": "fiszki-profesora",
+  "bookTitle": "Fiszki Profesora",
+  "chapterId": "organizacja-ciala-neuron-i-synapsy",
+  "chapterTitle": "Organizacja ciała, neuron i synapsy",
+  "sourceHash": "42cbd66736ded3cd94f4ef58f4e01a9d2c81d644",
+  "questions": [
+    {
+      "id": "fiszki-profesora-organizacja-ciala-neuron-i-synapsy-01",
+      "bookId": "fiszki-profesora",
+      "chapterId": "organizacja-ciala-neuron-i-synapsy",
+      "stems": [
+        "Jaka jest kolejność poziomów hierarchicznej organizacji ludzkiego ciała, od najniższego?"
+      ],
+      "correct": [
+        "chemiczny → komórkowy → tkankowy → narządowy → układowy"
+      ],
+      "distractors": [
+        "komórkowy → chemiczny → tkankowy → układowy → narządowy",
+        "chemiczny → tkankowy → komórkowy → narządowy → układowy",
+        "komórkowy → tkankowy → chemiczny → narządowy → układowy",
+        "chemiczny → komórkowy → narządowy → tkankowy → układowy",
+        "tkankowy → komórkowy → chemiczny → układowy → narządowy",
+        "komórkowy → narządowy → tkankowy → układowy → chemiczny"
+      ],
+      "explanation": "Od cząsteczek (chemiczny), przez komórki i tkanki (komórki o wspólnej funkcji), narządy (tkanki działające razem, np. żołądek) po układy (grupy narządów, np. układ krwionośny).",
+      "sourceExcerpt": "HIERARCHICZNA ORGANIZACJA LUDZKIEGO CIAŁA: a.) chemiczna, b.) komórkowa, c.) tkankowy poziom, d.) narządowy poziom (tkanki działające razem np. żołądek), e.) układowy poziom.",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-organizacja-ciala-neuron-i-synapsy-02",
+      "bookId": "fiszki-profesora",
+      "chapterId": "organizacja-ciala-neuron-i-synapsy",
+      "stems": [
+        "Tkanki działające razem, np. żołądek, to poziom organizacji:"
+      ],
+      "correct": [
+        "narządowy"
+      ],
+      "distractors": [
+        "tkankowy",
+        "układowy",
+        "komórkowy",
+        "chemiczny",
+        "molekularny",
+        "ogólnoustrojowy"
+      ],
+      "explanation": "Narząd to kilka tkanek działających razem (żołądek). Grupa narządów o wspólnej funkcji to już poziom układowy.",
+      "sourceExcerpt": "d.) NARZĄDOWY Poziom Org. (tkanki działające razem np. żołądek)",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-organizacja-ciala-neuron-i-synapsy-03",
+      "bookId": "fiszki-profesora",
+      "chapterId": "organizacja-ciala-neuron-i-synapsy",
+      "stems": [
+        "Jakie trzy rodzaje łączności zapewniają integrację strukturalną i funkcjonalną organizmu?"
+      ],
+      "correct": [
+        "mechaniczna, chemiczna i nerwowa"
+      ],
+      "distractors": [
+        "mechaniczna, hormonalna i odpornościowa",
+        "chemiczna, elektryczna i genetyczna",
+        "nerwowa, mięśniowa i krwionośna",
+        "mechaniczna, cieplna i nerwowa",
+        "chemiczna, nerwowa i świadomościowa",
+        "elektryczna, mechaniczna i oddechowa"
+      ],
+      "explanation": "Mechaniczna – układ kostno-mięśniowy; chemiczna – krążenie krwi; nerwowa – układ nerwowy, który integruje wszystkie szczeble nadrzędnie.",
+      "sourceExcerpt": "3 rodzaje łączności: 1.) MECHANICZNEJ (układ kostno-mięśniowy); 2.) CHEMICZNEJ (krążenie krwi); 3.) NERWOWEJ (ukł. nerw. integruje w sposób nadrzędny wszystkie szczeble organizacji).",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-organizacja-ciala-neuron-i-synapsy-04",
+      "bookId": "fiszki-profesora",
+      "chapterId": "organizacja-ciala-neuron-i-synapsy",
+      "stems": [
+        "Która łączność integruje w sposób nadrzędny wszystkie szczeble organizacji organizmu?"
+      ],
+      "correct": [
+        "nerwowa"
+      ],
+      "distractors": [
+        "chemiczna",
+        "mechaniczna",
+        "hormonalna",
+        "krwionośna",
+        "limfatyczna",
+        "kostno-mięśniowa"
+      ],
+      "explanation": "Łączność nerwowa integruje nadrzędnie wszystkie poziomy – od molekularnego po ogólnoustrojowy.",
+      "sourceExcerpt": "NERWOWEJ (ukł. nerw. - integruje w sposób nadrzędny wszystkie szczeble organizacji fizjolog.)",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-organizacja-ciala-neuron-i-synapsy-05",
+      "bookId": "fiszki-profesora",
+      "chapterId": "organizacja-ciala-neuron-i-synapsy",
+      "stems": [
+        "Homeostaza to:"
+      ],
+      "correct": [
+        "regulowanie przepływów substancji i energii dla stałości warunków wewnętrznych"
+      ],
+      "distractors": [
+        "stały przepływ informacji genetycznej między pokoleniami komórek",
+        "rozkład składników pokarmowych na zapas energii dla komórek",
+        "budowanie struktur organizmu z dostarczanego pokarmu",
+        "dostosowanie zachowania do zmian środowiska zewnętrznego",
+        "wzmacnianie odchyleń od stanu wyjściowego przez sprzężenie",
+        "cykliczne zmiany parametrów niezależne od środowiska"
+      ],
+      "explanation": "Homeostaza (pojęcie Cannona) to utrzymywanie stabilnych warunków wewnętrznych przez regulację przepływu substancji i energii.",
+      "sourceExcerpt": "HOMEOSTAZA - regulowanie przepływów substancji i energii w celu zapewnienia stabilności warunków wewnętrznych /W. Cannon/",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-organizacja-ciala-neuron-i-synapsy-06",
+      "bookId": "fiszki-profesora",
+      "chapterId": "organizacja-ciala-neuron-i-synapsy",
+      "stems": [
+        "Procesy, w których składniki pokarmowe są rozkładane i stanowią zapas energetyczny dla komórek, to procesy:"
+      ],
+      "correct": [
+        "kataboliczne"
+      ],
+      "distractors": [
+        "anaboliczne",
+        "homeostatyczne",
+        "autonomiczne",
+        "humoralne",
+        "glikolityczne wyłącznie",
+        "regulacyjne"
+      ],
+      "explanation": "Metabolizm dzieli się na kataboliczny (rozkład → energia) i anaboliczny (budowanie organizmu, wzrost, doskonalenie struktur).",
+      "sourceExcerpt": "KATABOLICZNE (dostarczane skład. pokarmowe są rozkładane i stanowią tylko energetyczny zapas dla komórek) i ANABOLICZNE (pokarm zużywany jest do budowania organizmu)",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-organizacja-ciala-neuron-i-synapsy-07",
+      "bookId": "fiszki-profesora",
+      "chapterId": "organizacja-ciala-neuron-i-synapsy",
+      "stems": [
+        "Przejście trypsynogenu w trypsynę i uczenie się nawyków to przykłady:"
+      ],
+      "correct": [
+        "sprzężenia zwrotnego dodatniego"
+      ],
+      "distractors": [
+        "sprzężenia zwrotnego ujemnego",
+        "homeostazy termicznej",
+        "regulacji przez glukozę i insulinę",
+        "hipertrofii kompensacyjnej",
+        "zaniku wyrównawczego",
+        "zjawiska odbicia"
+      ],
+      "explanation": "Sprzężenie dodatnie wzmacnia zmianę (proces się „nakręca”); ujemne ją hamuje i przywraca równowagę – np. glukoza–insulina, większość regulacji hormonalnych.",
+      "sourceExcerpt": "SPRZĘŻENIE ZWROTNE UJEMNE (hormony, glukoza-insulina) i SPRZĘŻENIE ZWROTNE DODATNIE (uczenie się nawyków, przejście trypsynogenu w trypsynę)",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-organizacja-ciala-neuron-i-synapsy-08",
+      "bookId": "fiszki-profesora",
+      "chapterId": "organizacja-ciala-neuron-i-synapsy",
+      "stems": [
+        "Regulacja stężenia glukozy przez insulinę to przykład:"
+      ],
+      "correct": [
+        "sprzężenia zwrotnego ujemnego"
+      ],
+      "distractors": [
+        "sprzężenia zwrotnego dodatniego",
+        "łączności mechanicznej",
+        "procesu anabolicznego bez regulacji",
+        "odruchu warunkowego",
+        "zjawiska odbicia",
+        "sumowania przestrzennego"
+      ],
+      "explanation": "Wzrost glukozy → więcej insuliny → glukoza spada: zmiana jest wygaszana, czyli sprzężenie ujemne – podstawowy mechanizm homeostazy.",
+      "sourceExcerpt": "TYPY REGULACJI ZAPEWNIAJĄCE HOMEOSTAZĘ - SPRZĘŻENIE ZWROTNE UJEMNE (hormony, glukoza-insulina)",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-organizacja-ciala-neuron-i-synapsy-09",
+      "bookId": "fiszki-profesora",
+      "chapterId": "organizacja-ciala-neuron-i-synapsy",
+      "stems": [
+        "O czym świadczy cykliczność wielu parametrów fizjologicznych?"
+      ],
+      "correct": [
+        "o wewnętrznym układzie regulującym, niezależnym od środowiska"
+      ],
+      "distractors": [
+        "o tym, że organizm jest układem zamkniętym",
+        "o całkowitej zależności od rytmu dnia i nocy",
+        "o przewadze sprzężeń dodatnich nad ujemnymi",
+        "o braku homeostazy w organizmie",
+        "o dominacji procesów katabolicznych",
+        "o tym, że parametry zmieniają się losowo"
+      ],
+      "explanation": "Skoro parametry zmieniają się rytmicznie także bez zmian otoczenia, organizm ma własny, wewnętrzny układ regulujący.",
+      "sourceExcerpt": "CYKLICZNOŚĆ WIELU PARAMETRÓW FIZJOLOG. świadczy o wewnętrznym układzie regulującym, niezależnym od środowiska.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-organizacja-ciala-neuron-i-synapsy-10",
+      "bookId": "fiszki-profesora",
+      "chapterId": "organizacja-ciala-neuron-i-synapsy",
+      "stems": [
+        "Homologia morfologiczno-fizjologiczna umożliwia:"
+      ],
+      "correct": [
+        "badanie funkcji organizmu człowieka na podstawie badań innych zwierząt"
+      ],
+      "distractors": [
+        "dziedziczenie cech nabytych przez potomstwo",
+        "przeszczepianie narządów między gatunkami bez odrzutu",
+        "porównywanie mózgów ludzi różnych ras",
+        "przewidywanie zachowań na podstawie genotypu",
+        "odróżnianie procesów katabolicznych od anabolicznych",
+        "pomiar odziedziczalności cech u bliźniąt"
+      ],
+      "explanation": "Podobieństwo budowy i funkcji (homologia) pozwala wnioskować o człowieku z badań na zwierzętach.",
+      "sourceExcerpt": "HOMOLOGIA MORFOLOGICZNO-FIZJOLOGICZ. UMOŻLIWIA ANALIZOWANIE FUNKCJI ORGANIZMU LUDZKIEGO NA PODSTAWIE BADAŃ INNYCH ZWIERZĄT.",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-organizacja-ciala-neuron-i-synapsy-11",
+      "bookId": "fiszki-profesora",
+      "chapterId": "organizacja-ciala-neuron-i-synapsy",
+      "stems": [
+        "Powrót potencjału błony do wartości spoczynkowej po depolaryzacji to:"
+      ],
+      "correct": [
+        "repolaryzacja"
+      ],
+      "distractors": [
+        "hiperpolaryzacja",
+        "depolaryzacja",
+        "refrakcja bezwzględna",
+        "sumowanie czasowe",
+        "potencjał progowy",
+        "impuls nerwowy"
+      ],
+      "explanation": "Depolaryzacja = obniżenie potencjału błony; repolaryzacja = powrót do potencjału spoczynkowego (od −60 do −90 mV).",
+      "sourceExcerpt": "OBNIŻENIE POTENCJAŁU BŁONY NAZYWA SIĘ DEPOLARYZACJĄ. POWRÓT DO POTENCJ. SPOCZ. NAZYWAMY REPOLARYZACJĄ",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-organizacja-ciala-neuron-i-synapsy-12",
+      "bookId": "fiszki-profesora",
+      "chapterId": "organizacja-ciala-neuron-i-synapsy",
+      "stems": [
+        "Impuls nerwowy to:"
+      ],
+      "correct": [
+        "przesuwanie się fali depolaryzacji wzdłuż błony"
+      ],
+      "distractors": [
+        "uwolnienie neuroprzekaźnika do szczeliny",
+        "stały potencjał spoczynkowy błony",
+        "praca pompy sodowo-potasowej",
+        "hiperpolaryzacja błony postsynaptycznej",
+        "wzrost wagi synaptycznej",
+        "dyfuzja jonów wapnia do komórki"
+      ],
+      "explanation": "Impuls to fala depolaryzacji wędrująca wzdłuż błony neuronu.",
+      "sourceExcerpt": "PRZESUWANIE SIĘ FALI DEPOLARYZACJI NAZYWAMY IMPULSEM NERWOWYM.",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-organizacja-ciala-neuron-i-synapsy-13",
+      "bookId": "fiszki-profesora",
+      "chapterId": "organizacja-ciala-neuron-i-synapsy",
+      "stems": [
+        "Kiedy powstaje potencjał czynnościowy?"
+      ],
+      "correct": [
+        "gdy błona zdepolaryzuje się do poziomu progowego"
+      ],
+      "distractors": [
+        "gdy błona neuronu silnie się hiperpolaryzuje",
+        "gdy pompa sodowo-potasowa przestaje działać",
+        "przy każdym, nawet najsłabszym bodźcu na błonie",
+        "gdy potencjały postsynaptyczne wzajemnie się znoszą",
+        "gdy kończy się okres refrakcji względnej",
+        "gdy błona staje się nieprzepuszczalna dla sodu"
+      ],
+      "explanation": "Po osiągnięciu potencjału progowego (ok. −55 mV) błona staje się przepuszczalna dla Na⁺ i powstaje iglica – według zasady „wszystko albo nic”.",
+      "sourceExcerpt": "POTENCJAŁ CZYNNOŚCIOWY powstaje wtedy gdy błona neuronu zdepolaryzuje się do poziomu krytycznego (POTENCJAŁ PROGOWY ... -55 mV) i staje się przepuszczalna dla jonów Na. POWSTAJE wg. ZASADY „WSZYSTKO ALBO NIC”",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-organizacja-ciala-neuron-i-synapsy-14",
+      "bookId": "fiszki-profesora",
+      "chapterId": "organizacja-ciala-neuron-i-synapsy",
+      "stems": [
+        "Skoro potencjał czynnościowy działa według zasady „wszystko albo nic”, to o sile bodźca neuron informuje przede wszystkim przez:"
+      ],
+      "correct": [
+        "częstotliwość impulsów (kod częstości)"
+      ],
+      "distractors": [
+        "wysokość (amplitudę) pojedynczego impulsu",
+        "długość trwania pojedynczej iglicy",
+        "kierunek przewodzenia impulsu",
+        "rodzaj uwalnianego neuroprzekaźnika",
+        "grubość otoczki mielinowej",
+        "wartość potencjału spoczynkowego"
+      ],
+      "explanation": "Amplituda iglicy jest zawsze taka sama, więc intensywność bodźca koduje częstość wyładowań (oraz liczba pobudzonych neuronów).",
+      "sourceExcerpt": "Potencjał czynnościowy wg zasady „wszystko albo nic” ... KOD CZĘSTOŚCI !",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-organizacja-ciala-neuron-i-synapsy-15",
+      "bookId": "fiszki-profesora",
+      "chapterId": "organizacja-ciala-neuron-i-synapsy",
+      "stems": [
+        "Otoczkę mielinową w ośrodkowym układzie nerwowym wytwarzają:"
+      ],
+      "correct": [
+        "oligodendrocyty"
+      ],
+      "distractors": [
+        "komórki Schwanna",
+        "astrocyty",
+        "komórki mikrogleju",
+        "neurony piramidowe",
+        "komórki zwojowe",
+        "fibroblasty"
+      ],
+      "explanation": "Mielina: w OUN – oligodendrocyty, w obwodowym układzie – komórki Schwanna.",
+      "sourceExcerpt": "Otoczka mielinowa ... Oligodendrocyty w OUN; Komórki Schwanna w obwodowym UN",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-organizacja-ciala-neuron-i-synapsy-16",
+      "bookId": "fiszki-profesora",
+      "chapterId": "organizacja-ciala-neuron-i-synapsy",
+      "stems": [
+        "Stwardnienie rozsiane to przykład choroby:"
+      ],
+      "correct": [
+        "demielinizacyjnej"
+      ],
+      "distractors": [
+        "dopaminergicznej",
+        "autoimmunologicznej mięśni",
+        "zwojów podstawy",
+        "móżdżkowej wrodzonej",
+        "chromosomowej",
+        "receptorów bólu"
+      ],
+      "explanation": "W chorobach demielinizacyjnych niszczona jest otoczka mielinowa, co spowalnia i zaburza przewodzenie (drżenie, niedowłady, skandowana mowa).",
+      "sourceExcerpt": "Choroby demielinizacyjne – stwardnienie rozsiane ... objawy: drżenie, kurczowe niedowłady, skandowana mowa",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-organizacja-ciala-neuron-i-synapsy-17",
+      "bookId": "fiszki-profesora",
+      "chapterId": "organizacja-ciala-neuron-i-synapsy",
+      "stems": [
+        "Refrakcja względna to okres, w którym:"
+      ],
+      "correct": [
+        "neuron można pobudzić, ale bodziec musi być silniejszy"
+      ],
+      "distractors": [
+        "neuronu nie da się pobudzić żadnym bodźcem",
+        "neuron jest w spoczynku i pobudza się najłatwiej",
+        "trwa potencjał iglicowy",
+        "błona jest zdepolaryzowana do zera",
+        "działa wyłącznie pompa sodowo-potasowa",
+        "impuls cofa się do ciała komórki"
+      ],
+      "explanation": "Refrakcja bezwzględna (w czasie iglicy, ok. 1 ms) – brak pobudliwości; względna – pobudzenie możliwe, ale silniejszym bodźcem.",
+      "sourceExcerpt": "Refrakcja względna – gdy można pobudzić komórkę nerwową, ale siła bodźca musi być większa",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-organizacja-ciala-neuron-i-synapsy-18",
+      "bookId": "fiszki-profesora",
+      "chapterId": "organizacja-ciala-neuron-i-synapsy",
+      "stems": [
+        "Przewodzenie ortodromowe to przewodzenie impulsu:"
+      ],
+      "correct": [
+        "od ciała komórki do zakończeń aksonu"
+      ],
+      "distractors": [
+        "od zakończeń aksonu do ciała komórki",
+        "w obu kierunkach jednocześnie",
+        "skokowo między przewężeniami",
+        "wyłącznie w dendrytach",
+        "przez synapsę elektryczną",
+        "od receptora do mózgu"
+      ],
+      "explanation": "Ortodromowe = fizjologiczny kierunek (ciało → zakończenia aksonu); antydromowe = odwrotny, do ciała komórki.",
+      "sourceExcerpt": "ORTODROMOWE - od ciała komórki do zakończeń aksonu; ANTYORTODROMOWE - impuls przewodzony jest do ciała k.",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-organizacja-ciala-neuron-i-synapsy-19",
+      "bookId": "fiszki-profesora",
+      "chapterId": "organizacja-ciala-neuron-i-synapsy",
+      "stems": [
+        "W jaki sposób impuls przewodzony jest we włóknach rdzennych (z mieliną)?"
+      ],
+      "correct": [
+        "skokowo"
+      ],
+      "distractors": [
+        "ciągle",
+        "wstecznie",
+        "dyfuzyjnie",
+        "chemicznie",
+        "falowo",
+        "losowo"
+      ],
+      "explanation": "We włóknach bezrdzennych przewodzenie jest ciągłe, w rdzennych – skokowe (szybsze).",
+      "sourceExcerpt": "PRZEWODZENIE IMPULSÓW we WŁÓKNACH BEZRDZENNYCH (sposób ciągły) i RDZENNYCH (skokowo)",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-organizacja-ciala-neuron-i-synapsy-20",
+      "bookId": "fiszki-profesora",
+      "chapterId": "organizacja-ciala-neuron-i-synapsy",
+      "stems": [
+        "W synapsach aferentnych zachodzi przede wszystkim:"
+      ],
+      "correct": [
+        "konwergencja informacji"
+      ],
+      "distractors": [
+        "dywergencja informacji",
+        "demielinizacja włókien",
+        "przewodzenie antydromowe",
+        "synteza neuroprzekaźników",
+        "sumowanie wyłącznie czasowe",
+        "hamowanie zwrotne całej sieci"
+      ],
+      "explanation": "Synapsy aferentne – zbieżność (konwergencja) informacji z wielu źródeł; eferentne – rozbieżność (dywergencja) na wiele celów.",
+      "sourceExcerpt": "SYNAPSY AFERENTNE - tu konwergencja informacji; SYNAPSY EFERENTNE - tu dywergencja informacji",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-organizacja-ciala-neuron-i-synapsy-21",
+      "bookId": "fiszki-profesora",
+      "chapterId": "organizacja-ciala-neuron-i-synapsy",
+      "stems": [
+        "Czym potencjały postsynaptyczne różnią się od potencjału czynnościowego?"
+      ],
+      "correct": [
+        "sumują się przestrzennie i czasowo; bywają hamujące"
+      ],
+      "distractors": [
+        "działają wyłącznie według zasady „wszystko albo nic”",
+        "zawsze mają tę samą amplitudę i zawsze pobudzają",
+        "powstają tylko w aksonie i nigdy się nie sumują",
+        "przewodzą się skokowo między przewężeniami Ranviera",
+        "powstają zupełnie bez udziału neuroprzekaźników",
+        "są zawsze hiperpolaryzujące, nigdy pobudzające"
+      ],
+      "explanation": "PSP są stopniowane: sumują się w przestrzeni i czasie, mogą pobudzać lub hamować (hiperpolaryzacja) – inaczej niż potencjał czynnościowy.",
+      "sourceExcerpt": "POTENCJAŁY POSTSYNAPTYCZNE SUMUJĄ SIĘ PRZESTRZENNIE i CZASOWO (inaczej niż pot. czynn.) - mogą być pobudzające lub hamujące (tu hiperpolaryzacja)",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-organizacja-ciala-neuron-i-synapsy-22",
+      "bookId": "fiszki-profesora",
+      "chapterId": "organizacja-ciala-neuron-i-synapsy",
+      "stems": [
+        "Która cecha dotyczy synapsy elektrycznej (a nie chemicznej)?"
+      ],
+      "correct": [
+        "przekazuje informację bez opóźnienia i w obu kierunkach"
+      ],
+      "distractors": [
+        "przekazuje informację jednokierunkowo, bo jest asymetryczna",
+        "wymaga pęcherzyków z neuroprzekaźnikiem",
+        "ma szczelinę 20–40 nm wypełnioną przekaźnikiem",
+        "działa przez receptory nikotynowe i muskarynowe",
+        "jej działanie kończy rozkład przez MAO",
+        "przenosi informację do mięśni i gruczołów"
+      ],
+      "explanation": "Synapsa elektryczna: ścisły kontakt błon przez pory z koneksyn, bez opóźnienia, dwukierunkowo – synchronizuje sieci neuronów. Chemiczna: przez neuroprzekaźnik, jednokierunkowo.",
+      "sourceExcerpt": "elektryczne (ścisły kontakt ... poprzez pory z białka - koneksyny - informacja przekazywana bez opóźnienia - funkcje: synchronizacja sieci neuronowych, przepływ dwukierunkowy) i chemiczne (... przepływ jednokierunkowy, bo synapsa asymetryczna)",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-organizacja-ciala-neuron-i-synapsy-23",
+      "bookId": "fiszki-profesora",
+      "chapterId": "organizacja-ciala-neuron-i-synapsy",
+      "stems": [
+        "Które z poniższych NIE jest kryterium uznania substancji za neuroprzekaźnik?"
+      ],
+      "correct": [
+        "jest wytwarzana wyłącznie w gruczołach dokrewnych"
+      ],
+      "distractors": [
+        "jest syntetyzowana w komórce nerwowej lub jej zakończeniu",
+        "jest uwalniana z zakończenia nerwowego pod wpływem pobudzenia",
+        "podana z zewnątrz naśladuje działanie własnej",
+        "istnieje mechanizm usuwający ją z miejsca działania",
+        "wywołuje odpowiedź w neuronie postsynaptycznym",
+        "jest uwalniana w odpowiedzi na impuls i działa na błonę postsynaptyczną"
+      ],
+      "explanation": "Kryteria: synteza w neuronie, uwalnianie z zakończenia i odpowiedź postsynaptyczna, naśladowanie po podaniu egzogennym, mechanizm usuwania (dyfuzja, wychwyt zwrotny, astrocyty, enzymy).",
+      "sourceExcerpt": "NEUROPRZEKAŹNIK to substancja - a.) syntetyzowana w k. nerwowej ... b.) uwalniana z zakończenia ... c.) podana egzogennie naśladuje działanie endogenne d.) dla której istnieje mechanizm usuwający ją",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-organizacja-ciala-neuron-i-synapsy-24",
+      "bookId": "fiszki-profesora",
+      "chapterId": "organizacja-ciala-neuron-i-synapsy",
+      "stems": [
+        "Receptory nikotynowe acetylocholiny występują przede wszystkim w:"
+      ],
+      "correct": [
+        "synapsach nerwowo-mięśniowych"
+      ],
+      "distractors": [
+        "układzie autonomicznym (zamiast muskarynowych)",
+        "neuronach dopaminergicznych istoty czarnej",
+        "synapsach GABA-ergicznych kory",
+        "komórkach glejowych",
+        "szyszynce",
+        "receptorach bólu w skórze"
+      ],
+      "explanation": "Acetylocholina: receptory nikotynowe – synapsy nerwowo-mięśniowe; muskarynowe – układ autonomiczny.",
+      "sourceExcerpt": "Acetylocholina – receptory nikotynowe (synapsy nerw.-mięśń.) i muskarynowe (ukł. autonom.)",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-organizacja-ciala-neuron-i-synapsy-25",
+      "bookId": "fiszki-profesora",
+      "chapterId": "organizacja-ciala-neuron-i-synapsy",
+      "stems": [
+        "Upośledzenie przekaźnictwa którego neuroprzekaźnika (degeneracja neuronów, które go wytwarzają) wiąże się z chorobą Parkinsona?"
+      ],
+      "correct": [
+        "dopaminy"
+      ],
+      "distractors": [
+        "serotoniny",
+        "acetylocholiny",
+        "GABA",
+        "histaminy",
+        "glicyny",
+        "noradrenaliny"
+      ],
+      "explanation": "W chorobie Parkinsona degenerują neurony dopaminergiczne. Zaburzenia serotoninergiczne wiążą się z kolei z chorobą afektywną i depresją.",
+      "sourceExcerpt": "Upośledzenie neurotransmisji dopaminy - Choroba Parkinsona (degeneracja neuronów dopaminergiczny.)",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-organizacja-ciala-neuron-i-synapsy-26",
+      "bookId": "fiszki-profesora",
+      "chapterId": "organizacja-ciala-neuron-i-synapsy",
+      "stems": [
+        "Który neuroprzekaźnik jest hamujący, a jego receptory są miejscem działania benzodiazepin (np. Valium)?"
+      ],
+      "correct": [
+        "GABA"
+      ],
+      "distractors": [
+        "kwas glutaminowy",
+        "dopamina",
+        "acetylocholina",
+        "histamina",
+        "adrenalina",
+        "serotonina"
+      ],
+      "explanation": "GABA (oraz glicyna) hamują; kwas glutaminowy pobudza. Receptory GABA wiążą benzodiazepiny i barbiturany – leki uspokajające i przeciwdrgawkowe.",
+      "sourceExcerpt": "AMINOKWASOWE - kw. glutaminowy (pobudza), glicyna, GABA (hamujące) ... Miejsca receptor. GABA są miejscem wiązania wielu leków np. benzodiazepin - Valium",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-organizacja-ciala-neuron-i-synapsy-27",
+      "bookId": "fiszki-profesora",
+      "chapterId": "organizacja-ciala-neuron-i-synapsy",
+      "stems": [
+        "Działanie neuroprzekaźników jest krótkotrwałe m.in. dlatego, że unieczynniają je enzymy takie jak:"
+      ],
+      "correct": [
+        "monoaminooksydaza (MAO) i COMT"
+      ],
+      "distractors": [
+        "insulina i glukagon",
+        "koneksyny i opsyny",
+        "kortykoliberyna i somatostatyna",
+        "trypsyna i amylaza",
+        "rodopsyna i retinen",
+        "kalmodulina i troponina"
+      ],
+      "explanation": "MAO (monoaminooksydaza) i COMT (metylotransferaza katecholaminowa) szybko rozkładają przekaźniki w synapsach.",
+      "sourceExcerpt": "Działanie neurotransmiterów jest krótkotrwałe ponieważ są szybko unieczynniane przez enzymy np. monoaminooksydazę - MAO, metylotransferazę katecholaminową - COMT",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-organizacja-ciala-neuron-i-synapsy-28",
+      "bookId": "fiszki-profesora",
+      "chapterId": "organizacja-ciala-neuron-i-synapsy",
+      "stems": [
+        "Udział danego potencjału postsynaptycznego w wywołaniu potencjału czynnościowego to:"
+      ],
+      "correct": [
+        "waga synaptyczna"
+      ],
+      "distractors": [
+        "próg pobudliwości",
+        "refrakcja względna",
+        "kod częstości",
+        "konwergencja",
+        "potencjał spoczynkowy",
+        "sumowanie czasowe"
+      ],
+      "explanation": "Waga synaptyczna; jej trwała zmiana to reorganizacja sieci i podłoże uczenia się, przejściowa – habituacja lub sensytyzacja.",
+      "sourceExcerpt": "Udział danego PSP w wytwarzaniu pot. czynnościowego nazywa się WAGĄ SYNAPTYCZNĄ. Zmiana wagi synapt. ... leży u podłoża mechanizmu uczenia się.",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-organizacja-ciala-neuron-i-synapsy-29",
+      "bookId": "fiszki-profesora",
+      "chapterId": "organizacja-ciala-neuron-i-synapsy",
+      "stems": [
+        "Długotrwałe stosowanie antagonisty receptora prowadzi do:"
+      ],
+      "correct": [
+        "wzrostu liczby receptorów"
+      ],
+      "distractors": [
+        "spadku liczby receptorów",
+        "zaniku neuroprzekaźnika",
+        "demielinizacji włókien",
+        "trwałego zablokowania synapsy",
+        "przyspieszenia rozkładu przez MAO",
+        "zmiany receptorów nikotynowych w muskarynowe"
+      ],
+      "explanation": "Mózg kompensuje blokadę, dobudowując receptory; przy agoniście – odwrotnie, liczba receptorów spada.",
+      "sourceExcerpt": "Stosowanie antagonisty prowadzi do wzrostu liczby receptorów. Stosowanie agonisty do spadku liczby receptorów.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-organizacja-ciala-neuron-i-synapsy-30",
+      "bookId": "fiszki-profesora",
+      "chapterId": "organizacja-ciala-neuron-i-synapsy",
+      "stems": [
+        "Neuroleptyki osłabiają objawy schizofrenii, ponieważ:"
+      ],
+      "correct": [
+        "blokują receptory dopaminowe"
+      ],
+      "distractors": [
+        "blokują wychwyt zwrotny serotoniny",
+        "pobudzają receptory dopaminergiczne",
+        "przyspieszają rozkład amin przez MAO",
+        "wzmacniają działanie GABA",
+        "pobudzają receptory nikotynowe",
+        "zwiększają wydzielanie melatoniny"
+      ],
+      "explanation": "Neuroleptyki – blokada receptorów dopaminowych. Prozac (fluoksetyna) hamuje wychwyt zwrotny serotoniny; amfetamina pobudza układ dopaminergiczny.",
+      "sourceExcerpt": "Neuroleptyki – blokują receptory dopaminowe (np. osłabiają objawy schizofrenii). Prozac (fluoksetyna) – inhibitor wychwytu zwrotnego serotoniny",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-organizacja-ciala-neuron-i-synapsy-31",
+      "bookId": "fiszki-profesora",
+      "chapterId": "organizacja-ciala-neuron-i-synapsy",
+      "stems": [
+        "Która funkcja należy do komórek mikrogleju?"
+      ],
+      "correct": [
+        "mają właściwości żerne"
+      ],
+      "distractors": [
+        "wytwarzają mielinę w OUN",
+        "wytwarzają mielinę w nerwach obwodowych",
+        "przewodzą impulsy skokowo",
+        "wydzielają neurohormony do krwi",
+        "tworzą synapsy elektryczne",
+        "uczestniczą w wymianie substancji budulcowych"
+      ],
+      "explanation": "Glej: oligodendrocyty – mielina; astrocyty – wymiana substancji energetycznych i budulcowych; mikroglej – właściwości żerne.",
+      "sourceExcerpt": "KOMÓRKI GLEJOWE ... oligodendrocyty wytwarzają mielinę, astrocyty uczestniczą w wymianie subst. energ. i budulc., k. mikrogleju mają właściwości żerne",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,555 @@
+{
+  "bookId": "fiszki-profesora",
+  "bookTitle": "Fiszki Profesora",
+  "chapterId": "hormony",
+  "chapterTitle": "Hormony",
+  "sourceHash": "70c5659e61fff5ec65b61fc66faf1d71320fd184",
+  "questions": [
+    {
+      "id": "fiszki-profesora-hormony-01",
+      "bookId": "fiszki-profesora",
+      "chapterId": "hormony",
+      "stems": [
+        "Hormony sterydowe (steroidowe) to pochodne:"
+      ],
+      "correct": [
+        "cholesterolu (kora nadnerczy, gonady)"
+      ],
+      "distractors": [
+        "aminokwasów (podwzgórze, tarczyca)",
+        "kwasów nukleinowych (szyszynka)",
+        "glukozy (trzustka, wątroba)",
+        "białek (przysadka, łożysko)",
+        "witaminy A (siatkówka, skóra)",
+        "kwasu glutaminowego (mózg)"
+      ],
+      "explanation": "Steroidowe – pochodne cholesterolu (kora nadnerczy, gonady, ciałko żółte); pozostałe zbudowane z aminokwasów (podwzgórze, szyszynka, tarczyca, przytarczyce, wyspy Langerhansa).",
+      "sourceExcerpt": "hormony sterydowe (steroidowe), pochodne cholesterolu. Produkowane w korze nadnerczy, gonadach, ciałku żółtym.",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-hormony-02",
+      "bookId": "fiszki-profesora",
+      "chapterId": "hormony",
+      "stems": [
+        "Jak hormony podwzgórza docierają do przedniego płata przysadki?"
+      ],
+      "correct": [
+        "żyłami wrotnymi przysadki"
+      ],
+      "distractors": [
+        "wzdłuż aksonów do tylnego płata",
+        "przez płyn mózgowo-rdzeniowy",
+        "przez nerw błędny",
+        "przez układ limfatyczny",
+        "dyfuzją przez kość czaszki",
+        "przez ciało modzelowate"
+      ],
+      "explanation": "Liberyny i statyny podwzgórza płyną żyłami wrotnymi do przedniego płata przysadki i pobudzają lub hamują wydzielanie jej hormonów.",
+      "sourceExcerpt": "Hormony te z podwzgórza żyłami wrotnymi dostają się do przedniego płata przysadki gdzie stymulują lub hamują wydzielanie innych hormonów.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-hormony-03",
+      "bookId": "fiszki-profesora",
+      "chapterId": "hormony",
+      "stems": [
+        "Które z hormonów podwzgórza działają hamująco?"
+      ],
+      "correct": [
+        "somatostatyna i prolaktostatyna"
+      ],
+      "distractors": [
+        "kortykoliberyna i tyroliberyna",
+        "luliberyna i somatokrynina",
+        "tyroliberyna i luliberyna",
+        "kortykoliberyna i somatokrynina",
+        "wazopresyna i oksytocyna",
+        "melatonina i serotonina"
+      ],
+      "explanation": "Uwalniające: kortykoliberyna (CRF), tyroliberyna (TRH), luliberyna (LH-RH), somatokrynina (GRF). Hamujące: somatostatyna, prolaktostatyna (PIF).",
+      "sourceExcerpt": "Hormonu hamujące: a) Somatostatyna (SOM) b) Prolaktostatyna (PIF)",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-hormony-04",
+      "bookId": "fiszki-profesora",
+      "chapterId": "hormony",
+      "stems": [
+        "Hipertrofia kompensacyjna (np. powstanie wola) zachodzi, gdy:"
+      ],
+      "correct": [
+        "hormonu właściwego jest stale za mało"
+      ],
+      "distractors": [
+        "przez długi czas podaje się hormon z zewnątrz",
+        "po nagłym odstawieniu leku hormonalnego",
+        "gruczoł jest przewlekle zahamowany",
+        "hormon tropowy przestaje być wydzielany",
+        "stężenie hormonu właściwego jest za duże",
+        "podwzgórze wydziela więcej somatostatyny"
+      ],
+      "explanation": "Hormony tropowe regulują też wzrost gruczołów: przy stałym niedoborze hormonu właściwego komórki się namnażają (wole, przerost po częściowym usunięciu gruczołu).",
+      "sourceExcerpt": "Gdy stężenie hormonu właściwego ciągle małe to następuje namnażanie komórek do jego produkcji (np. powstanie wola). Zjawisko to nazywamy hipertrofią kompensacyjną.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-hormony-05",
+      "bookId": "fiszki-profesora",
+      "chapterId": "hormony",
+      "stems": [
+        "Pacjent długo przyjmuje kortyzon. Co dzieje się z jego własnym wydzielaniem?"
+      ],
+      "correct": [
+        "hormon tropowy maleje, a gruczoł zanika"
+      ],
+      "distractors": [
+        "gruczoł przerasta (hipertrofia kompensacyjna)",
+        "wydzielanie ACTH stale i wyraźnie rośnie",
+        "nic się nie zmienia w jego wydzielaniu",
+        "kora nadnerczy produkuje więcej kortyzolu",
+        "przysadka zaczyna sama wydzielać kortyzol",
+        "rośnie wydzielanie hormonów tarczycy"
+      ],
+      "explanation": "Podawany z zewnątrz hormon hamuje (sprzężeniem ujemnym) wydzielanie hormonu tropowego, a przewlekle – prowadzi do zaniku miejsca produkcji.",
+      "sourceExcerpt": "Zanik wyrównawczy. Gdy zostaną sztucznie wprowadzone hormony (np. kortyzon) to działają one hamująco na wydzielanie hormonu tropowego. Przewlekłe podawanie ... prowadzi do zahamowania wydzielania i zaniku miejsca jego produkcji.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-hormony-06",
+      "bookId": "fiszki-profesora",
+      "chapterId": "hormony",
+      "stems": [
+        "„Zjawisko odbicia” w endokrynologii to:"
+      ],
+      "correct": [
+        "chwilowy wyrzut ACTH po odstawieniu hormonu"
+      ],
+      "distractors": [
+        "zanik gruczołu po długim podawaniu hormonu",
+        "rozrost gruczołu przy stałym niedoborze hormonu",
+        "pulsacyjne wydzielanie hormonu wzrostu w nocy",
+        "odruchowe wydzielanie oksytocyny przy porodzie",
+        "hamowanie wydzielania hormonów przez melatoninę",
+        "przemiana tyroksyny T4 w aktywną T3"
+      ],
+      "explanation": "Po zaprzestaniu podawania hormonu zahamowana wcześniej przysadka „odbija” – przejściowo wydziela za dużo hormonu tropowego.",
+      "sourceExcerpt": "„Zjawisko odbicia” – gdy po zaprzestaniu podawania hormonu dochodzi do przejściowego wyrzutu hormonu nadrzędnego (np. ACTH).",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-hormony-07",
+      "bookId": "fiszki-profesora",
+      "chapterId": "hormony",
+      "stems": [
+        "Jak działa wazopresyna (AVP)?"
+      ],
+      "correct": [
+        "zatrzymuje wodę w nerkach i kurczy naczynia"
+      ],
+      "distractors": [
+        "wywołuje skurcze macicy i wypływ mleka",
+        "obniża stężenie glukozy we krwi",
+        "pobudza wzrost kości i syntezę białek",
+        "zwiększa wydalanie sodu i wody z moczem",
+        "hamuje wydzielanie hormonów tarczycy",
+        "reguluje rytm snu i czuwania"
+      ],
+      "explanation": "AVP hamuje utratę wody: wzrost ciśnienia osmotycznego (np. po utracie krwi) wykrywają osmodetektory podwzgórza i uwalnia się wazopresyna. Wpływa też na układ limbiczny i zachowania społeczne.",
+      "sourceExcerpt": "Wazopresyna (AVP) – powoduje kurczenie mięśni naczyń krwionośnych i zwiększa resorpcję zwrotną w kanalikach nerkowych ... (hamuje utratę wody przez organizm)",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-hormony-08",
+      "bookId": "fiszki-profesora",
+      "chapterId": "hormony",
+      "stems": [
+        "Która sytuacja wywołuje wydzielanie oksytocyny?"
+      ],
+      "correct": [
+        "poród i drażnienie brodawki sutka"
+      ],
+      "distractors": [
+        "spadek temperatury krwi",
+        "niski poziom glukozy we krwi",
+        "wzrost ciśnienia osmotycznego krwi",
+        "ciemność wieczorem",
+        "stres i niski poziom sodu",
+        "wysiłek fizyczny i pocenie się"
+      ],
+      "explanation": "Oksytocyna wywołuje skurcze macicy przy porodzie i skurcz przewodów mlecznych przy ssaniu; wydziela się też odruchowo przy drażnieniu szyjki macicy i pochwy oraz podczas stosunku.",
+      "sourceExcerpt": "Oksytocyna – wydzielana jest w trakcie porodu (wywołuje skurcze mięśniówki macicy), ale też przy drażnieniu brodawki sutka",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-hormony-09",
+      "bookId": "fiszki-profesora",
+      "chapterId": "hormony",
+      "stems": [
+        "Co pokazuje to, że wazopresyna i oksytocyna działają różnie u osób z wysokim i niskim stresem w dzieciństwie?"
+      ],
+      "correct": [
+        "ich funkcje są plastyczne, zależne od warunków rozwoju"
+      ],
+      "distractors": [
+        "ich działanie jest u wszystkich ludzi identyczne",
+        "stres w dzieciństwie wcale nie wpływa na zachowanie",
+        "działają wyłącznie na nerki i mięśnie macicy",
+        "są wyłącznie hormonami płciowymi",
+        "wysoki stres w dzieciństwie zawsze je wyłącza",
+        "wpływają tylko na wzrost i rozwój kości"
+      ],
+      "explanation": "Po silnym stresie AVP sprzyja szybkiemu wykrywaniu zagrożeń, a OT – nieselektywnemu szukaniu bliskości; przy niskim stresie działają odwrotnie (adaptacyjnie). To plastyczność ich funkcji.",
+      "sourceExcerpt": "Wysoki poziom stresu w dzieciństwie powoduje, że AVP sprzyja szybkiej identyfikacji zagrożeń, a OT nie selektywnemu poszukiwania bliskości ... To wskazuje na plastyczność funkcji obu neuropeptydów",
+      "difficulty": 3,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-hormony-10",
+      "bookId": "fiszki-profesora",
+      "chapterId": "hormony",
+      "stems": [
+        "Kiedy wydzielanie hormonu wzrostu jest największe?"
+      ],
+      "correct": [
+        "w nocy (wydzielanie pulsacyjne)"
+      ],
+      "distractors": [
+        "po posiłku w ciągu dnia",
+        "rano tuż po przebudzeniu",
+        "przy wysiłku fizycznym w dzień",
+        "stale na tym samym poziomie",
+        "wyłącznie w okresie płodowym",
+        "tylko w czasie silnego stresu"
+      ],
+      "explanation": "GH wydziela się pulsacyjnie, najwięcej w nocy; jego wydzielanie rośnie do dojrzałości płciowej, potem maleje. Wzmaga transport aminokwasów do komórek i syntezę białka.",
+      "sourceExcerpt": "Hormon wzrostu. Pulsacyjny charakter wydzielania hormonu (największe wydzielanie w nocy).",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-hormony-11",
+      "bookId": "fiszki-profesora",
+      "chapterId": "hormony",
+      "stems": [
+        "Nadmiar hormonu wzrostu prowadzi do:"
+      ],
+      "correct": [
+        "gigantyzmu lub akromegalii"
+      ],
+      "distractors": [
+        "karłowatości przysadkowej",
+        "wola i niedoczynności",
+        "mlekotoku i braku miesiączki",
+        "zespołu Turnera",
+        "niedoczynności tarczycy",
+        "cukrzycy typu 1"
+      ],
+      "explanation": "Niedobór GH – karłowatość; nadmiar – gigantyzm (u dzieci) i akromegalia (u dorosłych).",
+      "sourceExcerpt": "Karłowatość – niedobór GH. Gigantyzm i akromegalia – nadmiar GH",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-hormony-12",
+      "bookId": "fiszki-profesora",
+      "chapterId": "hormony",
+      "stems": [
+        "Które z objawów są typowe dla nadmiaru prolaktyny?"
+      ],
+      "correct": [
+        "mlekotok, brak miesiączki, spadek libido"
+      ],
+      "distractors": [
+        "akromegalia i powiększenie dłoni",
+        "drżenie rąk i wole",
+        "otyłość brzuszna i wysokie ciśnienie",
+        "spadek glukozy i omdlenia",
+        "nadmierne owłosienie i trądzik",
+        "zaburzenia snu i lęk"
+      ],
+      "explanation": "Hiperprolaktynemia: mlekotok, brak miesiączek, spadek libido lub impotencja, mniej testosteronu i progesteronu. Prolaktynę zwiększają ciąża, sen, estrogeny, opioidy, guzy przysadki.",
+      "sourceExcerpt": "Objawy: mlekotok, brak miesiączek, zmniejszenie libido lub impotencja u mężczyzn, zmniejszone wydzielanie testosteronu u mężczyzn i progesteronu u kobiet",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-hormony-13",
+      "bookId": "fiszki-profesora",
+      "chapterId": "hormony",
+      "stems": [
+        "Hormon luteinizujący (LH) u kobiet powoduje:"
+      ],
+      "correct": [
+        "pęknięcie pęcherzyka Graafa i powstanie ciałka żółtego"
+      ],
+      "distractors": [
+        "wzrost i dojrzewanie pęcherzyka Graafa w jajniku",
+        "skurcze mięśniówki macicy w czasie porodu",
+        "wydzielanie mleka w gruczołach mlekowych",
+        "spermatogenezę w kanalikach nasiennych jąder",
+        "wzrost kości długich w okresie dojrzewania",
+        "obniżenie poziomu glukozy we krwi"
+      ],
+      "explanation": "FSH: u kobiet wzrost i dojrzewanie pęcherzyka, u mężczyzn spermatogeneza. LH: u kobiet owulacja i ciałko żółte (progesteron), u mężczyzn wydzielanie testosteronu.",
+      "sourceExcerpt": "H. Luteinizujący – (Kobiety) Pękanie p. Graafa, przekszt. go w ciałko żółte i wydzielanie progesteronu; (Mężczyźni) Rozwój tk. interst. jądra - pobudza wydzielanie testosteronu",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-hormony-14",
+      "bookId": "fiszki-profesora",
+      "chapterId": "hormony",
+      "stems": [
+        "Jak działa parathormon?"
+      ],
+      "correct": [
+        "uwalnia wapń z kości i hamuje odzysk fosforanów w nerkach"
+      ],
+      "distractors": [
+        "wbudowuje wapń w kości i zwiększa wydalanie wapnia z moczem",
+        "obniża poziom glukozy we krwi, ułatwiając jej wchłanianie",
+        "zwiększa wchłanianie zwrotne sodu i wydalanie potasu",
+        "pobudza wydzielanie hormonów tarczycy przez przysadkę",
+        "przyspiesza rozkład tłuszczów do kwasów tłuszczowych",
+        "hamuje działanie osteoklastów i chroni kości przed utratą wapnia"
+      ],
+      "explanation": "Parathormon – demineralizacja kości (osteoklasty) i hamowanie resorpcji fosforanów; kalcytonina działa przeciwnie – ułatwia wbudowywanie wapnia w kości.",
+      "sourceExcerpt": "MECHANIZM DZIAŁANIA PARATHORMONU: 1. Kostny - mobilizuje osteoklasty i doprowadza do deminer. 2. Nerkowy - hamuje reabsorpcję zwrotną fosforanów",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-hormony-15",
+      "bookId": "fiszki-profesora",
+      "chapterId": "hormony",
+      "stems": [
+        "Która para hormonów reguluje gospodarkę cukrową i jest wytwarzana w wyspach Langerhansa?"
+      ],
+      "correct": [
+        "insulina i glukagon"
+      ],
+      "distractors": [
+        "kortyzol i aldosteron",
+        "T3 i T4",
+        "parathormon i kalcytonina",
+        "adrenalina i noradrenalina",
+        "FSH i LH",
+        "oksytocyna i wazopresyna"
+      ],
+      "explanation": "Wyspy Langerhansa (ok. 2% trzustki) wydzielają insulinę i glukagon.",
+      "sourceExcerpt": "TRZUSTKA - ok. 2% to W-py Langerhansa produkujące insulinę i glukagon (4:1). Regulacja gospodarki cukrowej.",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-hormony-16",
+      "bookId": "fiszki-profesora",
+      "chapterId": "hormony",
+      "stems": [
+        "Aldosteron (mineralokortykoid) powoduje:"
+      ],
+      "correct": [
+        "zatrzymanie sodu, utratę potasu i wzrost ciśnienia"
+      ],
+      "distractors": [
+        "wzrost glukozy we krwi przez glikoneogenezę",
+        "rozpad tkanki limfatycznej i spadek odporności",
+        "wbudowywanie wapnia w kości i zęby",
+        "skurcze macicy i wypływ mleka",
+        "pobudzenie spermatogenezy w jądrach",
+        "senność i spadek temperatury ciała"
+      ],
+      "explanation": "Mineralokortykoidy: reabsorpcja Na⁺, wydalanie K⁺ → więcej wody pozakomórkowej i osocza, wyższe ciśnienie tętnicze.",
+      "sourceExcerpt": "MINERALOKORTYKOIDY (aldosteron) - reabs. Na i wydal. K - to powoduje wzrost ilości wody pozakom., ilość osocza i wzrost ciśnienia tętniczego krwi.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-hormony-17",
+      "bookId": "fiszki-profesora",
+      "chapterId": "hormony",
+      "stems": [
+        "Które działanie NIE należy do glikokortykoidów (kortyzolu)?"
+      ],
+      "correct": [
+        "wzmacnianie odporności przez rozrost tkanki limfatycznej"
+      ],
+      "distractors": [
+        "pobudzanie glikoneogenezy i wzrost glukozy we krwi",
+        "mobilizacja kwasów tłuszczowych",
+        "wzmacnianie działania amin katecholowych",
+        "pobudzanie ośrodkowego układu nerwowego",
+        "adaptacja do sytuacji stresowych",
+        "odkładanie tłuszczu na twarzy i tułowiu"
+      ],
+      "explanation": "Kortyzol pomaga przetrwać stres: glukoza ↑ (glikoneogeneza), mobilizacja tłuszczu, wzmocnienie amin katecholowych, pobudzenie OUN – ale rozkłada tkankę limfatyczną, więc obniża odporność.",
+      "sourceExcerpt": "GLIKOKORTYKOIDY (kortyzol) - adaptacje w sytuacjach stresowych. a.) Pobudzają glikoneogenezę ... d.) Powodują rozpad tk. limfatycz. (zmniej. odporność org.) e.) Pobudzają ośrodkowy układ nerwowy",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-hormony-18",
+      "bookId": "fiszki-profesora",
+      "chapterId": "hormony",
+      "stems": [
+        "Który hormon tarczycy jest znacznie aktywniejszy?"
+      ],
+      "correct": [
+        "T3 (trójjodotyronina)"
+      ],
+      "distractors": [
+        "T4 (tyroksyna)",
+        "kalcytonina",
+        "TSH (tyreotropina)",
+        "parathormon",
+        "tyroliberyna",
+        "jod nieorganiczny"
+      ],
+      "explanation": "T3 powstaje z T4 przez odjodowanie i jest dużo aktywniejsza. Hormony tarczycy pobudzają utlenianie w tkankach, rozpad tłuszczów i zużycie glukozy.",
+      "sourceExcerpt": "T3 trójjodotyronina to odjodowana tyroksyna (T4), znacznie aktywniejszy hormon od T4.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-hormony-19",
+      "bookId": "fiszki-profesora",
+      "chapterId": "hormony",
+      "stems": [
+        "Niedobór hormonów tarczycy podczas dojrzewania powoduje:"
+      ],
+      "correct": [
+        "zahamowanie rozwoju umysłowego"
+      ],
+      "distractors": [
+        "gigantyzm i nadmierny wzrost",
+        "przyspieszenie dojrzewania płciowego",
+        "mlekotok i brak miesiączki",
+        "nadpobudliwość ruchową",
+        "akromegalię dłoni i stóp",
+        "nadmierną potliwość i drżenie"
+      ],
+      "explanation": "Hormony tarczycy są niezbędne dla rozwoju; ich niedobór w okresie dojrzewania hamuje rozwój umysłowy.",
+      "sourceExcerpt": "Niedobór T3/T4 podczas dojrzewania – zahamowanie rozwoju umysłowego",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-hormony-20",
+      "bookId": "fiszki-profesora",
+      "chapterId": "hormony",
+      "stems": [
+        "Co pobudza wydzielanie hormonów tarczycy?"
+      ],
+      "correct": [
+        "zimno, TSH i tyroliberyna"
+      ],
+      "distractors": [
+        "ciepło i głęboki sen",
+        "wysoki poziom T4 we krwi",
+        "somatostatyna i melatonina",
+        "spadek ciśnienia osmotycznego",
+        "insulina i glukagon",
+        "odstawienie kortyzonu"
+      ],
+      "explanation": "Wydzielanie tarczycy rośnie pod wpływem TSH, TRH z podwzgórza, zimna (termodetektory podwzgórza) oraz wazopresyny i adrenaliny.",
+      "sourceExcerpt": "Regulacja wydzielania tarczycy (wzrost wydzielania) przez: 1. Hormon tyreotropowy 2. Podwzgórzowy hormon uwalniający ... 3. Zimno 4. Wazopresyna i adrenalina",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-hormony-21",
+      "bookId": "fiszki-profesora",
+      "chapterId": "hormony",
+      "stems": [
+        "Szyszynka wydziela:"
+      ],
+      "correct": [
+        "melatoninę – reguluje zegary biologiczne"
+      ],
+      "distractors": [
+        "kortyzol – odpowiada za reakcję na stres",
+        "insulinę – obniża poziom cukru we krwi",
+        "oksytocynę – wywołuje skurcze przy porodzie",
+        "tyroksynę – przyspiesza przemianę materii",
+        "hormon wzrostu – pobudza syntezę białek",
+        "adrenalinę – przygotowuje do walki"
+      ],
+      "explanation": "Melatonina („hormon snu”) reguluje molekularne zegary całego organizmu: hamuje wydzielanie gonadotropin i T3/T4, pobudza prolaktynę.",
+      "sourceExcerpt": "Szyszynka wydziela melatoninę („hormon snu”) ... Reguluje molekularne zegary całego organizmu: a) Reguluje wydzielanie hormonów: gonadotropin (-), T3, T4 (-), prolaktyny (+)",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    }
+  ]
+}

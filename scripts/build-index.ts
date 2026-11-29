@@ -36,7 +36,8 @@ for (const b of outline) {
   const chapters = [];
   for (const c of b.chapters) {
     const e = entries.find((x) => x.bookId === b.id && x.chapterId === c.id);
-    if (!e || e.count === 0) continue;
+    // two note chapters with the same title (e.g. a topic continued in a later lecture) share one bank file: list it once
+    if (!e || e.count === 0 || used.has(e)) continue;
     used.add(e);
     chapters.push({ id: c.id, title: c.title, questionCount: e.count, ...imgCount(e), ...(hasCheat(b.id, c.id) && { cheatsheet: true }) }); // outline title wins: it carries notes like "str. 12-19"
   }

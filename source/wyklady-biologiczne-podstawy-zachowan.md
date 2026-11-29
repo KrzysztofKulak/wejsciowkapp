@@ -873,7 +873,7 @@ Kora orbitofrontalna
 
 Opuszka węchowa - malutka
 
-#### **Insula **
+#### **Insula (Wyspa)**
 
 lub płat wyspowy, to część kory mózgowej “W środku” mózgu ssaka.
 
@@ -948,4 +948,451 @@ reguluje napięcie mięśni, zarządza automatyzmami ruchowymi, np. po nauczeniu
 
 znajdują się głęboko i zbudowane są z substancji szarej
 
-????
+???? 
+
+# Układ nerwowy
+
+## Układ Limbiczny
+
+[image: ]
+<!-- img: img/42675c03-f28a-80d2-a7a2-e83ba50c1e1d.jpg -->
+
+Podwzgórze (Hypothalmus)
+
+Ciało migdałowate (Amygdala)
+
+Wzgórze (Thalamus)
+
+Hipokamp (Hippocampus)
+
+> **Emocje awersyjne** (strach, lęk, agresja) - ciało migdałowate
+**Emocje pozytywne** - boczne podwzgórze, nakrywka, kora czołowa
+
+## Układy ośrodków mózgowych
+
+Czuciowy (wzrokowy, dotykowy, słuchowy) - układ wzrokowy - ciała czworacze górne w śródmózgowiu, wzgórza *ciała kolankowe boczne*, kora potyliczna i kora skroniowa (*najwyższe piętro analizy bodźców wzrokowych*
+
+Ruchowy - kora ruchowa i przedruchowa w płacie czołowym i jądra podstawne
+
+Napędowy (limbiczny) - odpowiedzialny za emocje (ośrodki podwzgórza, jądro migdałowate, przegroda mózgu i ośrodki w korze przedczołowej).
+
+## Plastyczność mózgu
+
+### Wytwarzanie odruchów warunkowych
+
+powstają na skutek indywidualnych doświadczeń osobników (są warunkowe), są torowane (np. apetyt gdy jesteśmy głodni lub nie) przez odpowiedni napęd, są bardzo złożone.
+
+### Zjawisko “wdrukowania” (*imprinting*)
+
+#### genomowy
+
+pewne geny są wyłączane jeśli pochodzą od ojca, lub od matki
+
+#### behawioralny
+
+*okienka wdrukowania*
+
+gęsi idą za matką, którą zobaczą jako pierwszą (zaraz po wykluciu) i nie można już tego zmienić
+
+ptak w konkretnym wieku wykształca sobie obraz partnerów seksualnych 
+
+widzenie obuoczne u dzieci do 2.5 rok - jeśli nie widziało na jedno oko do 2,5 roku życia, to przywrócenie wzroku na to oko później i tak nie da możliwości patrzenia stereoskopowego (kora już jest przeznaczona na coś innego)
+
+### redukcja liczby synaps (reorganizacja neuronalna)
+
+### Starzenie się mózgu
+
+Utrata masy i objętości
+
+Powiększanie się bruzd
+
+Wygładzanie powierzchni kory
+
+Duża zmienność międzyosobnicza
+
+[image: ]
+<!-- img: img/42675c03-f28a-80a8-8863-e0c3a8911868.png -->
+
+## Pamięć - typy amnezji
+
+#### następcza - brak zdolności uczenia się i zapamiętywania
+
+Kora węchowa, przyśrodkowa część płata skroniowego - rozpoznawanie wzrokowe, słuchowe, dotykowe, asocjacyjne
+
+ciało migdałowate - pamięć emocji
+
+hipokamp - pamięć przestrzenna
+
+#### wsteczna - brak pamięci zdarzeń, które miały miejsce przed zaburzeniem
+
+międzymózgowie - 
+
+kora przedczołowa (przestrzenne reakcje odroczone, przypominanie faktów
+
+Zwoje jądra podstawy - pamięć proceduralna
+
+## Rytm dobowy - melatonina
+
+cykl dobowy człowieka naturalnie jest 25-godzinny
+
+im ktoś młodszy, tym wzrost melatoniny w nocy większy
+
+wytwarzanie melatoniny jest zaburzone jeśli na siatkówkę oka pada światło niebieskie
+
+melatonina - usypia, kortyzol - wybudza 
+
+jądro nadskrzyżowaniowe (SCN) - kontroler rytmu dobowego 
+
+## Nerwy czaszkowe
+
+[image: ]
+<!-- img: img/42675c03-f28a-80b2-9ca0-fd03a8703933.png -->
+
+Czuciowe - I (węchowy), II (wzrokowy), VIII (słuchowy, związany też z błędnikiem)
+
+Ruchowe - III, IV i VI (ruch gałek ocznych), XI (*nerw dodatkowy*, ruch głowy, barków), XII (podjęzykowy, unerwia język)
+
+Mieszane - V (czucie skóry twarzy, ruszanie żuchwą), VII (mięśnie twarzy), IX (językowo-gardłowy (uszkodzenie - zaburzenia mowy)), X (działanie narządów wewnętrznych)
+
+V (trójdzielny) *najgrubszy*
+
+X nerw błędny, *najdłuższy*
+
+## Układ autonomiczny
+
+zbudowany z nerwów trzewiowych i ruchowych
+
+Ma zwoje i jądra rozmieszczone zarówno w mózgu (śródmózgowie, rdzeń przedłużony) jak i w rdzeniu.
+
+Składa się z dwóch antagonistycznych układów
+
+1. układ współczulny (sympatyczny) - jego ośrodki są w słupach bocznych rdzenia kręgowego
+2. układ przywspółczulny - 90% znajduje się w nerwie błędnym
+> nie ma pytań o grubości nerwów na egzaminie
+
+### Neuroprzekaźniki/hormony acytylocholina
+
+[image: ]
+<!-- img: img/42675c03-f28a-800a-83d3-cd36282b4ef6.png -->
+
+### Reakcje Układu Współczulnego
+
+Żołądkowo-jelitowe (ruchy żołądka, wydzielanie soków, zatrzymanie ruchów perystaltycznych jelit)
+
+Hamowanie wydzielania śliny i suchość w ustach (przy strachu), zatwardzenie
+
+Wydalniczy (trudne opróżnienie pęcherza moczowego)
+
+Wzrost tętna, zwężenie naczyń krwionośnych, zwiększenie dopływu krwi do mózgu, wzrost ciśnienia
+
+Pocenie się, erekcja włosów (gęsia skórka) (siwienie to wynikające z tego pękanie cebulek i utlenianie się włosów)
+
+Duszenie, “zatykanie”
+
+Rozszerzenie źrenic, wzrost wydzielania hormonów nadnerczy
+
+Czasami przy intensywnych reakcjach układu sympatycznego jest silna kontrreakcja układu parasympatycznego - niekontrolowana defekacja, oddawanie moczu.
+
+Niektórtzy mogą wpływać na układ wegetatywny, np. bicie serca.
+
+Kontrola pęcherza moczowego pojawiająca się w pewnym wieku (u niemowląt regulacja tylko przez nerw błędny). Zbyt silne rozciągnięcie pęcherza powoduje jednak opróżnienie go mimo wysiłków woli.
+
+Czucie - proste wrażenie zmysłowe polegające na subiektywnej ocenie bodźców pobudzających odpowiednie receptory
+
+Percepcja - złożone wrażenia zmysłowe (jednocześnie kilka rodzajów czucia), pozwala rozpoznać bodźce i ich źródła)
+
+## Podział czucia
+
+1. Teleceptywne (wzrok, węch, słuch)
+2. Eksteroceptywne (skóra - dotyk, ciepło, ból)
+3. Proprioceptywne (receptory układu ruchu)
+4. Interoceptywne (czucie trzewne)
+### Wzrok
+
+80% informacji odbieramy nim
+
+Światło - nośnik informacji. Bodźce docierają natychmiast, nie ugina się przy krótkich falach, zakres widma widzialnego: 400-700nm.
+
+Wrażliwość: możemy widzieć praktycznie pojedyncze fotony. Najbardziej intensywne światło (160dB) jest 10^16 intensywniejsze niż najsłabsze widzialne.
+
+barwy widać dopiero od 40dB.
+
+Próg bólu 160dB
+
+ Funkcje wzroku: ilościowe, jakościowe, przestrzenne (ruch, pole, ostrość widzenia), czasowe (odróżnienie następujących po sobie bodźców)
+
+## Oko
+
+[image: ]
+<!-- img: img/42675c03-f28a-80b7-8ec6-ed389fee56e9.jpg -->
+
+[image: ]
+<!-- img: img/42675c03-f28a-80c9-a5fc-f039e4ea0d1e.jpg -->
+
+[image: ]
+<!-- img: img/42675c03-f28a-8010-bac3-fb1aaae772cd.jpg -->
+
+[image: ]
+<!-- img: img/42675c03-f28a-8032-a642-e55fe182da4f.jpg -->
+
+[image: ]
+<!-- img: img/42675c03-f28a-80cb-9a93-cccdaec2e9a8.jpg -->
+
+[image: ]
+<!-- img: img/42675c03-f28a-8016-8c4c-fd6f04ea0a1e.jpg -->
+
+[image: ]
+<!-- img: img/42675c03-f28a-8094-aea0-c16063b8ba22.jpg -->
+
+### Narząd łzowy
+
+Gruczoł łzowy 
+
+### Budowa oka
+
+### Reakcje źrenic
+
+na światło 
+
+na zbieżność
+
+na
+
+### Powstawanie obiektu na siatkówce
+
+Obrazy odbieramy do góry nogami, ale mózg to “koryguje”
+
+### Powierzchnia siatkówki
+
+Plamka żółta (fovea) - zagęszczenie czopków
+
+Plamka ślepa - ujście nerwu wzrokowego, brak fotoreceptorów
+
+### Czopki
+
+3 rodzaje: RGB (Long, Medium, Short)
+
+### Pręciki
+
+Warstwa 1
+
+Warstwa 2
+
+Warstwa 3
+
+Komórki zwojowe - pozwalają zauważyć krawędzie
+
+## Skrzyżowanie wzrokowe
+
+pozwala złożyć obraz z dwóch połówek 
+
+[image: ]
+<!-- img: img/42675c03-f28a-80f4-ad02-d08ee5523948.jpg -->
+
+[image: ]
+<!-- img: img/42675c03-f28a-808e-b507-c564660ecb34.jpg -->
+
+## Mechanizmy widzenia
+
+Widzenie fototopowe (dzienne)
+
+- Głównie za pośrednictwem czopków 
+- wymaga silnego światła
+Widzenie skototopowe (nocne)
+
+- głównie za pośrednictwem pręcików 
+- Słaba ostrość ale orientacja w przestrzeni przy niewielkim oświetleniu 
+### Zjawisko Purkiniego
+
+Trawa o zmierzchu bardziej jaskrawa → częstotliwości optymalne dla oczu są inne 
+
+Subiektywna zmiana postrzeganej jasności barw trakcie adaptacji z widzenia fototopowego do skototopowego związana ze zmianą postrzegania światła o różnych długościach fal.
+
+# 29.11.2026
+
+## Akomodacja oka
+
+Zmiana krzywizny soczewki oka pozwala zmieniać ostrość.
+
+## Metoda wykrywania głębi
+
+Stereoskopia - analiza na poziomie kory mózgowej nakładających się na siebie obrazów
+
+Konwergencja gałek ocznych - zbieganie się oczu by skupić wzrok na zbliżającym się obiekcie
+
+Wielkość obiektu na siatkówce
+
+Oczopląs fizjologiczny - nieznaczne powolne ruchy, po których następują szybkieruchy przywracające początkowe położenie gałek ocznych. Zapobiega adaptacji czopków i pręcików do działającego bodźca, zapewnia stałe pobudzenie fotoreceptorów siatkówki oka.
+
+Częstość krytyczna - pobudzenie fotoreceptorów i spowodowane nim wrażenie wzrokowe trwa nieco dłużej niż samo trwanie obrazu na siatkówce (widzimy “w klatkach”, standardowo ok. 50 klatek na sekundę) 
+
+## Problemy z widzeniem
+
+Krótkowzroczność - ogniskowa soczewki wypada przed siatkówką → leczenie z wykorzystaniem soczewki wklęsłej
+
+Dalekowzroczność - ogniskowa soczewki wypada za siatkówką → leczenie z wykorzystaniem soczewki wypukłej
+
+Jaskra - uszkodzenie nerwu wzrokowego i komórek zwojowych siatkówki powodowane nadmiernym ciśnieniem wewnątrz gałki ocznej.
+
+Zaćma (katarakta) - zmętnienie soczewki prowadzące do ślepoty
+
+## Zmysł słuchu
+
+Fala ciśnienia
+
+Powstaje w ośrodku sprężystym
+
+Niska energia fali
+
+Informacje głównie o niebezpieczeństwie - pobudzanie układu wegetatywnego 
+
+Odbiór bodźców słuchowych - subiektywne doznanie rośnie proporcjonalnie do logarytmu podniety. Stąd → skala logarytmiczna.
+
+Próg słyszenia - 0dB (20 mikroN/m^2)
+
+Maksymalny (bez bólu) - 140dB (10^14 razy intensywniejszy)
+
+### Budowa ucha
+
+1. Ucho zewnętrzne
+  1. Małzowina
+  2. Kanał słuchowy zewnętrzny
+  3. zewnętrzna powierzchnia błony bębenkowej
+  Ciśnienie przy błonie jest 2 razy większe niż na wejściu.
+
+  Woskowina zapewnia wilgotność błonie bębenkowej
+
+2. Ucho środkowe
+  1. Młoteczek
+  2. kowadełko 
+  3. strzemiączko
+  4. błona bębenkowa
+  5. kanał słuchowo-gardłowy
+otwiera się przy połykaniu, ziewaniu, nadciśnieniu w trakcie czyszczenia nosa
+3. Ucho wewnętrzne
+  1. kanały półkoliste
+  2. otwór owalny
+Odruch strzemiączkowy
+
+## Reakcja na nagły hałas
+
+Zgięcie ramion i kolan
+
+nachylenie tułowia
+
+otwieranie ust i grymas
+
+zamknięcie powiek
+
+### Poziom natężenie bodźca dźwiękowego
+
+- reakcja układu autonomicznego efekty układu współczulnego
+- przy 120dB spada prędkość ruchów gałek ocznych przy fiksacji, zwężenie pola widzenia i zmiany percepcji barw (głównie barwy czerwonej)
+- przy 130dB pojawia się oczopląs i ból głowy
+- zaburzenia równowagi
+- zaburzenie czucia bólu: *audioanalgezja*
+Słyszenie dwuuszne
+
+1. Przy tonach mniejszych niż 1kHz - układ nerwowy mierzy czas w jakim informacja z każdego ucha dociera do ośrodków słuchu (bo niskie dźwięki wytrącają mniej energii gdy przechodzą przez ciało)
+2. Przy większych niż 1kHz - porównanie natężnia dźwięku słyszanego przez każde ucho.
+## Skór(k)a (szczypi)
+
+### Funkcje
+
+1.  
+### Mechanoreceptory
+
+cztery rodzaje
+
+1. FA I - szybka adaptacja, małe pole recepcji (ciałka Meissnera, wrażliwe na muskanie, najwięcej na opuszkach palców)
+2. FA II - szybka adaptacja, duże pole recepcji (receptory Pucciniego, w głębszych warstwach skóry)
+3. SA I - wolna adaptacja, małe pole recepcji (wrażliwe na bodźce stacjonarne)
+4. SA II - wolna adaptacja, duże pole recepcji (receptory Ruffiniego w głębokich warstwach skóry, wrażliwe takie bodźce jak silne rozciąganie skóry, np. pokrzywka)
+zdjęcie z wykładu
+
+## Znaczenie dotyku
+
+Szczuty często głaskane:
+
+- rosną szybciej
+- uczą się szybciej
+- szybszy rozwój neuronalny
+- mają lepiej rozwinięty układ immunologiczny
+- samice przejawiają częstsze zachowania płciowe
+Lizanie i iskanie przez matkę wpływa na oś HPA i jej reaktywność na stres.
+
+Brak bliskości → nieodpowiednie reakcje na stres (silniejsze) (czynnik epigenetyczny).
+
+## Nocycepcja (czucie bólu)
+
+Receptory bólu (nocyceptory) występują obficie w skórze opłucnej, oponach mózgu, okostnej, narządach wewnętrznych.
+
+W uszkodzonych tkankach → aktywacja enzymów → powstanie kinin (np. bradykinina) → powoduje depolaryzację nocyceptorów
+
+Maksymalnie czucie bólu już przy dwukrotnie wyższej energii od progowej.
+
+## Dwa typy włókien
+
+1. z mieliną - ból ostry, kłujący
+2. bezmielinowe (włókna typu C) 0 ból piekący, rozlany, trudny do umiejscowienia. tą drogą przewodzone są impulsy z organów trzewnych
+## Smak
+
+### Kubki smakowe
+
+U osób dorosłych: język
+
+U dzieci: także na policzkach, nosie itp.
+
+U dorosłych około 10K kubków.
+
+Zbudowane z pręcikowatych komórek smakowych.
+
+Zużywają się i wymieniają co 7-10 dni. 
+
+Jeden kubek może odbierać różne smaki.
+
+Gorzki
+
+Słony
+
+Słodki
+
+Umami - obecność białek w pokarmie
+
+Kwaśny
+
+Najmniejsza wrażliwość: słodki, największa wrażliwość: gorzki
+
+Duże zróżnicowanie osobnicze
+
+> Prawdopodobnie dodatkowy smak → skrobiowy
+
+Nie ma rejonów języka wrażliwych na konkretne smaki → to mit.
+
+Na wrażenia smakowe składa się wiele czynników: faktura, zapach, temperatura, kolor, ostrość, dźwięk
+
+## Adaptacja zmysłu powonienia
+
+Jest bardzo szybka
+
+## Narząd powonienia: nabłonek węchowy
+
+w górnej części jamy nosowej
+
+przekazują sygnał węchowy do opuszki węchowej
+
+Nerwy opuszki węchowej biegną głównie w trzech kierunkach:
+
+- do ciała migdałowatego i hipokampa
+- do podwzgórza 
+## Funkcje węchu
+
+diada matka-niemowle - funkcja emocjonalna.
+
+#### Choroba lokomocyjna
+
+rozdźwięk między zmysłami → odczucie ruchu przy jego postrzeganym braku
+
+#### Kołysanie
+
+Poczucie bezpieczeństwa

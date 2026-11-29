@@ -11,3 +11,5 @@ druk/
 source/ksiazka-*.md
 # Images downloaded from Notion (third-party diagrams possible): keep local only
 source/img/
+# Professor's flashcards (lecturer's material, public repo): keep local only
+source/fiszki-*.md

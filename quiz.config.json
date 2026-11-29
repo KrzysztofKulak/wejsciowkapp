@@ -73,6 +73,45 @@
       "title": "Prezentacja: Teoria konstruktów osobistych Kelly'ego",
       "id": "prezentacja-teoria-konstruktow-kelly",
       "chapter": "slajdy 1–6"
+    },
+    {
+      "pdf": "/Users/krzysztofk/Downloads/Fiszki+z+Biol.+Podstaw+Zachowania++(st.+zaoczne)+2026.pdf",
+      "title": "Fiszki Profesora",
+      "id": "fiszki-profesora",
+      "chapters": [
+        {
+          "title": "Organizacja ciała, neuron i synapsy",
+          "pages": "1-4"
+        },
+        {
+          "title": "Mięśnie, rdzeń kręgowy i odruchy",
+          "pages": "4-7"
+        },
+        {
+          "title": "Mózgowie",
+          "pages": "7-10"
+        },
+        {
+          "title": "Układ autonomiczny i nerwy czaszkowe",
+          "pages": "10-12"
+        },
+        {
+          "title": "Zmysły",
+          "pages": "12-17"
+        },
+        {
+          "title": "Hormony",
+          "pages": "17-21"
+        },
+        {
+          "title": "Krążenie, oddychanie i łaknienie",
+          "pages": "21-23"
+        },
+        {
+          "title": "Genetyka i płeć",
+          "pages": "23-26"
+        }
+      ]
     }
   ],
   "chapterPattern": "(Rozdz(?:ia[łl])?\\.?\\s+\\d+|Wykład\\s+\\d+|str\\.\\s*\\d+(?:\\s*[–-]\\s*\\d+)?|slajdy\\s+\\d+(?:\\s*[–-]\\s*\\d+)?)",
@@ -130,7 +169,8 @@
         "wyklady-biologiczne-podstawy-zachowan",
         "cwiczenia-biologiczne-podstawy-zachowan",
         "prezentacja-neuronalne-podloze-stresu",
-        "pytania-bazowe-biologiczne-podstawy-zachowan"
+        "pytania-bazowe-biologiczne-podstawy-zachowan",
+        "fiszki-profesora"
       ]
     },
     {

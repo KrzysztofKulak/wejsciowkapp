@@ -1,0 +1,581 @@
+{
+  "bookId": "fiszki-profesora",
+  "bookTitle": "Fiszki Profesora",
+  "chapterId": "miesnie-rdzen-kregowy-i-odruchy",
+  "chapterTitle": "Mięśnie, rdzeń kręgowy i odruchy",
+  "sourceHash": "17528b57d08bb4076b792af288162f8747063d9b",
+  "questions": [
+    {
+      "id": "fiszki-profesora-miesnie-rdzen-kregowy-i-odruchy-01",
+      "bookId": "fiszki-profesora",
+      "chapterId": "miesnie-rdzen-kregowy-i-odruchy",
+      "stems": [
+        "Skurcz, w którym mięsień się skraca, ale jego napięcie jest stałe, to skurcz:"
+      ],
+      "correct": [
+        "izotoniczny"
+      ],
+      "distractors": [
+        "izometryczny",
+        "auksotoniczny",
+        "tężcowy",
+        "pojedynczy",
+        "rozkurczowy",
+        "kompensacyjny"
+      ],
+      "explanation": "Izotoniczny – zmiana długości przy stałym napięciu; izometryczny – zmiana napięcia bez zbliżania przyczepów; auksotoniczny – zmienia się jedno i drugie.",
+      "sourceExcerpt": "IZOTONICZNY (skraca się mięsień, ale jego napięcie jest stałe) IZOMETRYCZNY (zmiana napięcia, a przyczepy nie zbliżają się) AUKSOTONICZNY (zmiana napięcia i długości)",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-miesnie-rdzen-kregowy-i-odruchy-02",
+      "bookId": "fiszki-profesora",
+      "chapterId": "miesnie-rdzen-kregowy-i-odruchy",
+      "stems": [
+        "Pchasz ścianę z całej siły: mięśnie się napinają, ale ich przyczepy się nie zbliżają. To skurcz:"
+      ],
+      "correct": [
+        "izometryczny"
+      ],
+      "distractors": [
+        "izotoniczny",
+        "auksotoniczny",
+        "pojedynczy",
+        "rozkurczowy",
+        "odruchowy monosynaptyczny",
+        "skokowy"
+      ],
+      "explanation": "Rośnie napięcie, a długość mięśnia (odległość przyczepów) się nie zmienia – skurcz izometryczny.",
+      "sourceExcerpt": "IZOMETRYCZNY (zmiana napięcie, a przyczepy nie zbliżają się)",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-miesnie-rdzen-kregowy-i-odruchy-03",
+      "bookId": "fiszki-profesora",
+      "chapterId": "miesnie-rdzen-kregowy-i-odruchy",
+      "stems": [
+        "Ruchy kończyn i ciała są spowodowane głównie:"
+      ],
+      "correct": [
+        "skurczami tężcowymi (auksotonicznymi)"
+      ],
+      "distractors": [
+        "pojedynczymi skurczami izotonicznymi",
+        "skurczami mięśni gładkich naczyń",
+        "wyłącznie skurczami izometrycznymi",
+        "odruchami monosynaptycznymi rdzenia",
+        "rozkurczami mięśni szkieletowych",
+        "drżeniem włókien mięśniowych"
+      ],
+      "explanation": "Codzienne ruchy to skurcze tężcowe mięśni szkieletowych, w których zmienia się i napięcie, i długość (auksotoniczne).",
+      "sourceExcerpt": "RUCHY KOŃCZYN i CIAŁA są SPOWODOWANE GŁÓWNIE SKURCZAMI TĘŻCOWYMI MIĘŚNI SZKIELETOWYCH (jest to najczęściej skurcz auksotoniczny)",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-miesnie-rdzen-kregowy-i-odruchy-04",
+      "bookId": "fiszki-profesora",
+      "chapterId": "miesnie-rdzen-kregowy-i-odruchy",
+      "stems": [
+        "Jednostka motoryczna to:"
+      ],
+      "correct": [
+        "jeden neuron ruchowy i wszystkie unerwiane przez niego włókna"
+      ],
+      "distractors": [
+        "jeden sarkomer z prążkiem anizotropowym i izotropowym",
+        "wszystkie mięśnie jednej kończyny razem z jej nerwami",
+        "neuron czuciowy i ruchowy jednego łuku odruchowego",
+        "wrzecionko nerwowo-mięśniowe razem z jego neuronem",
+        "pęczek włókien mięśniowych pozbawiony unerwienia",
+        "płytka motoryczna z pęcherzykami acetylocholiny"
+      ],
+      "explanation": "Jednostka motoryczna = 1 komórka nerwowa + wszystkie włókna mięśniowe, które unerwia. Liczba pobudzonych jednostek wpływa na siłę skurczu.",
+      "sourceExcerpt": "JEDNOSTKA MOTORYCZNA to 1 komórka nerwowa i wszystkie mięśnie, które ona unerwia.",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-miesnie-rdzen-kregowy-i-odruchy-05",
+      "bookId": "fiszki-profesora",
+      "chapterId": "miesnie-rdzen-kregowy-i-odruchy",
+      "stems": [
+        "Od czego NIE zależy siła skurczu mięśnia?"
+      ],
+      "correct": [
+        "od długości przewodu nerwowego do mózgu"
+      ],
+      "distractors": [
+        "od liczby jednostek motorycznych biorących udział w skurczu",
+        "od częstotliwości pobudzania jednostek motorycznych",
+        "od stopnia rozciągnięcia mięśnia przed skurczem",
+        "od tego, ile jednostek motorycznych jest pobudzonych",
+        "od częstotliwości impulsów docierających do mięśnia",
+        "od wyjściowej długości (rozciągnięcia) mięśnia"
+      ],
+      "explanation": "Siła skurczu zależy od liczby pobudzonych jednostek motorycznych, częstotliwości ich pobudzania i rozciągnięcia mięśnia przed skurczem.",
+      "sourceExcerpt": "SIŁA SKURCZU ZALEŻY OD: LICZBY JEDN. MOT. BIORĄCYCH UDZIAŁ W SKURCZU, CZĘSTOTLIWOŚCI POBUDZANIA TYCH JEDNOSTEK, STOPNIA ROZCIĄGNIĘCIA MIĘŚN. PRZED SKURCZEM",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-miesnie-rdzen-kregowy-i-odruchy-06",
+      "bookId": "fiszki-profesora",
+      "chapterId": "miesnie-rdzen-kregowy-i-odruchy",
+      "stems": [
+        "Najmniejsza jednostka kurczliwa w komórce mięśniowej to:"
+      ],
+      "correct": [
+        "sarkomer"
+      ],
+      "distractors": [
+        "miofibryla",
+        "miozyna",
+        "pęczek",
+        "błona Z",
+        "aktyna",
+        "płytka"
+      ],
+      "explanation": "Sarkomer to prążek anizotropowy (miozyna) z dwiema połówkami prążka izotropowego (aktyna przyczepiona do błony Z).",
+      "sourceExcerpt": "Sarkomer - najmniejsza jednostka kurczliwa w komórce mięśn. - prążek anizotrop. (miozyna) i sąsiadujące z nim dwie połówki prążka izotrop. (z aktyny)",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-miesnie-rdzen-kregowy-i-odruchy-07",
+      "bookId": "fiszki-profesora",
+      "chapterId": "miesnie-rdzen-kregowy-i-odruchy",
+      "stems": [
+        "Grube białka kurczliwe włókienka mięśniowego to:"
+      ],
+      "correct": [
+        "miozyna"
+      ],
+      "distractors": [
+        "aktyna",
+        "tropomiozyna",
+        "troponina",
+        "koneksyna",
+        "rodopsyna",
+        "kalmodulina"
+      ],
+      "explanation": "Grube filamenty – miozyna; cienkie – aktyna i tropomiozyna.",
+      "sourceExcerpt": "Włókienko mięśniowe składa się z: grubych (miozyna) i cienkich (aktyna i tropomiozyna) białek kurczliwych.",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-miesnie-rdzen-kregowy-i-odruchy-08",
+      "bookId": "fiszki-profesora",
+      "chapterId": "miesnie-rdzen-kregowy-i-odruchy",
+      "stems": [
+        "Co bezpośrednio uruchamia skurcz w mięśniu szkieletowym?"
+      ],
+      "correct": [
+        "związanie jonów wapnia z troponiną"
+      ],
+      "distractors": [
+        "związanie sodu z miozyną",
+        "rozkład acetylocholiny przez MAO",
+        "odłączenie aktyny od błony Z",
+        "wyrzut potasu z komórki mięśniowej",
+        "pobudzenie wrzecionek nerwowo-mięśniowych",
+        "związanie glukozy z tropomiozyną"
+      ],
+      "explanation": "Ca²⁺ wiąże się z troponiną → skurcz; potem pompa wapniowa gromadzi Ca z powrotem w zbiornikach i mięsień się rozkurcza.",
+      "sourceExcerpt": "Pompa wapniowa - Ca wiąże się z troponiną - skurcz, potem Ca znów gromadzi się w „zbiornikach”",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-miesnie-rdzen-kregowy-i-odruchy-09",
+      "bookId": "fiszki-profesora",
+      "chapterId": "miesnie-rdzen-kregowy-i-odruchy",
+      "stems": [
+        "Które receptory odpowiadają za samoregulację napięcia mięśniowego?"
+      ],
+      "correct": [
+        "wrzecionka nerwowo-mięśniowe i ciałka buławkowate"
+      ],
+      "distractors": [
+        "ciałka Meissnera i ciałka blaszkowate Paciniego",
+        "kolby końcowe Krausego i ciałka Ruffiniego",
+        "nocyceptory i termoreceptory skóry",
+        "baroreceptory i chemoreceptory naczyń",
+        "pręciki i czopki siatkówki",
+        "kubki smakowe i opuszka węchowa"
+      ],
+      "explanation": "Wrzecionka (wrażliwe na rozciąganie) i ciałka buławkowate w ścięgnach (wrażliwe na skurczanie) samoregulują napięcie mięśni.",
+      "sourceExcerpt": "SAMOREGULACJA NAPIĘCIA MIĘŚNIOWEGO: WRZECIONKA NERW.-MIĘŚN. (wrażliwe na rozciąganie), CIAŁKA BUŁAWKOWATE w ŚCIĘGNACH (wrażliwe na skurczanie)",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-miesnie-rdzen-kregowy-i-odruchy-10",
+      "bookId": "fiszki-profesora",
+      "chapterId": "miesnie-rdzen-kregowy-i-odruchy",
+      "stems": [
+        "Na co wrażliwe są wrzecionka nerwowo-mięśniowe?"
+      ],
+      "correct": [
+        "na rozciąganie mięśnia"
+      ],
+      "distractors": [
+        "na skurczanie mięśnia",
+        "na ból w ścięgnie",
+        "na temperaturę mięśnia",
+        "na stężenie wapnia",
+        "na ucisk skóry",
+        "na zmianę pH krwi"
+      ],
+      "explanation": "Wrzecionka reagują na rozciąganie; ciałka buławkowate w ścięgnach – na skurczanie.",
+      "sourceExcerpt": "Wrzecionka nerwowo-mięśniowe - wrażliwe na rozciąganie; Ciałka buławkowate w ścięgnach – wrażliwe na skurczanie",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-miesnie-rdzen-kregowy-i-odruchy-11",
+      "bookId": "fiszki-profesora",
+      "chapterId": "miesnie-rdzen-kregowy-i-odruchy",
+      "stems": [
+        "Na co dzieli się układ nerwowy w podziale topograficznym?"
+      ],
+      "correct": [
+        "na ośrodkowy i obwodowy"
+      ],
+      "distractors": [
+        "na somatyczny i autonomiczny",
+        "na współczulny i przywspółczulny",
+        "na piramidowy i pozapiramidowy",
+        "na czuciowy i ruchowy",
+        "na przodomózgowie i tyłomózgowie",
+        "na korowy i podkorowy"
+      ],
+      "explanation": "Topograficznie: ośrodkowy (mózgowie + rdzeń) i obwodowy (nerwy). Czynnościowo: somatyczny (wykonawcze – mięśnie) i autonomiczny (narządy wewnętrzne).",
+      "sourceExcerpt": "PODZIAŁ TOPOGRAFICZNY: 1. UKŁ. NERW. OŚRODKOWY (MÓZGOWIE, RDZEŃ KRĘGOWY) 2. UKŁ. NERW. OBWODOWY (n. czaszk. i n. rdzeniowe)",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-miesnie-rdzen-kregowy-i-odruchy-12",
+      "bookId": "fiszki-profesora",
+      "chapterId": "miesnie-rdzen-kregowy-i-odruchy",
+      "stems": [
+        "Układ nerwowy, którego narządami wykonawczymi są mięśnie (szkieletowe), to układ:"
+      ],
+      "correct": [
+        "somatyczny"
+      ],
+      "distractors": [
+        "autonomiczny",
+        "współczulny",
+        "przywspółczulny",
+        "dokrewny",
+        "limbiczny",
+        "siatkowaty"
+      ],
+      "explanation": "Somatyczny – mięśnie szkieletowe; autonomiczny – czynność narządów wewnętrznych.",
+      "sourceExcerpt": "1. UKŁAD NERWOWY SOMATYCZNY (jego narządami wykonawczymi są mięśnie) 2. UKŁAD NERWOWY AUTONOMICZNY (odpowiada za czynności narządów wewnętrznych)",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-miesnie-rdzen-kregowy-i-odruchy-13",
+      "bookId": "fiszki-profesora",
+      "chapterId": "miesnie-rdzen-kregowy-i-odruchy",
+      "stems": [
+        "Z którego listka zarodkowego rozwija się układ nerwowy?"
+      ],
+      "correct": [
+        "z ektodermy"
+      ],
+      "distractors": [
+        "z endodermy",
+        "z mezodermy",
+        "z mezenchymy",
+        "z trofoblastu",
+        "z kresomózgowia",
+        "z cewy jelitowej"
+      ],
+      "explanation": "Układ nerwowy rozwija się z ektodermy – zewnętrznego listka zarodkowego.",
+      "sourceExcerpt": "UKŁAD NERWOWY ROZWIJA SIĘ Z EKTODERMY (zewnętrznego listka zarodkowego).",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-miesnie-rdzen-kregowy-i-odruchy-14",
+      "bookId": "fiszki-profesora",
+      "chapterId": "miesnie-rdzen-kregowy-i-odruchy",
+      "stems": [
+        "Przodomózgowie dzieli się na:"
+      ],
+      "correct": [
+        "kresomózgowie i międzymózgowie"
+      ],
+      "distractors": [
+        "śródmózgowie i tyłomózgowie",
+        "tyłomózgowie i rdzeniomózgowie",
+        "kresomózgowie i móżdżek",
+        "most i rdzeń przedłużony",
+        "półkule i pień mózgu",
+        "wzgórze i podwzgórze"
+      ],
+      "explanation": "Pęcherzyki mózgowe: przodomózgowie (kresomózgowie + międzymózgowie), śródmózgowie, tyłomózgowie (tyłomózgowie + rdzeniomózgowie).",
+      "sourceExcerpt": "PRZODOMÓZGOWIE a.) kresomózgowie (mózg, 5/6 mózgowia) b.) międzymózgowie; ŚRÓDMÓZGOWIE; TYŁOMÓZGOWIE a.) tyłomózgowie b.) rdzeniomózgowie",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-miesnie-rdzen-kregowy-i-odruchy-15",
+      "bookId": "fiszki-profesora",
+      "chapterId": "miesnie-rdzen-kregowy-i-odruchy",
+      "stems": [
+        "Gdzie w rdzeniu kręgowym leżą jądra ruchowe?"
+      ],
+      "correct": [
+        "w rogach przednich istoty szarej"
+      ],
+      "distractors": [
+        "w rogach tylnych istoty szarej",
+        "w istocie białej sznurów bocznych",
+        "w zwojach rdzeniowych korzeni",
+        "w kanale środkowym rdzenia",
+        "w korzeniach grzbietowych nerwów",
+        "w nici końcowej i ogonie końskim"
+      ],
+      "explanation": "Istota szara w kształcie H: słupy przednie – jądra ruchowe, tylne – czuciowe, boczne – pośrednio-boczne; na zewnątrz istota biała z drogami wstępującymi i zstępującymi.",
+      "sourceExcerpt": "BUDOWA RDZENIA - Wewnątrz subst. szara ... (kształt H - słup przedni (tu jądra ruchowe), tylny (tu jądra czuciowe) i 2 boczne), na zewnątrz substancja biała",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-miesnie-rdzen-kregowy-i-odruchy-16",
+      "bookId": "fiszki-profesora",
+      "chapterId": "miesnie-rdzen-kregowy-i-odruchy",
+      "stems": [
+        "Ile par nerwów rdzeniowych odchodzi od rdzenia kręgowego?"
+      ],
+      "correct": [
+        "31"
+      ],
+      "distractors": [
+        "12",
+        "24",
+        "33",
+        "21",
+        "43",
+        "8"
+      ],
+      "explanation": "31 par: 8 szyjnych, 12 piersiowych, 5 lędźwiowych, 5 krzyżowych i 1 guziczny. (12 par to nerwy czaszkowe.)",
+      "sourceExcerpt": "Odchodzi od niego 31 par n. rdzeniowych (8 szyjnych, 12 piersi., 5 lędźw. i krzyż. i 1 guziczny).",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-miesnie-rdzen-kregowy-i-odruchy-17",
+      "bookId": "fiszki-profesora",
+      "chapterId": "miesnie-rdzen-kregowy-i-odruchy",
+      "stems": [
+        "Budowa metameryczna rdzenia kręgowego oznacza, że:"
+      ],
+      "correct": [
+        "składa się z segmentów, a każdy wysyła parę nerwów"
+      ],
+      "distractors": [
+        "ma budowę ciągłą, bez podziału na żadne odcinki",
+        "jego istota szara leży na zewnątrz istoty białej",
+        "kończy się dopiero na wysokości kości guzicznej",
+        "wszystkie jego nerwy rdzeniowe są wyłącznie ruchowe",
+        "każdy jego segment unerwia jednocześnie całe ciało",
+        "składa się z dwóch półkul połączonych robakiem"
+      ],
+      "explanation": "Rdzeń składa się z segmentów (neuromerów); każdy wysyła dwa nerwy rdzeniowe – prawy i lewy.",
+      "sourceExcerpt": "Ma budowę metameryczną - składa się z segmentów zwanych neuromerami (każdy wysyła 2 n. rdzeniowe (prawy i lewy)",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-miesnie-rdzen-kregowy-i-odruchy-18",
+      "bookId": "fiszki-profesora",
+      "chapterId": "miesnie-rdzen-kregowy-i-odruchy",
+      "stems": [
+        "Które ośrodki leżą w krzyżowym odcinku rdzenia kręgowego?"
+      ],
+      "correct": [
+        "oddawania moczu, defekacji i ejakulacji"
+      ],
+      "distractors": [
+        "ruchów przepony i oddychania",
+        "ruchowe kończyn górnych i dłoni",
+        "odruchów źrenicy i gałki ocznej",
+        "oddechowy, sercowy i naczynioruchowy",
+        "głodu, sytości i pragnienia",
+        "termoregulacji i pocenia się"
+      ],
+      "explanation": "W odcinku krzyżowym (S) – ośrodki oddawania moczu, defekacji i ejakulacji; ośrodek przepony leży w C3–C4, kończyn górnych w C5–Th1.",
+      "sourceExcerpt": "OŚRODKI RDZENIA KRĘGOWEGO: ... a.) ośr. ruchów przepony (C3-4) b.) kończyn górnych (C5-8 i Th1) ... 4.) OŚR. ODDAW. MOCZU, DEFEKACJI i EJAKULACJI (S)",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-miesnie-rdzen-kregowy-i-odruchy-19",
+      "bookId": "fiszki-profesora",
+      "chapterId": "miesnie-rdzen-kregowy-i-odruchy",
+      "stems": [
+        "Odruch to:"
+      ],
+      "correct": [
+        "odpowiedź efektora na bodziec, wyzwolona przez układ nerwowy"
+      ],
+      "distractors": [
+        "każde zachowanie wyuczone przez obserwację innych osób",
+        "dowolny ruch zaplanowany wcześniej w korze ruchowej",
+        "reakcja hormonalna nadnerczy na długotrwały stres",
+        "trwała zmiana wagi synaptycznej w sieci neuronów",
+        "przewodzenie impulsu od efektora z powrotem do receptora",
+        "spontaniczna aktywność mięśnia bez żadnego bodźca"
+      ],
+      "explanation": "Odruch = odpowiedź efektora wywołana bodźcem na receptorze i wyzwolona przez układ nerwowy; drogę impulsu nazywamy łukiem odruchowym.",
+      "sourceExcerpt": "Odruch jest to odpowiedź efektora wywołana przez bodziec działający na receptor i wyzwolona za pośrednictwem ukł. nerwowego",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-miesnie-rdzen-kregowy-i-odruchy-20",
+      "bookId": "fiszki-profesora",
+      "chapterId": "miesnie-rdzen-kregowy-i-odruchy",
+      "stems": [
+        "Jaka jest poprawna kolejność elementów łuku odruchowego?"
+      ],
+      "correct": [
+        "receptor → włókno aferentne → ośrodek → włókno eferentne → efektor"
+      ],
+      "distractors": [
+        "efektor → włókno eferentne → ośrodek → włókno aferentne → receptor",
+        "receptor → włókno eferentne → ośrodek → włókno aferentne → efektor",
+        "receptor → ośrodek → włókno aferentne → włókno eferentne → efektor",
+        "ośrodek → receptor → włókno aferentne → efektor → włókno eferentne",
+        "receptor → włókno aferentne → efektor → ośrodek → włókno eferentne",
+        "włókno aferentne → receptor → ośrodek → efektor → włókno eferentne"
+      ],
+      "explanation": "Aferentne = dośrodkowe (do ośrodka), eferentne = odśrodkowe (od ośrodka do efektora).",
+      "sourceExcerpt": "ŁUK ODRUCHOWY składa się z 5 części: 1.) RECEPTORA 2.) aferentnego (dośrodkowego) włókna 3.) OŚRODKA NERWOWEGO 4.) eferentnego (odśrodkowego) włókna 5.) EFEKTORA",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-miesnie-rdzen-kregowy-i-odruchy-21",
+      "bookId": "fiszki-profesora",
+      "chapterId": "miesnie-rdzen-kregowy-i-odruchy",
+      "stems": [
+        "Którędy włókna eferentne opuszczają rdzeń kręgowy?"
+      ],
+      "correct": [
+        "przez korzenie brzuszne (przednie)"
+      ],
+      "distractors": [
+        "przez korzenie grzbietowe (tylne)",
+        "przez kanał środkowy",
+        "przez zwoje rdzeniowe",
+        "przez nić końcową",
+        "przez sznury tylne istoty białej",
+        "przez spoidło szare"
+      ],
+      "explanation": "Aferentne wchodzą korzeniami grzbietowymi, eferentne wychodzą korzeniami brzusznymi.",
+      "sourceExcerpt": "Włókna aferentne wstępują do rdzenia kręgowego w korzeniach grzbietowych. Włókna eferentne opuszczają rdzeń przez korzenie brzuszne",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-miesnie-rdzen-kregowy-i-odruchy-22",
+      "bookId": "fiszki-profesora",
+      "chapterId": "miesnie-rdzen-kregowy-i-odruchy",
+      "stems": [
+        "Odruch na rozciąganie jest monosynaptyczny, ponieważ:"
+      ],
+      "correct": [
+        "między neuronem czuciowym a ruchowym jest jedna synapsa"
+      ],
+      "distractors": [
+        "bierze w nim udział tylko jeden mięsień kończyny",
+        "do jego wywołania potrzebny jest udział kory mózgowej",
+        "ma dwie synapsy połączone neuronem pośredniczącym",
+        "jest odruchem warunkowym, wyuczonym w dzieciństwie",
+        "działa wyłącznie po jednej stronie ciała",
+        "przebiega zupełnie bez udziału rdzenia kręgowego"
+      ],
+      "explanation": "Monosynaptyczny = jedna synapsa między neuronem czuciowym i ruchowym (odruch na rozciąganie). Odruch zginania jest polisynaptyczny.",
+      "sourceExcerpt": "Jeśli między neuronem czuciowym i ruchowym występuje tylko jedna synapsa (np. odruch na rozciąganie) to jest to łuk odruchowy odruchu monosynaptycznego (przeciwnie niż ... odruch zginania).",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    }
+  ]
+}

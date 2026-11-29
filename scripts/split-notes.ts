@@ -8,7 +8,7 @@ import { resolve } from "node:path";
 
 export const root = resolve(import.meta.dirname, "..");
 export const config = JSON.parse(readFileSync(resolve(root, "quiz.config.json"), "utf8")) as {
-  sources: (string | { url?: string; pdf?: string; title?: string; id?: string; chapter?: string })[];
+  sources: (string | { url?: string; pdf?: string; title?: string; id?: string; chapter?: string; chapters?: { title: string; pages: string }[] })[];
   chapterPattern: string;
   bookAliases?: Record<string, string>;
   /** Visual grouping of books in the app (subject = przedmiot). Order here = display order. */

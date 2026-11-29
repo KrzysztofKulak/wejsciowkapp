@@ -1,0 +1,763 @@
+{
+  "bookId": "fiszki-profesora",
+  "bookTitle": "Fiszki Profesora",
+  "chapterId": "zmysly",
+  "chapterTitle": "Zmysły",
+  "sourceHash": "1cf256f9e252292f80207453e116fbbe3df155bb",
+  "questions": [
+    {
+      "id": "fiszki-profesora-zmysly-01",
+      "bookId": "fiszki-profesora",
+      "chapterId": "zmysly",
+      "stems": [
+        "Czym różni się czucie od percepcji?"
+      ],
+      "correct": [
+        "czucie jest proste, percepcja łączy kilka rodzajów czucia"
+      ],
+      "distractors": [
+        "czucie jest świadome, a percepcja całkowicie nieświadoma",
+        "percepcja dotyczy tylko wzroku, czucie pozostałych zmysłów",
+        "czucie powstaje w korze, a percepcja w rdzeniu kręgowym",
+        "to synonimy – oba słowa oznaczają dokładnie to samo",
+        "percepcja jest prostszym wrażeniem niż czucie",
+        "czucie dotyczy trzewi, a percepcja wyłącznie skóry"
+      ],
+      "explanation": "Czucie = subiektywna ocena bodźca pobudzającego receptory; percepcja = złożone wrażenie z kilku rodzajów czucia, pozwala rozpoznać bodźce i ich źródła.",
+      "sourceExcerpt": "CZUCIE - proste WRAŻENIE ZMYSŁOWE ... PERCEPCJA TO ZŁOŻONE WRAŻENIE ZMYSŁOWE (obejmuje jednocześnie kilka rodzajów czucia - pozwala rozpoznać bodźce i ich źródła).",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-zmysly-02",
+      "bookId": "fiszki-profesora",
+      "chapterId": "zmysly",
+      "stems": [
+        "Czucie z receptorów układu ruchu to czucie:"
+      ],
+      "correct": [
+        "proprioceptywne"
+      ],
+      "distractors": [
+        "teleceptywne",
+        "eksteroceptywne",
+        "interoceptywne",
+        "nocyceptywne",
+        "smakowe",
+        "wzrokowe"
+      ],
+      "explanation": "Teleceptywne – wzrok, węch, słuch; eksteroceptywne – skóra; proprioceptywne – układ ruchu; interoceptywne – czucie trzewne.",
+      "sourceExcerpt": "PODZIAŁ CZUCIA 1.) TELECEPTYWNE (wzrok, węch, słuch) 2.) EKSTEROCEPTYWNE (skóra) 3.) PROPRIOCEPTYWNE (receptory układu ruchu) 4.) INTEROCEPTYWNE (czucie trzewne)",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-zmysly-03",
+      "bookId": "fiszki-profesora",
+      "chapterId": "zmysly",
+      "stems": [
+        "Wzrok, węch i słuch to czucie:"
+      ],
+      "correct": [
+        "teleceptywne"
+      ],
+      "distractors": [
+        "eksteroceptywne",
+        "proprioceptywne",
+        "interoceptywne",
+        "kinestetyczne",
+        "trzewne",
+        "głębokie"
+      ],
+      "explanation": "Telecepcja = odbiór bodźców z odległości.",
+      "sourceExcerpt": "1.) TELECEPTYWNE (wzrok, węch, słuch)",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-zmysly-04",
+      "bookId": "fiszki-profesora",
+      "chapterId": "zmysly",
+      "stems": [
+        "Wewnętrzna, światłoczuła warstwa gałki ocznej to:"
+      ],
+      "correct": [
+        "siatkówka"
+      ],
+      "distractors": [
+        "twardówka",
+        "rogówka",
+        "naczyniówka",
+        "tęczówka",
+        "ciało rzęskowe",
+        "soczewka"
+      ],
+      "explanation": "Trzy warstwy: zewnętrzna włóknista (twardówka, rogówka), pośrednia naczyniowa (naczyniówka, ciało rzęskowe, tęczówka), wewnętrzna światłoczuła (siatkówka).",
+      "sourceExcerpt": "BUDOWA OKA - Trzy warstwy gałki ocznej - 1.) Zewnętrzna - bł. włóknista (twardówka i rogówka) 2.) Pośrednia - bł. naczyniowa 3.) Wewnętrzna - światłoczuła (siatkówka)",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-zmysly-05",
+      "bookId": "fiszki-profesora",
+      "chapterId": "zmysly",
+      "stems": [
+        "Na czym polega akomodacja oka u ssaków?"
+      ],
+      "correct": [
+        "na zmianie krzywizny soczewki"
+      ],
+      "distractors": [
+        "na przesuwaniu soczewki do przodu i do tyłu",
+        "na wydłużaniu gałki ocznej",
+        "na wydłużaniu rogówki",
+        "na zmianie średnicy źrenicy",
+        "na zmianie liczby czopków",
+        "na rozkładzie rodopsyny"
+      ],
+      "explanation": "U ssaków – zmiana krzywizny soczewki (mięsień rzęskowy, więzadełka Zinna); u ryb i płazów soczewka się przesuwa, u ptaków zmienia się rogówka.",
+      "sourceExcerpt": "AKOMODACJA - U ssaków polega na zmianie krzywizny soczewki. Ryby, płazy, węże - soczewka przesuwa się do tyłu i przodu.",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-zmysly-06",
+      "bookId": "fiszki-profesora",
+      "chapterId": "zmysly",
+      "stems": [
+        "Za widzenie barw odpowiadają:"
+      ],
+      "correct": [
+        "czopki (R, G, B)"
+      ],
+      "distractors": [
+        "pręciki",
+        "komórki zwojowe",
+        "komórki poziome",
+        "komórki dwubiegunowe",
+        "włókna nerwu II",
+        "komórki Schwanna"
+      ],
+      "explanation": "Czopki (R, G, B) – widzenie barw i ostre widzenie dzienne; pręciki (ok. 100 mln, dużo czulsze) – widzenie przy słabym świetle.",
+      "sourceExcerpt": "Czopki (cones) odpowiadają za widzenie kolorów. 3 rodzaje czopków: R (red) G (green) B (blue)",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-zmysly-07",
+      "bookId": "fiszki-profesora",
+      "chapterId": "zmysly",
+      "stems": [
+        "Widzenie nocne (skotopowe) odbywa się głównie za pośrednictwem:"
+      ],
+      "correct": [
+        "pręcików, przy słabej ostrości"
+      ],
+      "distractors": [
+        "czopków, przy wysokiej ostrości",
+        "plamki żółtej i czopków",
+        "komórek poziomych siatkówki",
+        "soczewki i ciała rzęskowego",
+        "tęczówki i źrenicy",
+        "czopków wrażliwych na niebieski"
+      ],
+      "explanation": "Widzenie dzienne (fotopowe) – czopki, wysoka ostrość, wymaga silnego światła; nocne (skotopowe) – pręciki, słaba ostrość, ale orientacja w przestrzeni.",
+      "sourceExcerpt": "Widzenie skototopowe (nocne). Głównie za pośrednictwem pręcików. Słaba ostrość ale orientacja w przestrzeni przy niewielkim oświetleniu",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-zmysly-08",
+      "bookId": "fiszki-profesora",
+      "chapterId": "zmysly",
+      "stems": [
+        "Dlaczego widzenie dzienne (fotopowe) ma wysoką rozdzielczość?"
+      ],
+      "correct": [
+        "bo na jedną komórkę zwojową przypada niewiele czopków"
+      ],
+      "distractors": [
+        "bo pręciki są 500 razy czulsze od czopków",
+        "bo działa przy bardzo słabym świetle",
+        "bo komórki poziome wyłączają czopki",
+        "bo wykorzystuje głównie pręciki",
+        "bo soczewka się nie akomoduje",
+        "bo rodopsyna szybko się rozkłada"
+      ],
+      "explanation": "Niski stosunek czopków do komórek zwojowych = mało sumowania sygnałów = wysoka ostrość. Pręciki wiele sygnałów sumują – są czulsze, ale mniej ostre.",
+      "sourceExcerpt": "Widzenie fototopowe (dzienne). Głównie za pośrednictwem czopków. Niski stosunek czopków do komórek zwojowych. Wysoka rozdzielczość wzroku. Wymaga silnego światła",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-zmysly-09",
+      "bookId": "fiszki-profesora",
+      "chapterId": "zmysly",
+      "stems": [
+        "Jaka jest kolejność przekazywania sygnału w siatkówce?"
+      ],
+      "correct": [
+        "fotoreceptor → komórka dwubiegunowa → komórka zwojowa → nerw wzrokowy"
+      ],
+      "distractors": [
+        "komórka zwojowa → fotoreceptor → komórka dwubiegunowa → nerw wzrokowy",
+        "fotoreceptor → komórka zwojowa → komórka dwubiegunowa → nerw wzrokowy",
+        "komórka dwubiegunowa → fotoreceptor → nerw wzrokowy → komórka zwojowa",
+        "fotoreceptor → komórka pozioma → nerw wzrokowy → komórka zwojowa",
+        "nerw wzrokowy → komórka zwojowa → komórka dwubiegunowa → fotoreceptor",
+        "fotoreceptor → nerw wzrokowy → komórka dwubiegunowa → komórka zwojowa"
+      ],
+      "explanation": "Fotoreceptory → komórki dwubiegunowe → komórki zwojowe → pień nerwu wzrokowego; komórki poziome łączą receptory.",
+      "sourceExcerpt": "Fotoreceptory - K. dwubiegunowa - K. zwojowa - Pień n. wzr. Komórki poziome łączą receptory.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-zmysly-10",
+      "bookId": "fiszki-profesora",
+      "chapterId": "zmysly",
+      "stems": [
+        "W ciemności w pręcikach powstaje rodopsyna z retinenu i opsyny. Którą witaminę trzeba dostarczać, by ten proces działał?"
+      ],
+      "correct": [
+        "witaminę A"
+      ],
+      "distractors": [
+        "witaminę D",
+        "witaminę C",
+        "witaminę B12",
+        "witaminę K",
+        "witaminę E",
+        "kwas foliowy"
+      ],
+      "explanation": "Rodopsyna rozkłada się na retinen (pochodną witaminy A) i opsynę; do jej odbudowy potrzebna jest witamina A.",
+      "sourceExcerpt": "REAKCJE FOTOCHEMICZNE: Rodopsyna (ciemność) ---- Retinene ------- Witamina A; Retinene + Opsina ---- Rodopsyna",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-zmysly-11",
+      "bookId": "fiszki-profesora",
+      "chapterId": "zmysly",
+      "stems": [
+        "Czemu służą odruchy bębenkowe (skurcz naprężacza błony bębenkowej i mięśnia strzemiączkowego)?"
+      ],
+      "correct": [
+        "chronią narząd spiralny przed hałasem"
+      ],
+      "distractors": [
+        "wzmacniają bardzo ciche dźwięki",
+        "otwierają trąbkę Eustachiusza",
+        "pozwalają lokalizować źródło dźwięku",
+        "przekazują drgania do schodów przedsionka",
+        "wyrównują ciśnienie po obu stronach błony",
+        "zwiększają czułość na wysokie tony"
+      ],
+      "explanation": "Skurcz obu mięśni zmniejsza przewodzenie dźwięku i chroni narząd Cortiego – ale słabo (ok. 10 dB) i z opóźnieniem, więc nie zawsze wystarcza.",
+      "sourceExcerpt": "Odruchy bębenkowe - dwa mięśnie (naprężacz błony bębenk., m. strzemiączkowy) Skurcz obu zmniejsza przewodzenie dźwięków. Odruch ten zabezpiecza przed uszkodzeniem narz. spiralnego (Cortiego).",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-zmysly-12",
+      "bookId": "fiszki-profesora",
+      "chapterId": "zmysly",
+      "stems": [
+        "W którym przewodzie ślimaka leży narząd Cortiego?"
+      ],
+      "correct": [
+        "w przewodzie ślimakowym"
+      ],
+      "distractors": [
+        "w schodach przedsionka",
+        "w schodach bębenka",
+        "w trąbce Eustachiusza",
+        "w przewodzie słuchowym",
+        "w przewodach półkolistych",
+        "w woreczku przedsionka"
+      ],
+      "explanation": "Błona Reissnera wydziela trzeci kanał – przewód ślimakowy ze śródchłonką; w nim leży narząd Cortiego z błoną nakrywkową.",
+      "sourceExcerpt": "Błona Reissnera wycina trzeci kanał - przewód ślimakowy (tu śródchłonka). W nim narząd Cortiego, a na nim błona nakrywkowa.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-zmysly-13",
+      "bookId": "fiszki-profesora",
+      "chapterId": "zmysly",
+      "stems": [
+        "Jak lokalizujemy źródło niskich dźwięków (poniżej ok. 1 kHz)?"
+      ],
+      "correct": [
+        "porównując czas dotarcia dźwięku do każdego ucha"
+      ],
+      "distractors": [
+        "porównując natężenie dźwięku w obu uszach",
+        "na podstawie odruchu bębenkowego",
+        "przez zmianę krzywizny błony bębenkowej",
+        "wyłącznie przez obracanie głowy",
+        "na podstawie wibracji kości czaszki",
+        "przez narząd równowagi"
+      ],
+      "explanation": "Słyszenie dwuuszne: dla tonów < 1 kHz mózg mierzy różnicę czasu dotarcia, dla > 1 kHz porównuje natężenie w obu uszach.",
+      "sourceExcerpt": "Słyszenie dwuuszne ... 1. Przy tonach mniejszych niż 1kHz – układ nerwowy mierzy czas ... 2. Przy tonach większych niż 1kHz – porównanie natężenia dźwięku",
+      "difficulty": 3,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-zmysly-14",
+      "bookId": "fiszki-profesora",
+      "chapterId": "zmysly",
+      "stems": [
+        "Bardzo głośny hałas może wywołać m.in.:"
+      ],
+      "correct": [
+        "skurcz naczyń, wzrost ciśnienia, słabsze czucie bólu"
+      ],
+      "distractors": [
+        "poprawę ostrości wzroku i percepcji barw",
+        "wyraźne przyspieszenie perystaltyki jelit",
+        "zwiększenie wydzielania soków żołądkowych",
+        "płytszy i znacznie szybszy oddech",
+        "spadek ciśnienia i rozszerzenie naczyń",
+        "wzrost wrażliwości na ból i dotyk"
+      ],
+      "explanation": "Hałas: wolniejsza perystaltyka, mniej soków żołądkowych, zmiana oporu skóry, głębszy i wolniejszy oddech, skurcz naczyń (ciśnienie ↑), przy bardzo dużym natężeniu zaburzenia widzenia, równowagi, oczopląs i audioanalgezja.",
+      "sourceExcerpt": "Poziom natężenie bodźca dźwiękowego: a) Zmniejszenie częstości perystaltyki ... e) Skurcz obwodowych naczyń krwionośnych (wzrost ciśnienia i akcji serca) ... i) Zaburzone czucie bólu - audioanalgezja",
+      "difficulty": 3,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-zmysly-15",
+      "bookId": "fiszki-profesora",
+      "chapterId": "zmysly",
+      "stems": [
+        "Włókna nerwu węchowego kończą się synapsami w:"
+      ],
+      "correct": [
+        "opuszce węchowej, potem m.in. w ciele migdałowatym"
+      ],
+      "distractors": [
+        "korze potylicznej, tak jak drogi wzrokowe",
+        "móżdżku, który koordynuje ruchy głowy",
+        "rdzeniu przedłużonym, obok ośrodka oddechowego",
+        "wzgórzu, tak jak drogi wszystkich innych zmysłów",
+        "zwojach podstawy, które sterują mimiką twarzy",
+        "płacie ciemieniowym, w polu czucia skórnego"
+      ],
+      "explanation": "Węch: włókna kończą się w opuszce węchowej, potem m.in. do ciała migdałowatego, hipokampa, podwzgórza i układu rąbkowego – bez obowiązkowej stacji we wzgórzu.",
+      "sourceExcerpt": "ZMYSŁ POWONIENIA - ... Kończą się w dole przednim czaszki synapsami w opuszce węchowej. Potem biegną ... m.in. do ciała migdałowatego i hipokampa, podwzgórza",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-zmysly-16",
+      "bookId": "fiszki-profesora",
+      "chapterId": "zmysly",
+      "stems": [
+        "Która funkcja NIE jest funkcją skóry?"
+      ],
+      "correct": [
+        "wytwarzanie hormonów tarczycy"
+      ],
+      "distractors": [
+        "ochrona przed wysychaniem i drobnoustrojami",
+        "termoregulacja",
+        "odbiór informacji z otoczenia",
+        "magazynowanie tłuszczu",
+        "produkcja witaminy D",
+        "ochrona tkanek przed czynnikami chorobotwórczymi"
+      ],
+      "explanation": "Skóra: ochrona, termoregulacja, odbiór bodźców, funkcja metaboliczna (magazyn tłuszczu, witamina D).",
+      "sourceExcerpt": "FUNKCJE i BUDOWA SKÓRY 1.) ochrona ... 2.) termoregulacja 3.) odbiór informacji ze środowiska zewnętrznego 4.) Organ metaboliczny (magazyn tłuszczów, miejsce produkcji witaminy D).",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-zmysly-17",
+      "bookId": "fiszki-profesora",
+      "chapterId": "zmysly",
+      "stems": [
+        "Czucie bólu w skórze odbierają:"
+      ],
+      "correct": [
+        "nagie zakończenia nerwowe"
+      ],
+      "distractors": [
+        "ciałka Meissnera",
+        "ciałka Paciniego",
+        "kolby Krausego",
+        "ciałka Ruffiniego",
+        "wrzecionka nerwowo-mięśniowe",
+        "ciałka buławkowate"
+      ],
+      "explanation": "Meissnera – dotyk; Paciniego – ucisk; Krausego – zimno (spadek temperatury); Ruffiniego – ciepło; nagie zakończenia – ból.",
+      "sourceExcerpt": "CZUCIE EKSTEROCEPTYWNE 1.) CIAŁKA DOTYKOWE MEISSNERA 2.) CIAŁKA BLASZKOWATE CZUCIA UCISKU (PACINIEGO) 3.) KOLBY KOŃCOWE KRAUSEGO (spadek temp.) 4.) CIAŁKA ZMYSŁOWE RUFFINIEGO (wzrost temp.) 5.) NAGIE ZAKOŃCZENIA NERWOWE (czucie bólu)",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-zmysly-18",
+      "bookId": "fiszki-profesora",
+      "chapterId": "zmysly",
+      "stems": [
+        "Ciałka Meissnera to mechanoreceptory typu FA I, czyli:"
+      ],
+      "correct": [
+        "szybko adaptujące się, o małym polu recepcji"
+      ],
+      "distractors": [
+        "wolno adaptujące się, o dużym polu recepcji",
+        "szybko adaptujące się, o dużym polu recepcji",
+        "wolno adaptujące się, o małym polu recepcji",
+        "nieadaptujące się receptory bólu",
+        "termoreceptory zimna",
+        "receptory równowagi w błędniku"
+      ],
+      "explanation": "FA I – szybka adaptacja, małe pole (Meissnera, muskanie, opuszki palców); FA II – szybka, duże (Paciniego); SA I – wolna, małe; SA II – wolna, duże (Ruffiniego, silne rozciąganie).",
+      "sourceExcerpt": "FA I – szybka adaptacja, małe pole recepcji (ciałka Meisnera, wrażliwe na muskanie, najwięcej w opuszkach palców).",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-zmysly-19",
+      "bookId": "fiszki-profesora",
+      "chapterId": "zmysly",
+      "stems": [
+        "Które receptory to SA II – wolno adaptujące się, o dużym polu, wrażliwe na silne rozciąganie skóry?"
+      ],
+      "correct": [
+        "ciałka Ruffiniego"
+      ],
+      "distractors": [
+        "ciałka Meissnera",
+        "ciałka Paciniego",
+        "kolby Krausego",
+        "nagie zakończenia nerwowe",
+        "wrzecionka nerwowo-mięśniowe",
+        "receptory w naskórku typu SA I"
+      ],
+      "explanation": "SA II = Ruffiniego w głębokich warstwach skóry, wrażliwe na silne bodźce, np. rozciąganie.",
+      "sourceExcerpt": "SA II – wolna adaptacja, duże pole recepcji (receptory Ruffiniego w głębokich warstwach skóry, wrażliwe na silne bodźce takie jak silne rozciąganie skóry).",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-zmysly-20",
+      "bookId": "fiszki-profesora",
+      "chapterId": "zmysly",
+      "stems": [
+        "Jak częste dotykanie (głaskanie) wpływa na szczury laboratoryjne?"
+      ],
+      "correct": [
+        "rosną i uczą się szybciej, mają lepszą odporność"
+      ],
+      "distractors": [
+        "rosną wolniej, ale lepiej znoszą stres",
+        "stają się bardziej agresywne",
+        "mają słabszy układ immunologiczny",
+        "nie ma to wpływu na rozwój",
+        "uczą się wolniej, ale dłużej żyją",
+        "tracą zachowania płciowe"
+      ],
+      "explanation": "Głaskane szczury rosną i uczą się szybciej, szybciej rozwijają się neuronalnie i mają lepszą odporność.",
+      "sourceExcerpt": "W badaniach laboratoryjnych szczury często dotykane (głaskane): rosną szybciej, uczą się szybciej, mają szybszy rozwój neuronalny, mają lepiej rozwinięty układ immunologiczny",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-zmysly-21",
+      "bookId": "fiszki-profesora",
+      "chapterId": "zmysly",
+      "stems": [
+        "Jak lizanie i iskanie młodych przez matkę wpływa na ich reakcję na stres?"
+      ],
+      "correct": [
+        "zmienia ekspresję genów osi HPA – słabsza reakcja na stres"
+      ],
+      "distractors": [
+        "zmienia samą sekwencję DNA potomstwa",
+        "wzmacnia reakcję osi HPA na stres u potomstwa",
+        "działa wyłącznie przez wzmocnienie mięśni młodych",
+        "nie ma żadnego wpływu na reakcję stresową",
+        "obniża poziom hormonu wzrostu u potomstwa",
+        "zwiększa u potomstwa ryzyko otyłości trzewnej"
+      ],
+      "explanation": "Dotyk matki wpływa na oś podwzgórze–przysadka–nadnercza przez zmianę ekspresji genów w mózgu. Potomstwo „mało czułych” matek ma silniejsze reakcje HPA – a z nimi ryzyko otyłości trzewnej, nadciśnienia, depresji czy uzależnień.",
+      "sourceExcerpt": "Lizanie i iskanie przez matkę wpływa na oś podwzgórze-przysadka-nadnercza (HPA) i jej reaktywność na stres. Ten wpływ to zmiana ekspresji tych genów w mózgu ... Dorosłe osobniki matek „mało czułych” miały silniejsze reakcje HPA",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-zmysly-22",
+      "bookId": "fiszki-profesora",
+      "chapterId": "zmysly",
+      "stems": [
+        "Dlaczego metalowy przedmiot wydaje się zimniejszy od drewnianego o tej samej temperaturze?"
+      ],
+      "correct": [
+        "metal szybciej odbiera ciepło, a receptory czują zmianę temperatury"
+      ],
+      "distractors": [
+        "metal zawsze ma niższą temperaturę niż drewno w tym samym miejscu",
+        "receptory zimna w ogóle nie adaptują się do bodźca",
+        "drewno pobudza receptory bólu i maskuje odczucie zimna",
+        "metal drażni chemicznie termoreceptory, podobnie jak mentol",
+        "receptory ciepła działają dopiero powyżej 45°C",
+        "przy dotyku metalu skóra osiąga zero fizjologiczne"
+      ],
+      "explanation": "Termoreceptory reagują na zmianę temperatury skóry, a metal szybciej odbiera ciepło – stąd wrażenie chłodu. Szybko też się adaptują.",
+      "sourceExcerpt": "Termoreceptory reagują na zmianę temperatury. Przedmioty metalowe wydają się chłodniejsze od drewnianych o tej samej temperaturze ponieważ metal lepiej przewodzi ciepło.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-zmysly-23",
+      "bookId": "fiszki-profesora",
+      "chapterId": "zmysly",
+      "stems": [
+        "„Zero fizjologiczne” to sytuacja, gdy:"
+      ],
+      "correct": [
+        "skóra i otoczenie mają tę samą temperaturę – receptory milczą"
+      ],
+      "distractors": [
+        "temperatura spada poniżej 10°C i włączają się receptory bólu",
+        "receptory zimna i ciepła są pobudzane jednocześnie",
+        "skóra ochładza się do temperatury 0°C",
+        "mentol drażni receptory zimna mimo braku zmiany",
+        "receptory ciepła działają wyłącznie powyżej 35°C",
+        "organizm przestaje całkowicie produkować ciepło"
+      ],
+      "explanation": "Przy zerze fizjologicznym nie ma różnicy temperatur, więc termoreceptory milczą.",
+      "sourceExcerpt": "Gdy temperatura powietrza jest równa temperaturze skóry mówimy o stanie zera fizjologicznego – termoreceptory nie są pobudzane.",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-zmysly-24",
+      "bookId": "fiszki-profesora",
+      "chapterId": "zmysly",
+      "stems": [
+        "Dlaczego receptory bólu adaptują się bardzo wolno?"
+      ],
+      "correct": [
+        "bo muszą stale ostrzegać przed zagrożeniem"
+      ],
+      "distractors": [
+        "bo mają bardzo wysoki próg pobudliwości",
+        "bo nie mają połączeń z mózgiem",
+        "bo są pokryte grubą mieliną",
+        "bo działają tylko przy skrajnych temperaturach",
+        "bo są pobudzane wyłącznie przez opioidy",
+        "bo występują tylko w skórze"
+      ],
+      "explanation": "Nocyceptory podlegają bardzo wolnej adaptacji – ból ma ciągle ostrzegać przed uszkodzeniem.",
+      "sourceExcerpt": "Receptory bólu podlegają bardzo wolnej adaptacji – muszą ciągle ostrzegać przed niebezpieczeństwami.",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-zmysly-25",
+      "bookId": "fiszki-profesora",
+      "chapterId": "zmysly",
+      "stems": [
+        "Jakie substancje obniżają próg pobudliwości nocyceptorów?"
+      ],
+      "correct": [
+        "prostaglandyny i substancja P"
+      ],
+      "distractors": [
+        "enkefaliny i beta-endorfina",
+        "acetylocholina i GABA",
+        "melatonina i serotonina z szyszynki",
+        "insulina i glukagon",
+        "rodopsyna i witamina A",
+        "oksytocyna i wazopresyna"
+      ],
+      "explanation": "Prostaglandyny i substancja P uwrażliwiają receptory bólu; opioidy (enkefaliny, beta-endorfina, dynorfina) działają przeciwbólowo przez receptory opioidowe.",
+      "sourceExcerpt": "Prostaglandyny i substancja P obniżają próg pobudliwości nocyceptorów.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-zmysly-26",
+      "bookId": "fiszki-profesora",
+      "chapterId": "zmysly",
+      "stems": [
+        "Ból piekący, rozlany, trudny do umiejscowienia, trwający dłużej niż bodziec, przewodzą:"
+      ],
+      "correct": [
+        "wolne, bezmielinowe włókna typu C"
+      ],
+      "distractors": [
+        "szybkie włókna z mieliną",
+        "włókna ruchowe alfa",
+        "włókna przedzwojowe",
+        "włókna nerwu wzrokowego",
+        "włókna przewodzące dotyk",
+        "włókna układu piramidowego"
+      ],
+      "explanation": "Włókna z mieliną (szybkie) – ból ostry, kłujący; bezmielinowe typu C (wolne) – ból piekący, rozlany, z pobudzeniem emocji; tą drogą idzie też ból trzewny.",
+      "sourceExcerpt": "b) bezmielinowe – wolniejsze (2,5 m/s) włókna typu C. Ich pobudzenie daje ból piekący, rozlany, trudny do umiejscowienia.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-zmysly-27",
+      "bookId": "fiszki-profesora",
+      "chapterId": "zmysly",
+      "stems": [
+        "W którym narządzie są przewody półkoliste, łagiewka i woreczek z kryształkami węglanu wapnia?"
+      ],
+      "correct": [
+        "w błędniku"
+      ],
+      "distractors": [
+        "w ślimaku",
+        "w uchu środkowym",
+        "w siatkówce",
+        "w opuszce węchowej",
+        "w kubkach smakowych",
+        "w torebkach stawowych"
+      ],
+      "explanation": "Błędnik: trzy przewody półkoliste (z bańkami i osklepkiem) oraz przedsionek z łagiewką i woreczkiem, w których kamyczki uciskają błonę zależnie od pozycji ciała.",
+      "sourceExcerpt": "BŁĘDNIK - błędnik kostny, a wewnątrz błoniasty (3 prz. półkoliste ...) ... Przedsionek obejmujący wydłużoną łagiewkę i kulisty woreczek - tu plamki pokryte ... bł. kamyczkową.",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-zmysly-28",
+      "bookId": "fiszki-profesora",
+      "chapterId": "zmysly",
+      "stems": [
+        "Kinestezja to zdolność:"
+      ],
+      "correct": [
+        "czucia położenia i ruchu ciała"
+      ],
+      "distractors": [
+        "rozpoznawania smaków na języku",
+        "lokalizowania źródła dźwięku",
+        "widzenia w ciemności",
+        "odczuwania bólu trzewnego",
+        "rozpoznawania twarzy",
+        "kojarzenia bodźców z różnych zmysłów"
+      ],
+      "explanation": "Kinestezję zapewniają receptory w torebkach stawowych i więzadłach; wraz z receptorami mięśni i równowagi tworzy czucie głębokie (propriocepcję).",
+      "sourceExcerpt": "KINESTEZJA to zdolność odczuwania ułożenia części ciała i ich ruchu oraz odczuwania oporu pokonywanego przez pracujące mięśnie.",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-zmysly-29",
+      "bookId": "fiszki-profesora",
+      "chapterId": "zmysly",
+      "stems": [
+        "Dlaczego przy chorobie narządu wewnętrznego ból może „promieniować” do skóry odległej okolicy ciała?"
+      ],
+      "correct": [
+        "impulsy z trzewi i skóry zbiegają się w tych samych neuronach rdzenia"
+      ],
+      "distractors": [
+        "narządy wewnętrzne mają własne nocyceptory ukryte w skórze",
+        "ból trzewny przewodzą do mózgu włókna nerwu wzrokowego",
+        "skóra przejmuje na pewien czas funkcję chorego narządu",
+        "receptory bólu bardzo szybko adaptują się do bodźca",
+        "układ autonomiczny ma własne, odrębne drogi czuciowe",
+        "mózg w ogóle nie odbiera bólu pochodzącego z trzewi"
+      ],
+      "explanation": "Konwergencja impulsów trzewnych i skórnych w rogach tylnych rdzenia oraz metameryczne unerwienie dają przeczulicę skóry i promieniowanie trzewno-skórne.",
+      "sourceExcerpt": "Dzięki konwergencji ... neurony czuciowe w rogach tylnych stają się bardziej pobudliwe. Przez metameryczne unerwienie skóry i narządów wewnętrznych te impulsy łączą się wywołując przeczulicę skóry i promieniowanie bólu",
+      "difficulty": 3,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    }
+  ]
+}

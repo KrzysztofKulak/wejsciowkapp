@@ -911,3 +911,35 @@ Niekoniecznie: Sportowcy, którzy sobie samoutrudniają, mają zwykle lepsze wy
 - generowanie przyczyn dodatkowych
 - ułatwianie zadania innym
 - unikanie sprawowania kontroli
+# Wykład 6. Ja i inni. Autoprezentacja
+
+Autoprezentacja - Zmiany zachowania sterowane dążeniem do zwiększenia własnej mocy społecznej, poprzez kształtowanie pożądanego wizerunku “ja” w oczach innych.
+
+Pięć strategii autoprezentacji: 
+
+ingracjacja - kreowanie wizerunku człowieka atrakcyjnego poprzez podnoszenie atrakcyjności własnej w oczach partnera (konformizm, schlebianie, podwyższanie własnej wartości)
+
+ZASTRASZANIE – kreowanie wizerunku osoby niebezpiecznej (egzaminator, szef, „zrobię scenę”, ale także: „ucieknę z domu”, „zabiję się”)
+
+AUTOPROMOCJA – kreowanie wizerunku człowieka kompetentnego (raczej niż sympatycznego – różnica z ingracjacją).
+
+Ryzyko: jednoczesne atrybucje dyspozycji społecznych: zarozumialstwo, narcyzm, brak skromności.
+
+KREOWANIE WIZERUNKU OSOBY DOSKONAŁEJ MORALNIE – skuteczna tylko poprzez czyny, nie przez deklaracje werbalne
+
+DEMONSTROWANIE BRAKU KOMPETENCJI I ZALEŻNOŚCI – autoprezentacja własnej bezradności („nie potrafię wbijać gwoździ”, „udawanie głupiego”)
+
+## Sekwencyjny model Leary’ego i Kowalski
+
+### 3 motywy działań autoprezentacyjnych
+
+osiągnięcie korzyści materialnych lub
+społecznych
+
+podwyższenie samooceny [bezpośrednio i
+poprzez późniejsze reakcje otoczenia]
+
+kształtowanie pożądanej tożsamości
+osobistej (Jak powinien zachowywać się
+polityk? Jak powinien reagować
+nauczyciel? itp.)

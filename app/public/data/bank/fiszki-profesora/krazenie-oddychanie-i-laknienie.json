@@ -1,0 +1,321 @@
+{
+  "bookId": "fiszki-profesora",
+  "bookTitle": "Fiszki Profesora",
+  "chapterId": "krazenie-oddychanie-i-laknienie",
+  "chapterTitle": "Krążenie, oddychanie i łaknienie",
+  "sourceHash": "562320b720c36da6c93e78d3d8c82946728aaa70",
+  "questions": [
+    {
+      "id": "fiszki-profesora-krazenie-oddychanie-i-laknienie-01",
+      "bookId": "fiszki-profesora",
+      "chapterId": "krazenie-oddychanie-i-laknienie",
+      "stems": [
+        "Które z poniższych NIE jest funkcją układu krwionośnego?"
+      ],
+      "correct": [
+        "przewodzenie impulsów nerwowych do mięśni"
+      ],
+      "distractors": [
+        "transport tlenu do tkanek i dwutlenku węgla do płuc",
+        "transport hormonów i witamin",
+        "wyrównywanie pH i temperatury w tkankach",
+        "obrona przed drobnoustrojami",
+        "usuwanie toksyn przez przeciwciała",
+        "transport produktów przemiany materii do nerek"
+      ],
+      "explanation": "Krew transportuje gazy, substancje energetyczne, produkty przemiany, hormony i witaminy, wyrównuje ciśnienie osmotyczne, pH i temperaturę oraz broni przed drobnoustrojami i toksynami.",
+      "sourceExcerpt": "FUNKCJE UKŁADU KRWIONOŚNEGO: 1.) Transport tlenu do tkanek 2.) Transport dwutlenku węgla do płuc ... 7.) Wyrównuje ph ... 9.) Stanowi zaporę przed inwazją drobnoustr.",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-krazenie-oddychanie-i-laknienie-02",
+      "bookId": "fiszki-profesora",
+      "chapterId": "krazenie-oddychanie-i-laknienie",
+      "stems": [
+        "Gdzie leży ośrodek zwalniający pracę serca?"
+      ],
+      "correct": [
+        "w rdzeniu przedłużonym"
+      ],
+      "distractors": [
+        "w rdzeniu kręgowym (odcinek piersiowy)",
+        "w móżdżku i robaku móżdżku",
+        "w korze ruchowej płata czołowego",
+        "w szyszynce i nadwzgórzu",
+        "w zwojach podstawy",
+        "w moście (ośrodek pneumotaksyczny)"
+      ],
+      "explanation": "Ośrodek sercowy: przyspieszający – w rdzeniu kręgowym, zwalniający – w rdzeniu przedłużonym (neurony nerwu błędnego).",
+      "sourceExcerpt": "Ośrodek sercowy - przyspieszający (rdz. kręgowy) i zwalniający (rdzeń przedłużony - neurony n. błędnego).",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-krazenie-oddychanie-i-laknienie-03",
+      "bookId": "fiszki-profesora",
+      "chapterId": "krazenie-oddychanie-i-laknienie",
+      "stems": [
+        "Gdzie leżą baroreceptory informujące ośrodki krążenia o ciśnieniu krwi?"
+      ],
+      "correct": [
+        "w łuku aorty i tętnicach szyjnych"
+      ],
+      "distractors": [
+        "w lewej komorze serca",
+        "w pęcherzykach płucnych",
+        "w kłębuszkach nerkowych nerek",
+        "w siatkówce oka i naczyniówce",
+        "w opuszce węchowej mózgu",
+        "w skórze dłoni i stóp"
+      ],
+      "explanation": "Ośrodki sercowe odbierają impulsy z kory, podwzgórza i z baroreceptorów w łuku aorty i zatokach tętnic szyjnych.",
+      "sourceExcerpt": "(barorec. w ścian. naczyń - łuk aorty i zatoki tętnic szyjn. wewnętrz.)",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-krazenie-oddychanie-i-laknienie-04",
+      "bookId": "fiszki-profesora",
+      "chapterId": "krazenie-oddychanie-i-laknienie",
+      "stems": [
+        "Jak noradrenalina i acetylocholina wpływają na serce?"
+      ],
+      "correct": [
+        "noradrenalina pobudza serce, acetylocholina je hamuje"
+      ],
+      "distractors": [
+        "acetylocholina pobudza serce, noradrenalina je hamuje",
+        "obie substancje przyspieszają pracę serca",
+        "obie substancje zwalniają pracę serca",
+        "działają tylko na naczynia, a nie na serce",
+        "noradrenalina zmienia tylko siłę, acetylocholina częstość",
+        "żadna z nich nie wpływa na pobudliwość serca"
+      ],
+      "explanation": "Noradrenalina (współczulny) działa dodatnio, acetylocholina (przywspółczulny, nerw błędny) – ujemnie na wszystkie cztery parametry pracy serca.",
+      "sourceExcerpt": "CZYNNIKI NERWOWE i HUMORALNE ZMIENIAJĄ: 1.) Siłę skurczów 2.) Częstotliwość skurczów 3.) Przewodzenie stanu czynnego 4.) Pobudliwość. NORADR. działa dodatn., ACETYLOCH. ujemnie na wszyst.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-krazenie-oddychanie-i-laknienie-05",
+      "bookId": "fiszki-profesora",
+      "chapterId": "krazenie-oddychanie-i-laknienie",
+      "stems": [
+        "Jak ośrodek naczynioruchowy wpływa na krążenie?"
+      ],
+      "correct": [
+        "zmienia światło tętniczek, a więc opór naczyń"
+      ],
+      "distractors": [
+        "zmienia częstość i głębokość oddechów",
+        "zmienia liczbę czerwonych krwinek we krwi",
+        "reguluje wydzielanie insuliny przez trzustkę",
+        "kurczy mięśnie szkieletowe kończyn",
+        "otwiera i zamyka zastawki serca",
+        "zmienia pH krwi przez nerki"
+      ],
+      "explanation": "Ośrodek naczynioruchowy (części presyjna i depresyjna) reguluje światło tętniczek, a więc opór naczyniowy i ciśnienie.",
+      "sourceExcerpt": "Ośrodek naczynioruchowy - skurcz i rozkurcz m. gładkich w ścian. małych tętniczek zmienia opór naczyn.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-krazenie-oddychanie-i-laknienie-06",
+      "bookId": "fiszki-profesora",
+      "chapterId": "krazenie-oddychanie-i-laknienie",
+      "stems": [
+        "Co powstaje w mięśniach przy niedoborze tlenu (oddychanie beztlenowe) i odpowiada za zmęczenie?"
+      ],
+      "correct": [
+        "kwas mlekowy"
+      ],
+      "distractors": [
+        "dwutlenek węgla i woda",
+        "glukoza",
+        "kwas glutaminowy",
+        "acetylocholina",
+        "mocznik",
+        "glikogen"
+      ],
+      "explanation": "Przy deficycie tlenu oddychanie beztlenowe daje kwas mlekowy – stąd zmęczenie mięśni. Oddychanie tlenowe: glukoza + O₂ → CO₂ + H₂O + energia.",
+      "sourceExcerpt": "Gdy deficyt tlenu to w wyniku oddych. beztlenowego powstaje kwas mlekowy (zmęczenie).",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-krazenie-oddychanie-i-laknienie-07",
+      "bookId": "fiszki-profesora",
+      "chapterId": "krazenie-oddychanie-i-laknienie",
+      "stems": [
+        "Gdzie znajduje się ośrodek oddechowy (wdechu i wydechu)?"
+      ],
+      "correct": [
+        "w rdzeniu przedłużonym"
+      ],
+      "distractors": [
+        "w moście (pneumotaksyczny)",
+        "w podwzgórzu",
+        "w korze czołowej",
+        "w móżdżku i robaku",
+        "w rdzeniu kręgowym",
+        "we wzgórzu"
+      ],
+      "explanation": "Ośrodek oddechowy – rdzeń przedłużony; w moście leży ośrodek pneumotaksyczny, który zwrotnie hamuje ośrodek wdechu.",
+      "sourceExcerpt": "REGULACJA ODDYCHANIA - Ośrodek oddechowy w rdzeniu przedłużonym (tu ośr. wdechu i wydechu), w moście ośr. pneumotaksyczny - hamuje zwrotnie ośrodek wdechu na 1-2 s.",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-krazenie-oddychanie-i-laknienie-08",
+      "bookId": "fiszki-profesora",
+      "chapterId": "krazenie-oddychanie-i-laknienie",
+      "stems": [
+        "Ośrodek pneumotaksyczny w moście:"
+      ],
+      "correct": [
+        "zwrotnie hamuje ośrodek wdechu"
+      ],
+      "distractors": [
+        "pobudza wydzielanie adrenaliny",
+        "przyspiesza pracę serca",
+        "reguluje głód i sytość",
+        "kontroluje mięśnie szkieletowe kończyn",
+        "odbiera bodźce bólowe",
+        "wydziela hormony tarczycy"
+      ],
+      "explanation": "Hamując ośrodek wdechu na 1–2 s, ośrodek pneumotaksyczny rytmizuje oddychanie.",
+      "sourceExcerpt": "w moście ośr. pneumotaksyczny - hamuje zwrotnie ośrodek wdechu na 1-2 s.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-krazenie-oddychanie-i-laknienie-09",
+      "bookId": "fiszki-profesora",
+      "chapterId": "krazenie-oddychanie-i-laknienie",
+      "stems": [
+        "Co moduluje aktywność ośrodka wdechu?"
+      ],
+      "correct": [
+        "impulsy z receptorów i zmiany pH krwi"
+      ],
+      "distractors": [
+        "wyłącznie świadoma decyzja o oddechu",
+        "poziom melatoniny w nocy",
+        "stężenie hormonów tarczycy",
+        "ilość światła docierająca do oka",
+        "temperatura skóry dłoni",
+        "napięcie mięśni szkieletowych"
+      ],
+      "explanation": "Ośrodek wdechu reaguje na impulsy z receptorów i na zmiany pH (podrażnienie chemodetektorów) – np. przy wzroście CO₂.",
+      "sourceExcerpt": "Modulacja aktywności ośrodka wdechu: 1.) impulsy z receptorów 2.) zmiany pH (podrażnienie chemodetektorów)",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-krazenie-oddychanie-i-laknienie-10",
+      "bookId": "fiszki-profesora",
+      "chapterId": "krazenie-oddychanie-i-laknienie",
+      "stems": [
+        "Gdzie leży ośrodek pokarmowy (głodu i sytości)?"
+      ],
+      "correct": [
+        "w podwzgórzu"
+      ],
+      "distractors": [
+        "w móżdżku",
+        "w rdzeniu przedłużonym",
+        "w płacie potylicznym",
+        "w szyszynce",
+        "w zwojach podstawy",
+        "w żołądku"
+      ],
+      "explanation": "Ośrodek głodu i sytości jest w podwzgórzu; układ limbiczny hamuje ośrodek głodu, a kora i inne ośrodki mogą go hamować lub pobudzać.",
+      "sourceExcerpt": "KONTROLA nad ILOŚCIĄ SPOŻ. POKARMÓW: OŚR. POKARMOWY W PODWZGÓRZU (głodu, sytości). Ukł. limbiczny hamuje ośrodek głodu.",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-krazenie-oddychanie-i-laknienie-11",
+      "bookId": "fiszki-profesora",
+      "chapterId": "krazenie-oddychanie-i-laknienie",
+      "stems": [
+        "Który czynnik pobudza łaknienie?"
+      ],
+      "correct": [
+        "niskie stężenie glukozy we krwi"
+      ],
+      "distractors": [
+        "cholecystokinina",
+        "insulina",
+        "rozciągnięte ściany przewodu pokarmowego",
+        "peptyd uwalniający gastrynę",
+        "pełny żołądek",
+        "wysoki poziom glukozy"
+      ],
+      "explanation": "Łaknienie pobudzają peptydy opioidowe i niska glukoza (mechanizm glukostatyczny w podwzgórzu); hamują cholecystokinina, peptyd uwalniający gastrynę, insulina i rozciągnięcie przewodu.",
+      "sourceExcerpt": "HAMOWANIE ŁAKNIENIA - cholecystokinina, peptyd uwaln. gastrynę i insulina. Rozciągnięte ściany przewodu. POBUDZANIE ŁAKNIENIA - peptydy opioidowe, niskie stęż. glukozy we krwi",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-krazenie-oddychanie-i-laknienie-12",
+      "bookId": "fiszki-profesora",
+      "chapterId": "krazenie-oddychanie-i-laknienie",
+      "stems": [
+        "Cholecystokinina:"
+      ],
+      "correct": [
+        "hamuje łaknienie"
+      ],
+      "distractors": [
+        "pobudza łaknienie",
+        "obniża próg bólu",
+        "wywołuje sen",
+        "przyspiesza pracę serca",
+        "pobudza ośrodek oddechowy",
+        "zwiększa wydzielanie hormonu wzrostu"
+      ],
+      "explanation": "Cholecystokinina, peptyd uwalniający gastrynę, insulina i rozciągnięcie ścian przewodu pokarmowego hamują łaknienie.",
+      "sourceExcerpt": "HAMOWANIE ŁAKNIENIA - cholecystokinina, peptyd uwaln. gastrynę i insulina.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    }
+  ]
+}

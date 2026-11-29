@@ -1,0 +1,711 @@
+{
+  "bookId": "fiszki-profesora",
+  "bookTitle": "Fiszki Profesora",
+  "chapterId": "mozgowie",
+  "chapterTitle": "Mózgowie",
+  "sourceHash": "1f2c8e8d7a7e13ba209fb8fb69cad29772a1da9e",
+  "questions": [
+    {
+      "id": "fiszki-profesora-mozgowie-01",
+      "bookId": "fiszki-profesora",
+      "chapterId": "mozgowie",
+      "stems": [
+        "Z czego składa się pień mózgu?"
+      ],
+      "correct": [
+        "z rdzenia przedłużonego, mostu i śródmózgowia"
+      ],
+      "distractors": [
+        "z móżdżku, mostu i wzgórza",
+        "z kresomózgowia i międzymózgowia",
+        "z podwzgórza, przysadki i szyszynki",
+        "z rdzenia przedłużonego i rdzenia kręgowego",
+        "z ciała modzelowatego i hipokampa",
+        "z zwojów podstawy i wzgórza"
+      ],
+      "explanation": "Pień mózgu = rdzeń przedłużony + most + śródmózgowie; od przodu łączy się z półkulami, od góry z móżdżkiem, z tyłu przechodzi w rdzeń kręgowy.",
+      "sourceExcerpt": "PIEŃ MÓZGU składa się z rdzenia przedłużonego, mostu, śródmózgowia",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-mozgowie-02",
+      "bookId": "fiszki-profesora",
+      "chapterId": "mozgowie",
+      "stems": [
+        "Gdzie leży ośrodek oddechowy, pobudzany przez CO₂ i nerw błędny?"
+      ],
+      "correct": [
+        "w rdzeniu przedłużonym"
+      ],
+      "distractors": [
+        "w móżdżku",
+        "w korze czołowej",
+        "we wzgórzu",
+        "w zwojach podstawy",
+        "w hipokampie",
+        "w ciele modzelowatym"
+      ],
+      "explanation": "Rdzeń przedłużony: ośrodki oddechowy, regulacji serca, naczynioruchowy, wydzielania potu, odruchy ssania, połykania, kaszlu, wymiotów.",
+      "sourceExcerpt": "FUNKCJE Rdzenia przedłużonego - ODRUCHY - ssanie, żucie, kaszel, połykanie ... OŚR. ODDECHOWY (pobudz. przez CO2 i n. błędny), REGULACJA CZYNNOŚCI SERCA",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-mozgowie-03",
+      "bookId": "fiszki-profesora",
+      "chapterId": "mozgowie",
+      "stems": [
+        "Odruchy ssania, żucia, kaszlu, połykania i wymiotów są związane z:"
+      ],
+      "correct": [
+        "rdzeniem przedłużonym"
+      ],
+      "distractors": [
+        "móżdżkiem",
+        "płatem czołowym",
+        "podwzgórzem",
+        "zwojami podstawy",
+        "układem limbicznym",
+        "płatem potylicznym"
+      ],
+      "explanation": "To odruchy rdzenia przedłużonego – części pnia mózgu odpowiedzialnej za podstawowe funkcje życiowe.",
+      "sourceExcerpt": "ODRUCHY - ssanie, żucie, kaszel, połykanie, mruganie powiekami, wymioty, ruchy oddechowe.",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-mozgowie-04",
+      "bookId": "fiszki-profesora",
+      "chapterId": "mozgowie",
+      "stems": [
+        "Która struktura bierze udział w powstawaniu marzeń sennych (REM) i odpowiada za paraliż senny?"
+      ],
+      "correct": [
+        "most"
+      ],
+      "distractors": [
+        "móżdżek",
+        "rdzeń kręgowy",
+        "płat ciemieniowy",
+        "ciało modzelowate",
+        "zwoje podstawy",
+        "przysadka"
+      ],
+      "explanation": "Most gra rolę w czasie snu (REM) i odpowiada za porażenie przysenne – porażenie mięśni przy pełnej świadomości.",
+      "sourceExcerpt": "MOST ... Gra też rolę w czasie snu – tu powstają marzenia senne (REM). Most odpowiada za porażenie przysenne (paraliż senny)",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-mozgowie-05",
+      "bookId": "fiszki-profesora",
+      "chapterId": "mozgowie",
+      "stems": [
+        "Miejsce sinawe (locus coeruleus) w moście:"
+      ],
+      "correct": [
+        "produkuje noradrenalinę, udział w reakcji stresowej"
+      ],
+      "distractors": [
+        "produkuje dopaminę i steruje ruchami dowolnymi",
+        "wydziela melatoninę i reguluje rytm snu",
+        "koordynuje ruchy dowolne razem z korą",
+        "odbiera bodźce węchowe z opuszki węchowej",
+        "wytwarza hormony uwalniające dla przysadki",
+        "produkuje acetylocholinę dla mięśni szkieletowych"
+      ],
+      "explanation": "Locus coeruleus produkuje noradrenalinę; uczestniczy w reakcji stresowej, wzmacnianiu lęku i stresu pourazowego.",
+      "sourceExcerpt": "Tu produkcja noradrenaliny ... locus coeruleus (miejsce sinawe). Udział w wyzwalaniu reakcji stresowej, wzmacnianiu zachowań lękowych i stresu pourazowego.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-mozgowie-06",
+      "bookId": "fiszki-profesora",
+      "chapterId": "mozgowie",
+      "stems": [
+        "Główna funkcja móżdżku to:"
+      ],
+      "correct": [
+        "koordynacja ruchów dowolnych"
+      ],
+      "distractors": [
+        "regulacja temperatury ciała",
+        "wydzielanie hormonów tropowych",
+        "ośrodek mowy i pisania",
+        "odbiór bodźców wzrokowych",
+        "kontrola głodu i sytości",
+        "pamięć długotrwała"
+      ],
+      "explanation": "Móżdżek współdziała z korą w wykonywaniu ruchów – koordynuje ruchy dowolne.",
+      "sourceExcerpt": "MÓŻDŻEK ... FUNKCJA: (współdziała z korą mózgową w wykonyw. ruchów) KOORDYNACJA RUCHÓW DOWOLNYCH",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-mozgowie-07",
+      "bookId": "fiszki-profesora",
+      "chapterId": "mozgowie",
+      "stems": [
+        "Brak koordynacji ruchów po uszkodzeniu móżdżku to:"
+      ],
+      "correct": [
+        "ataksja"
+      ],
+      "distractors": [
+        "atonia",
+        "astenia",
+        "afazja",
+        "akinezja",
+        "agnozja",
+        "amnezja"
+      ],
+      "explanation": "Uszkodzenie móżdżku: atonia (zaburzenie napięcia), ataksja (brak koordynacji), astazja (drżenie), astenia (szybkie męczenie).",
+      "sourceExcerpt": "Braku móżdżku - zaburz. napięci mięśni (atonia), brak koordynacji ruchów (ataksja), drżenie (astazja) ... szybkie męczenie się (astenia)",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-mozgowie-08",
+      "bookId": "fiszki-profesora",
+      "chapterId": "mozgowie",
+      "stems": [
+        "Móżdżkowy zespół poznawczo-emocjonalny (zespół Schmahmanna) pokazuje, że móżdżek:"
+      ],
+      "correct": [
+        "bierze udział też w myśleniu i emocjach"
+      ],
+      "distractors": [
+        "odpowiada wyłącznie za utrzymanie równowagi",
+        "steruje tylko odruchami rdzeniowymi",
+        "nie ma żadnego wpływu na zachowanie",
+        "jest ośrodkiem głodu i sytości",
+        "wytwarza hormony płciowe i wzrostu",
+        "odbiera i analizuje bodźce słuchowe"
+      ],
+      "explanation": "CCAS: zaburzenia planowania, myślenia abstrakcyjnego, pamięci roboczej, uwagi, mowy i afektu – móżdżek to nie tylko ruch.",
+      "sourceExcerpt": "Móżdżkowy zespół poznawczo-emocjonalny (CCAS, zespół Schmahmanna). Zespół deficytów poznawczych, postrzegania przestrzennego oraz afektu.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-mozgowie-09",
+      "bookId": "fiszki-profesora",
+      "chapterId": "mozgowie",
+      "stems": [
+        "Wzgórki dolne (tylne) blaszki czworaczej śródmózgowia są związane z:"
+      ],
+      "correct": [
+        "odruchami słuchowymi (zwrot głowy ku dźwiękowi)"
+      ],
+      "distractors": [
+        "odruchami oka i źrenicy na światło",
+        "koordynacją ruchów dowolnych kończyn",
+        "wydzielaniem melatoniny w nocy",
+        "regulacją głodu i sytości",
+        "odruchem kaszlu i połykania",
+        "pamięcią krótkotrwałą i węchem"
+      ],
+      "explanation": "Wzgórki tylne – odruchy słuchowe; wzgórki przednie – drogi wzrokowe (odruchy oka i źrenicy).",
+      "sourceExcerpt": "Pokrywa - w postaci blaszki czworaczej. Wzgórki tylne związane z odruch. słuchowymi np. zwrot głowy w kierunku dźwięku. Wzgórki przednie związane są z drog. wzrokowymi",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-mozgowie-10",
+      "bookId": "fiszki-profesora",
+      "chapterId": "mozgowie",
+      "stems": [
+        "Twór siatkowaty:"
+      ],
+      "correct": [
+        "reguluje pobudzenie, czuwanie i sen"
+      ],
+      "distractors": [
+        "wytwarza mielinę dla włókien pnia mózgu",
+        "jest ośrodkiem mowy w płacie czołowym",
+        "łączy obie półkule mózgu w głębi",
+        "jest zbudowany z kory wzrokowej",
+        "wydziela hormony tropowe do krwi",
+        "odbiera wyłącznie bodźce smakowe z języka"
+      ],
+      "explanation": "Twór siatkowaty to rozproszony system: koordynuje ruchy, pobudza lub hamuje neurony rdzenia, wspomaga podwzgórze w kontroli czuwania i snu (np. wzbudza go zimna woda na twarz).",
+      "sourceExcerpt": "TWÓR SIATKOWATY ... warunkuje wzbudzanie /pobudzanie lub hamowanie/ neuronów rdzenia i wspomaga podwzgórze w kontroli stanu czuwania, odprężenia czy snu.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-mozgowie-11",
+      "bookId": "fiszki-profesora",
+      "chapterId": "mozgowie",
+      "stems": [
+        "Układ siatkowy wstępujący pobudzający (RAS):"
+      ],
+      "correct": [
+        "pobudza korę i podtrzymuje czuwanie"
+      ],
+      "distractors": [
+        "wygasza aktywność mózgu i wywołuje sen",
+        "steruje wyłącznie oddechem i krążeniem",
+        "koordynuje ruchy dowolne z móżdżkiem",
+        "przekazuje bodźce węchowe do hipokampa",
+        "wytwarza melatoninę w nocy",
+        "kontroluje skurcze macicy przy porodzie"
+      ],
+      "explanation": "RAS pobudza korę; układ wstępujący hamujący (wzgórza) działa odwrotnie – wygasza aktywność, sprzyja senności. Część zstępująca wpływa na oddech, krążenie i napięcie mięśni.",
+      "sourceExcerpt": "układ siatkowy wstępujący pobudzający (RAS) – prowadzi impulsację do kory mózgowej ...; układ wstępujący hamujący – działa antagonistycznie do RAS, wygasza aktywność ... (sen)",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-mozgowie-12",
+      "bookId": "fiszki-profesora",
+      "chapterId": "mozgowie",
+      "stems": [
+        "Która struktura (ok. 4 g) zarządza autonomicznym układem nerwowym i zawiera ośrodki głodu, sytości, pragnienia oraz agresji i ucieczki?"
+      ],
+      "correct": [
+        "podwzgórze"
+      ],
+      "distractors": [
+        "wzgórze",
+        "szyszynka",
+        "móżdżek",
+        "hipokamp",
+        "zwoje podstawy",
+        "rdzeń przedłużony"
+      ],
+      "explanation": "Podwzgórze reguluje temperaturę, apetyt, gospodarkę wodną, poziom cukru, wzrost, sen – „każdą czynność, która zachodzi bez myślenia”.",
+      "sourceExcerpt": "Podwzgórze (hypothalamus) - 4g. ! ono zarządza autonomicznym ukł. nerw. ... To ośrodki: a.) pokarmowy (głodu i sytości) b.) pragnienia c.) agresji i ucieczki d.) rozrodczy",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-mozgowie-13",
+      "bookId": "fiszki-profesora",
+      "chapterId": "mozgowie",
+      "stems": [
+        "Przez którą strukturę przechodzą niemal wszystkie impulsy nerwowe w drodze do wyższych partii mózgu?"
+      ],
+      "correct": [
+        "przez wzgórze"
+      ],
+      "distractors": [
+        "przez podwzgórze",
+        "przez móżdżek",
+        "przez ciało modzelowate",
+        "przez hipokamp",
+        "przez przysadkę",
+        "przez most"
+      ],
+      "explanation": "Wzgórzomózgowie (wzgórze, nadwzgórze z szyszynką) to „brama” dla impulsów do kory.",
+      "sourceExcerpt": "1.) Wzgórzomózgowie (tędy przechodzą niemal wszystkie impulsy n. do wyższych partii mózgu).",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-mozgowie-14",
+      "bookId": "fiszki-profesora",
+      "chapterId": "mozgowie",
+      "stems": [
+        "Co łączy obie półkule mózgu w głębi?"
+      ],
+      "correct": [
+        "ciało modzelowate"
+      ],
+      "distractors": [
+        "szczelina podłużna",
+        "robak móżdżku",
+        "twór siatkowaty",
+        "komory boczne",
+        "zakręt obręczy",
+        "blaszka czworacza"
+      ],
+      "explanation": "Półkule rozdziela szczelina podłużna, a w głębi łączy je ciało modzelowate (spoidło wielkie).",
+      "sourceExcerpt": "PÓŁKULE MÓZGOWE ... Rozdzielone są szczeliną mózgu, a w głębi połączone CIAŁEM MODZELOWATYM zwanym też SPOIDŁEM WIELKIM",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-mozgowie-15",
+      "bookId": "fiszki-profesora",
+      "chapterId": "mozgowie",
+      "stems": [
+        "Kora motoryczna, ośrodki mowy i pisania oraz hamowanie popędów to funkcje płata:"
+      ],
+      "correct": [
+        "czołowego"
+      ],
+      "distractors": [
+        "ciemieniowego",
+        "skroniowego",
+        "potylicznego",
+        "wyspowego",
+        "limbicznego",
+        "móżdżku"
+      ],
+      "explanation": "Płat czołowy (od bruzdy środkowej ku przodowi): kora motoryczna, mowa, pisanie, zachowania złożone (hamowanie popędów).",
+      "sourceExcerpt": "a.) CZOŁOWY - (od bruzdy środk. ku przodowi), kora motoryczna, ośrodki mowy, ośr. pisania, zach. złożone - np. hamowanie popędów",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-mozgowie-16",
+      "bookId": "fiszki-profesora",
+      "chapterId": "mozgowie",
+      "stems": [
+        "Pola czuciowe skóry (dotyk, ból, temperatura) i ocena odległości, wielkości oraz kształtu przedmiotów to funkcje płata:"
+      ],
+      "correct": [
+        "ciemieniowego"
+      ],
+      "distractors": [
+        "czołowego",
+        "skroniowego",
+        "potylicznego",
+        "wyspowego",
+        "móżdżku",
+        "rdzenia przedłużonego"
+      ],
+      "explanation": "Ciemieniowy: czucie skórne i rozpoznawanie przedmiotów; skroniowy: słuch i węch; potyliczny: wzrok.",
+      "sourceExcerpt": "b.) CIEMIENIOWY - pola czuciowe skóry (dotyk, ból, temp.), rozpozn. przedmiotów (ocena odległości, wielkości, kształtu).",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-mozgowie-17",
+      "bookId": "fiszki-profesora",
+      "chapterId": "mozgowie",
+      "stems": [
+        "Pole słuchowe i węchowe oraz kora interpretacyjna leżą w płacie:"
+      ],
+      "correct": [
+        "skroniowym"
+      ],
+      "distractors": [
+        "czołowym",
+        "ciemieniowym",
+        "potylicznym",
+        "wyspowym",
+        "móżdżku",
+        "przedczołowym"
+      ],
+      "explanation": "Płat skroniowy (poniżej bruzdy bocznej): słuch, węch, asocjacja dla bodźców wzrokowych, kora interpretacyjna.",
+      "sourceExcerpt": "c.) SKRONIOWY (poniżej bruzdy bocznej) - pole słuchowe i węchowe, asocjacja dla bodźców wzrok., kora interpretacyjna.",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-mozgowie-18",
+      "bookId": "fiszki-profesora",
+      "chapterId": "mozgowie",
+      "stems": [
+        "Okolica styku płatów skroniowego, ciemieniowego i potylicznego jest nazywana „analizatorem analizatorów”, bo odpowiada za:"
+      ],
+      "correct": [
+        "kojarzenie danych z różnych zmysłów"
+      ],
+      "distractors": [
+        "koordynację ruchów dowolnych",
+        "regulację snu i czuwania",
+        "wydzielanie hormonów do krwi",
+        "odruchy źrenicy na światło",
+        "pamięć ruchową i nawyki",
+        "kontrolę oddychania i serca"
+      ],
+      "explanation": "To obszar kojarzenia intermodalnego (łączenia danych z różnych zmysłów), związany z inteligencją.",
+      "sourceExcerpt": "OKOLICA STYKU SKRON.-CIEM.-POTYL. - kojarzenie intermodalne, inteligencja, („analizator analizatorów”)",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-mozgowie-19",
+      "bookId": "fiszki-profesora",
+      "chapterId": "mozgowie",
+      "stems": [
+        "Wyspa (insula) jest związana m.in. z:"
+      ],
+      "correct": [
+        "odczuwaniem bólu i podstawowych emocji"
+      ],
+      "distractors": [
+        "koordynacją ruchów dowolnych",
+        "wydzielaniem melatoniny w nocy",
+        "odruchem połykania i kaszlu",
+        "widzeniem barw i kształtów",
+        "regulacją oddechu i krążenia",
+        "wytwarzaniem mieliny w OUN"
+      ],
+      "explanation": "Insula odpowiada za odbiór bólu i emocji (złość, strach, wstręt, szczęście, smutek); przednia część – węch i smak, tylna – funkcje słuchowo-ruchowe.",
+      "sourceExcerpt": "Insula ... Odbiór/doświadczanie bólu i podstawowych emocji (złość, strach, wstręt, szczęście i smutek)",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-mozgowie-20",
+      "bookId": "fiszki-profesora",
+      "chapterId": "mozgowie",
+      "stems": [
+        "Jak należy rozumieć asymetrię funkcji półkul?"
+      ],
+      "correct": [
+        "funkcje półkul uzupełniają się; pełna komunikacja językowa wymaga obu"
+      ],
+      "distractors": [
+        "lewa półkula odpowiada za wszystkie funkcje językowe, prawa za żadne",
+        "prawa półkula prowadzi w prozodii lingwistycznej",
+        "półkule działają całkowicie niezależnie",
+        "każda funkcja psychiczna ma ścisłą lokalizację w jednej półkuli",
+        "prawa półkula kontroluje mowę, lewa emocje",
+        "asymetria dotyczy tylko ruchu"
+      ],
+      "explanation": "Trzeba ostrożnie podchodzić do kategorycznej lateralizacji: wkład obu półkul się uzupełnia (prawa prowadzi np. w prozodii emocjonalnej, ale nie lingwistycznej).",
+      "sourceExcerpt": "ASYMETRYCZNOŚĆ FUNKCJI PÓŁKUL (należy zachować dużą ostrożność ... Uzupełniający się wkład obu półkul! ... prawa półkula pełni wiodącą rolę (np. prozodia emocjonalna, ale już nie lingwistyczna). Pełna komunikacja językowa wymaga obu półkul.",
+      "difficulty": 3,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-mozgowie-21",
+      "bookId": "fiszki-profesora",
+      "chapterId": "mozgowie",
+      "stems": [
+        "Osoba z przeciętym spoidłem wielkim widzi przedmiot lewym okiem (informacja trafia do prawej półkuli). Co zrobi?"
+      ],
+      "correct": [
+        "pokaże, co widzi, ale nie powie tego"
+      ],
+      "distractors": [
+        "powie, co widzi, ale nie pokaże",
+        "ani nie powie, ani nie pokaże",
+        "powie i pokaże bez trudu",
+        "zobaczy obraz podwójnie",
+        "straci wzrok w lewym oku",
+        "pokaże przedmiot prawą ręką"
+      ],
+      "explanation": "Po przecięciu spoidła informacja z prawej półkuli nie dociera do lewej (językowej): pacjent pokazuje, ale nie nazywa. Gdy informację analizuje lewa półkula – mówi, co widzi.",
+      "sourceExcerpt": "SPOIDŁO WIELKIE ... gdy przecięte to gdy informacja odbierana przez lewe oko (prawą półkulę), pokazujemy to co widzimy, a gdy informację analizuje lewa półkula to mówimy co widzimy",
+      "difficulty": 3,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-mozgowie-22",
+      "bookId": "fiszki-profesora",
+      "chapterId": "mozgowie",
+      "stems": [
+        "Hipokamp, ciało migdałowate, zakręt obręczy i sklepienie wchodzą w skład:"
+      ],
+      "correct": [
+        "układu limbicznego"
+      ],
+      "distractors": [
+        "zwojów podstawy",
+        "układu pozapiramidowego",
+        "pnia mózgu",
+        "międzymózgowia",
+        "móżdżku",
+        "tworu siatkowatego"
+      ],
+      "explanation": "Układ limbiczny (najstarsza część kresomózgowia) zajmuje się węchem, pamięcią krótkotrwałą i regulacją zachowań popędowo-emocjonalnych.",
+      "sourceExcerpt": "UKŁAD RĄBKOWY (BRZEŻNY, LIMBICZNY) ... Sklepienie mózgu, hipokamp, ciało migdałowate, jądra przegrody, zakręt obręczy. Zajmuje się zmysłem powonienia, ... pamięcią krótkotrwałą, regulacja zachowań popędowo-emocjonalnych.",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-mozgowie-23",
+      "bookId": "fiszki-profesora",
+      "chapterId": "mozgowie",
+      "stems": [
+        "Uszkodzenia zwojów podstawy (podstawnych) objawiają się m.in.:"
+      ],
+      "correct": [
+        "drżeniem (Parkinson) lub ruchami pląsawiczymi"
+      ],
+      "distractors": [
+        "ślepotą korową i ubytkami pola widzenia",
+        "utratą czucia skórnego na dłoniach",
+        "zaburzeniami słuchu i szumami w uszach",
+        "brakiem odruchu kaszlu i połykania",
+        "zaburzeniami rytmu serca i oddechu",
+        "utratą węchu i smaku"
+      ],
+      "explanation": "Zwoje podstawy wspomagają regulację ruchów i mimiki; ich schorzenia to drżenia (Parkinson), ruchy pląsawicze lub sztywność.",
+      "sourceExcerpt": "Zwoje podstawy ... Wspomagają regulację ruchów ciała i ekspresję twarzy (schorzenia - drżenia w chorobie Parkinsona, mimowolne ruchy pląsawiczne lub sztywność)",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-mozgowie-24",
+      "bookId": "fiszki-profesora",
+      "chapterId": "mozgowie",
+      "stems": [
+        "Drogi piramidowe:"
+      ],
+      "correct": [
+        "biegną od kory do rogów brzusznych rdzenia i sterują ruchami dowolnymi"
+      ],
+      "distractors": [
+        "regulują napięcie mięśni i nauczone automatyzmy ruchowe",
+        "przewodzą czucie bólu i temperatury do wzgórza",
+        "łączą korę obu półkul mózgu w głębi mózgowia",
+        "biegną od siatkówki oka do kory płata potylicznego",
+        "należą do układu autonomicznego i sterują trzewiami",
+        "występują u wszystkich kręgowców, także u ryb i płazów"
+      ],
+      "explanation": "Drogi piramidowe (tylko u ssaków) – od dużych komórek piramidowych kory; ich uszkodzenie (np. wylew) daje niedowład spastyczny. Napięcie mięśni i automatyzmy reguluje układ pozapiramidowy.",
+      "sourceExcerpt": "DROGI PIRAMIDOWE - od dużych komórek piramidowych w korze (kora, konary mózgu, most, rdzeń przedłużony, rogi brzuszne rdzenia). Tylko u ssaków.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-mozgowie-25",
+      "bookId": "fiszki-profesora",
+      "chapterId": "mozgowie",
+      "stems": [
+        "Nauczone automatyzmy ruchowe (chodzenie, pływanie, jazda na łyżwach) i napięcie mięśni reguluje:"
+      ],
+      "correct": [
+        "układ pozapiramidowy"
+      ],
+      "distractors": [
+        "układ piramidowy",
+        "układ limbiczny",
+        "twór siatkowaty wstępujący",
+        "płat potyliczny",
+        "podwzgórze",
+        "układ przywspółczulny"
+      ],
+      "explanation": "Układ pozapiramidowy (zwoje podstawy, jądro czerwienne, istota czarna, twór siatkowaty) współdziała z piramidowym; reguluje napięcie i automatyzmy, które z wiekiem się pogarszają.",
+      "sourceExcerpt": "DROGI UKŁ. POZAPIRAMIDOWEGO ... Reguluje napięcie mięśni, zarządza automatyzmami ruchowymi np. po nauczeniu się chodzenie, pływanie, jeżdżenie na łyżwach.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-mozgowie-26",
+      "bookId": "fiszki-profesora",
+      "chapterId": "mozgowie",
+      "stems": [
+        "Gęsi idące za pierwszym ruchomym obiektem po wykluciu to przykład plastyczności mózgu w postaci:"
+      ],
+      "correct": [
+        "wdrukowania"
+      ],
+      "distractors": [
+        "habituacji",
+        "sensytyzacji",
+        "wygaszania",
+        "generalizacji",
+        "odruchu",
+        "modelowania"
+      ],
+      "explanation": "Plastyczność mózgu: odruchy warunkowe, wdrukowanie (gęsi za matką, widzenie obuoczne u dzieci) i redukcja liczby synaps (reorganizacja).",
+      "sourceExcerpt": "PLASTYCZNOŚĆ MÓZGU a.) Wytwarzanie odruchów warunkowych b.) Zjawisko „wdrukowania” (gęsi za matką, widzenie obuoczne u dzieci do 2,5 roku) c.) Redukcja liczby synaps",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-mozgowie-27",
+      "bookId": "fiszki-profesora",
+      "chapterId": "mozgowie",
+      "stems": [
+        "Poznajesz kogoś na ulicy, ale dopiero po chwili przypominasz sobie, kim jest. To dwa rodzaje pamięci:"
+      ],
+      "correct": [
+        "percepcyjna i asocjacyjna"
+      ],
+      "distractors": [
+        "krótkotrwała i długotrwała",
+        "proceduralna i deklaratywna",
+        "ruchowa i emocjonalna",
+        "sensoryczna i robocza",
+        "epizodyczna i semantyczna",
+        "jawna i utajona"
+      ],
+      "explanation": "Według fiszek pamięć percepcyjna pozwala kogoś poznać, a asocjacyjna – przypomnieć sobie, kim jest.",
+      "sourceExcerpt": "Dwa rodzaje pamięci: percepcyjna (np. poznajemy kogoś) i asocjacyjna (potrafimy przypomnieć sobie kim ona jest).",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    }
+  ]
+}

@@ -50,6 +50,7 @@
       "title": "Biologiczne podstawy zachowań",
       "books": [
         "cwiczenia-biologiczne-podstawy-zachowan",
+        "fiszki-profesora",
         "pytania-bazowe-biologiczne-podstawy-zachowan",
         "prezentacja-neuronalne-podloze-stresu",
         "wyklady-biologiczne-podstawy-zachowan"
@@ -367,6 +368,60 @@
       ]
     },
     {
+      "id": "fiszki-profesora",
+      "title": "Fiszki Profesora",
+      "chapters": [
+        {
+          "id": "organizacja-ciala-neuron-i-synapsy",
+          "title": "Organizacja ciała, neuron i synapsy",
+          "questionCount": 31,
+          "cheatsheet": true
+        },
+        {
+          "id": "miesnie-rdzen-kregowy-i-odruchy",
+          "title": "Mięśnie, rdzeń kręgowy i odruchy",
+          "questionCount": 22,
+          "cheatsheet": true
+        },
+        {
+          "id": "mozgowie",
+          "title": "Mózgowie",
+          "questionCount": 27,
+          "cheatsheet": true
+        },
+        {
+          "id": "uklad-autonomiczny-i-nerwy-czaszkowe",
+          "title": "Układ autonomiczny i nerwy czaszkowe",
+          "questionCount": 16,
+          "cheatsheet": true
+        },
+        {
+          "id": "zmysly",
+          "title": "Zmysły",
+          "questionCount": 29,
+          "cheatsheet": true
+        },
+        {
+          "id": "hormony",
+          "title": "Hormony",
+          "questionCount": 21,
+          "cheatsheet": true
+        },
+        {
+          "id": "krazenie-oddychanie-i-laknienie",
+          "title": "Krążenie, oddychanie i łaknienie",
+          "questionCount": 12,
+          "cheatsheet": true
+        },
+        {
+          "id": "genetyka-i-plec",
+          "title": "Genetyka i płeć",
+          "questionCount": 23,
+          "cheatsheet": true
+        }
+      ]
+    },
+    {
       "id": "pytania-bazowe-biologiczne-podstawy-zachowan",
       "title": "Pytania bazowe – Biologiczne podstawy zachowań (notatki AI)",
       "chapters": [
@@ -480,6 +535,55 @@
     }
   ],
   "exams": [
+    {
+      "id": "egzamin-z-biologicznych-podstaw-zachowan",
+      "title": "Egzamin z Biologicznych Podstaw Zachowań",
+      "tag": "Egzamin z Biologicznych Podstaw Zachowań",
+      "questionCount": 181,
+      "sources": [
+        {
+          "bookId": "fiszki-profesora",
+          "chapterId": "genetyka-i-plec",
+          "questionCount": 23
+        },
+        {
+          "bookId": "fiszki-profesora",
+          "chapterId": "hormony",
+          "questionCount": 21
+        },
+        {
+          "bookId": "fiszki-profesora",
+          "chapterId": "krazenie-oddychanie-i-laknienie",
+          "questionCount": 12
+        },
+        {
+          "bookId": "fiszki-profesora",
+          "chapterId": "miesnie-rdzen-kregowy-i-odruchy",
+          "questionCount": 22
+        },
+        {
+          "bookId": "fiszki-profesora",
+          "chapterId": "mozgowie",
+          "questionCount": 27
+        },
+        {
+          "bookId": "fiszki-profesora",
+          "chapterId": "organizacja-ciala-neuron-i-synapsy",
+          "questionCount": 31
+        },
+        {
+          "bookId": "fiszki-profesora",
+          "chapterId": "uklad-autonomiczny-i-nerwy-czaszkowe",
+          "questionCount": 16
+        },
+        {
+          "bookId": "fiszki-profesora",
+          "chapterId": "zmysly",
+          "questionCount": 29
+        }
+      ],
+      "cheatsheet": true
+    },
     {
       "id": "wejsciowka-1-historia-i-wspolczesnosc",
       "title": "wejściówka 1: historia i współczesność",

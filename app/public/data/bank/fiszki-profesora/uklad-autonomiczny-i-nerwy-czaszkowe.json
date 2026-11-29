@@ -1,0 +1,425 @@
+{
+  "bookId": "fiszki-profesora",
+  "bookTitle": "Fiszki Profesora",
+  "chapterId": "uklad-autonomiczny-i-nerwy-czaszkowe",
+  "chapterTitle": "Układ autonomiczny i nerwy czaszkowe",
+  "sourceHash": "11002db3e652ce904dbf4da073c8fcd47baa24a4",
+  "questions": [
+    {
+      "id": "fiszki-profesora-uklad-autonomiczny-i-nerwy-czaszkowe-01",
+      "bookId": "fiszki-profesora",
+      "chapterId": "uklad-autonomiczny-i-nerwy-czaszkowe",
+      "stems": [
+        "Układ autonomiczny jest dwoisty: składa się z dwóch antagonistycznych układów –"
+      ],
+      "correct": [
+        "współczulnego i przywspółczulnego"
+      ],
+      "distractors": [
+        "somatycznego i trzewnego",
+        "piramidowego i pozapiramidowego",
+        "ośrodkowego i obwodowego",
+        "cholinergicznego i dopaminergicznego",
+        "czuciowego i ruchowego",
+        "limbicznego i siatkowatego"
+      ],
+      "explanation": "Układ autonomiczny = współczulny (sympatyczny) + przywspółczulny (parasympatyczny), działające antagonistycznie; kieruje nim podwzgórze i ośrodki pnia mózgu.",
+      "sourceExcerpt": "Układ Auton. jest dwoisty, składa się z 2 antagonistyczn. układów: 1.) UKŁ. WSPÓŁCZULNY (sympatyczny) 2.) UKŁ. PRZYWSPÓŁCZULNY (parasympatyczny)",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-uklad-autonomiczny-i-nerwy-czaszkowe-02",
+      "bookId": "fiszki-profesora",
+      "chapterId": "uklad-autonomiczny-i-nerwy-czaszkowe",
+      "stems": [
+        "Gdzie leżą ośrodki układu współczulnego?"
+      ],
+      "correct": [
+        "w słupach bocznych rdzenia kręgowego"
+      ],
+      "distractors": [
+        "w pniu mózgu i krzyżowej części rdzenia",
+        "w korze przedczołowej płata czołowego",
+        "w móżdżku i robaku móżdżku",
+        "w zwojach podstawy kresomózgowia",
+        "w rogach tylnych rdzenia kręgowego",
+        "w szyszynce i nadwzgórzu"
+      ],
+      "explanation": "Współczulny – słupy boczne rdzenia (odcinek piersiowo-lędźwiowy); przywspółczulny – pień mózgu i część krzyżowa rdzenia.",
+      "sourceExcerpt": "UKŁ. WSPÓŁCZULNY (sympatyczny) - jego ośrodki są w słupach bocznych rdzenia kręgowego; UKŁ. PRZYWSPÓŁCZULNY - jego ośrodki są w pniu mózgu i części krzyżowej rdzenia.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-uklad-autonomiczny-i-nerwy-czaszkowe-03",
+      "bookId": "fiszki-profesora",
+      "chapterId": "uklad-autonomiczny-i-nerwy-czaszkowe",
+      "stems": [
+        "Którym nerwem biegnie większość (ok. 90%) włókien układu przywspółczulnego?"
+      ],
+      "correct": [
+        "nerwem błędnym (X)"
+      ],
+      "distractors": [
+        "nerwem trójdzielnym (V)",
+        "nerwem wzrokowym (II)",
+        "nerwem twarzowym (VII)",
+        "nerwem węchowym (I)",
+        "nerwem podjęzykowym (XII)",
+        "nerwem okoruchowym (III)"
+      ],
+      "explanation": "Aż 90% włókien przywspółczulnych biegnie w nerwie błędnym – najdłuższym nerwie czaszkowym.",
+      "sourceExcerpt": "90% włókien tego układu biegnie w nerwie czaszk. błędnym !",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-uklad-autonomiczny-i-nerwy-czaszkowe-04",
+      "bookId": "fiszki-profesora",
+      "chapterId": "uklad-autonomiczny-i-nerwy-czaszkowe",
+      "stems": [
+        "Skąd do odruchów autonomicznych docierają informacje czuciowe?"
+      ],
+      "correct": [
+        "z włókien czuciowych układu somatycznego"
+      ],
+      "distractors": [
+        "z własnych włókien czuciowych układu autonomicznego",
+        "wyłącznie z hormonów krążących we krwi",
+        "z rdzenia nadnerczy przez adrenalinę",
+        "z kory przedczołowej przez drogi piramidowe",
+        "z tworu siatkowatego wstępującego",
+        "z neuronów zazwojowych samego układu"
+      ],
+      "explanation": "Układ autonomiczny nie ma własnych dróg dośrodkowych – korzysta z włókien czuciowych układu somatycznego.",
+      "sourceExcerpt": "UKŁ. AUTONOMICZNY NIE MA DRÓG DOŚRODKOWYCH (własnych włókien czuciowych) - bodźce w odruch. autonom. są przekazywane przez włókna czuciowe ukł. somatycznego",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-uklad-autonomiczny-i-nerwy-czaszkowe-05",
+      "bookId": "fiszki-profesora",
+      "chapterId": "uklad-autonomiczny-i-nerwy-czaszkowe",
+      "stems": [
+        "Droga odśrodkowa w układzie autonomicznym zawsze składa się z:"
+      ],
+      "correct": [
+        "dwóch neuronów – przedzwojowego i zazwojowego"
+      ],
+      "distractors": [
+        "jednego neuronu, jak w układzie somatycznym",
+        "trzech neuronów z interneuronem",
+        "neuronu i komórki glejowej",
+        "neuronu czuciowego i ruchowego",
+        "dwóch neuronów zazwojowych",
+        "neuronu przedzwojowego i mięśnia"
+      ],
+      "explanation": "Neuron przedzwojowy (z mieliną) przekazuje pobudzenie w zwoju neuronowi zazwojowemu (bez mieliny, wolny, 1–3 m/s).",
+      "sourceExcerpt": "DROGA NERWOWA ODŚRODKOWA W UKŁ. AUTONOM. SKŁADA SIĘ ZAWSZE Z DWÓCH NEURONÓW: a.) PRZEDZWOJOWEGO (otoczka mielinowa) b.) ZAZWOJOWEGO (bez ot. mielinowej, wolne)",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-uklad-autonomiczny-i-nerwy-czaszkowe-06",
+      "bookId": "fiszki-profesora",
+      "chapterId": "uklad-autonomiczny-i-nerwy-czaszkowe",
+      "stems": [
+        "W układzie współczulnym długie są neurony:"
+      ],
+      "correct": [
+        "zazwojowe"
+      ],
+      "distractors": [
+        "przedzwojowe",
+        "czuciowe",
+        "pośredniczące",
+        "piramidowe",
+        "ruchowe somatyczne",
+        "dośrodkowe"
+      ],
+      "explanation": "W współczulnym długie są neurony zazwojowe (zwoje leżą blisko rdzenia), w przywspółczulnym – przedzwojowe (zwoje leżą przy narządach).",
+      "sourceExcerpt": "a.) PRZEDZWOJOWEGO - długie w ukł. przywspółczulnym; b.) ZAZWOJOWEGO - długie w ukł. współczulnym",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-uklad-autonomiczny-i-nerwy-czaszkowe-07",
+      "bookId": "fiszki-profesora",
+      "chapterId": "uklad-autonomiczny-i-nerwy-czaszkowe",
+      "stems": [
+        "Czym różnią się włókna autonomiczne od somatycznych?"
+      ],
+      "correct": [
+        "są cieńsze i (zazwojowe) przewodzą wolniej"
+      ],
+      "distractors": [
+        "są grubsze i przewodzą szybciej",
+        "zawsze mają grubą otoczkę mielinową",
+        "przewodzą wyłącznie czucie",
+        "nie wymagają neuroprzekaźników",
+        "występują tylko w mózgu",
+        "mają wyższą pobudliwość"
+      ],
+      "explanation": "Włókna autonomiczne mają 2–7 µm (somatyczne 12–14 µm); zazwojowe są bez mieliny i wolne, o niższej pobudliwości.",
+      "sourceExcerpt": "WŁÓKNA UKŁ. AUTON. są CIEŃSZE (2-7 mikrom.) niż WŁÓKNA SOMATYCZNE (12-14); ZAZWOJOWEGO (bez ot. mielinowej, wolne (1-3 m/s), niższą pobudliwość niż wł. somatyczne)",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-uklad-autonomiczny-i-nerwy-czaszkowe-08",
+      "bookId": "fiszki-profesora",
+      "chapterId": "uklad-autonomiczny-i-nerwy-czaszkowe",
+      "stems": [
+        "Który mediator występuje zawsze we włóknach przedzwojowych układu autonomicznego?"
+      ],
+      "correct": [
+        "acetylocholina"
+      ],
+      "distractors": [
+        "noradrenalina",
+        "adrenalina",
+        "dopamina",
+        "serotonina",
+        "GABA",
+        "histamina"
+      ],
+      "explanation": "Acetylocholina – zawsze w przedzwojowych i wszystkich zazwojowych przywspółczulnych (układ cholinergiczny); większość zazwojowych współczulnych – adrenalina/noradrenalina (adrenergiczny).",
+      "sourceExcerpt": "MEDIATORY UKŁ. AUTONOMICZNEGO: 1.) ACETYLOCHOLINA (zawsze we włóknach przedzwojowych oraz we wszystkich wł. pozazwoj. ukł. przywspółczulnego ...) - UKŁ. CHOLINERGICZNY",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-uklad-autonomiczny-i-nerwy-czaszkowe-09",
+      "bookId": "fiszki-profesora",
+      "chapterId": "uklad-autonomiczny-i-nerwy-czaszkowe",
+      "stems": [
+        "Większość włókien zazwojowych układu współczulnego wydziela:"
+      ],
+      "correct": [
+        "noradrenalinę (i adrenalinę) – układ adrenergiczny"
+      ],
+      "distractors": [
+        "acetylocholinę – układ cholinergiczny",
+        "dopaminę – układ dopaminergiczny",
+        "serotoninę – układ serotoninergiczny",
+        "GABA – układ hamujący",
+        "melatoninę – układ szyszynki",
+        "histaminę – układ histaminergiczny"
+      ],
+      "explanation": "Aminy katecholowe (adrenalina, noradrenalina) działają w większości zakończeń współczulnych – to układ adrenergiczny. Wyjątek: np. pobudzanie potu (acetylocholina).",
+      "sourceExcerpt": "2.) AMINY KATECHOLOWE - adrenalina i noradrenalina (większość ukł. współczul.). Jest to UKŁ. ADRENERGICZNY",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-uklad-autonomiczny-i-nerwy-czaszkowe-10",
+      "bookId": "fiszki-profesora",
+      "chapterId": "uklad-autonomiczny-i-nerwy-czaszkowe",
+      "stems": [
+        "Co z poniższych NIE jest reakcją układu współczulnego?"
+      ],
+      "correct": [
+        "zwężenie źrenic i wzmożone wydzielanie śliny"
+      ],
+      "distractors": [
+        "wzrost tętna i ciśnienia",
+        "rozszerzenie źrenic",
+        "zahamowanie wydzielania śliny i suchość w ustach",
+        "zatrzymanie ruchów perystaltycznych jelit",
+        "pocenie się i gęsia skórka",
+        "wzrost wydzielania hormonów nadnerczy"
+      ],
+      "explanation": "Współczulny przygotowuje do walki lub ucieczki: tętno i ciśnienie ↑, źrenice szerokie, ślina i trawienie hamowane, pot, gęsia skórka. Zwężenie źrenic i ślinienie to działanie przywspółczulne.",
+      "sourceExcerpt": "REAKCJE UKŁADU WSPÓŁCZULNEGO - ... hamowanie wydzielania śliny i suchość w ustach (przy strachu) ... wzrost tętna ... pocenie się, erekcja włosów ... rozszerzenie źrenic, wzrost wydzielania hormonów nadnerczy.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-uklad-autonomiczny-i-nerwy-czaszkowe-11",
+      "bookId": "fiszki-profesora",
+      "chapterId": "uklad-autonomiczny-i-nerwy-czaszkowe",
+      "stems": [
+        "Rdzeń nadnerczy przypomina zwój układu autonomicznego, ponieważ:"
+      ],
+      "correct": [
+        "pobudza go wprost neuron przedzwojowy, a on wydziela adrenalinę"
+      ],
+      "distractors": [
+        "wytwarza acetylocholinę bezpośrednio dla mięśni szkieletowych",
+        "jest unerwiony wyłącznie przez nerw błędny, bez innych włókien",
+        "wydziela kortyzol wyłącznie pod wpływem ACTH z przysadki",
+        "nie ma żadnego unerwienia i działa tylko pod wpływem hormonów",
+        "zawiera neurony czuciowe przekazujące ból z trzewi do rdzenia",
+        "wydziela hormony uwalniające, które trafiają do przysadki"
+      ],
+      "explanation": "Rdzeń nadnerczy działa jak zwój współczulny: pobudza go neuron przedzwojowy, a on wydziela adrenalinę do krwi.",
+      "sourceExcerpt": "RDZEŃ NADNERCZY JEST JAKBY ZWOJEM WEGET.- otrzymuje impuls bezpośrednio przez neuron przedzwojowy, wydziela adrenalinę.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-uklad-autonomiczny-i-nerwy-czaszkowe-12",
+      "bookId": "fiszki-profesora",
+      "chapterId": "uklad-autonomiczny-i-nerwy-czaszkowe",
+      "stems": [
+        "Układ autonomiczny razem z którym układem reguluje odpowiedź organizmu na stres?"
+      ],
+      "correct": [
+        "z układem dokrewnym"
+      ],
+      "distractors": [
+        "z układem kostnym",
+        "z układem piramidowym",
+        "z układem limfatycznym",
+        "z narządem równowagi",
+        "z układem wzrokowym",
+        "z móżdżkiem"
+      ],
+      "explanation": "Autonomiczny i dokrewny wspólnie regulują reakcję na stres i utrzymują homeostazę.",
+      "sourceExcerpt": "UKŁ. AUTONOMICZNY a HOMEOSTAZA. UKŁ. TEN RAZEM Z UKŁ. DOKREWNYM REGULUJE ODPOWIEDŹ NA STRESY",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-uklad-autonomiczny-i-nerwy-czaszkowe-13",
+      "bookId": "fiszki-profesora",
+      "chapterId": "uklad-autonomiczny-i-nerwy-czaszkowe",
+      "stems": [
+        "Blednięcie lub czerwienienie się pod wpływem czynników psychicznych pokazuje, że:"
+      ],
+      "correct": [
+        "kora mózgowa wpływa na układ autonomiczny"
+      ],
+      "distractors": [
+        "układ autonomiczny działa całkowicie niezależnie od mózgu",
+        "za reakcję odpowiada wyłącznie rdzeń kręgowy",
+        "to odruch somatyczny mięśni twarzy",
+        "kontrolują to wyłącznie hormony tarczycy",
+        "to reakcja układu pozapiramidowego",
+        "to efekt pracy móżdżku"
+      ],
+      "explanation": "Kora wpływa na układ autonomiczny: drażnienie jej ośrodków wywołuje ślinotok, zmienia pracę żołądka; czynniki psychiczne – blednięcie, rumieniec; kontrola pęcherza pojawia się z wiekiem.",
+      "sourceExcerpt": "WPŁYW KORY MÓZGOWEJ NA UKŁ. AUTONOMICZNY a.) ... Czynniki psychiczne powodują blednięcie lub czerwienienie się.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-uklad-autonomiczny-i-nerwy-czaszkowe-14",
+      "bookId": "fiszki-profesora",
+      "chapterId": "uklad-autonomiczny-i-nerwy-czaszkowe",
+      "stems": [
+        "Które nerwy czaszkowe są czysto czuciowe?"
+      ],
+      "correct": [
+        "I, II i VIII"
+      ],
+      "distractors": [
+        "III, IV i VI",
+        "V, VII, IX i X",
+        "XI i XII",
+        "I, V i X",
+        "II, III i IV",
+        "VIII, IX i XII"
+      ],
+      "explanation": "Czuciowe: I (węchowy), II (wzrokowy), VIII (przedsionkowo-ślimakowy). Ruchowe: III, IV, VI, XI, XII. Mieszane: V, VII, IX, X.",
+      "sourceExcerpt": "N. czuciowe - I, II, VIII; N. ruchowe - III, IV, VI, XI i XII; N. mieszane - V, VII, IX, X",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-uklad-autonomiczny-i-nerwy-czaszkowe-15",
+      "bookId": "fiszki-profesora",
+      "chapterId": "uklad-autonomiczny-i-nerwy-czaszkowe",
+      "stems": [
+        "Nerw trójdzielny (V) to nerw:"
+      ],
+      "correct": [
+        "mieszany i najgrubszy"
+      ],
+      "distractors": [
+        "czuciowy i najdłuższy",
+        "ruchowy i najcieńszy",
+        "czuciowy z milionem włókien",
+        "ruchowy oka",
+        "wyłącznie przywspółczulny",
+        "węchowy z ok. 30 włóknami"
+      ],
+      "explanation": "Nerw V jest mieszany i najgrubszy; nerw X (błędny) – najdłuższy; nerw II ma ok. miliona włókien.",
+      "sourceExcerpt": "N. mieszane - V, VII, IX, X ... V n. (trójdzielny) - najgrubszy. X n. (błędny) - najdłuższy",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-uklad-autonomiczny-i-nerwy-czaszkowe-16",
+      "bookId": "fiszki-profesora",
+      "chapterId": "uklad-autonomiczny-i-nerwy-czaszkowe",
+      "stems": [
+        "Z którego odcinka mózgowia wychodzi najwięcej (8) nerwów czaszkowych?"
+      ],
+      "correct": [
+        "z rdzenia przedłużonego"
+      ],
+      "distractors": [
+        "z kresomózgowia",
+        "z międzymózgowia",
+        "ze śródmózgowia",
+        "z móżdżku",
+        "z mostu wyłącznie",
+        "z rdzenia kręgowego"
+      ],
+      "explanation": "I – kresomózgowie, II – międzymózgowie, III, IV (i gałązka V) – śródmózgowie, pozostałe 8 – rdzeń przedłużony.",
+      "sourceExcerpt": "NERWY CZASZKOWE wychodzą z: I - kresomózgowie II - międzymózgowie, III i IV oraz gałązka żuchw. V - śródmózgowie, pozostałe 8 nerwów - rdzeń przedłużony",
+      "difficulty": 3,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    }
+  ]
+}

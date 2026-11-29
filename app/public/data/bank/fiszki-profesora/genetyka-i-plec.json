@@ -1,0 +1,607 @@
+{
+  "bookId": "fiszki-profesora",
+  "bookTitle": "Fiszki Profesora",
+  "chapterId": "genetyka-i-plec",
+  "chapterTitle": "Genetyka i płeć",
+  "sourceHash": "bce57d868c75751fba840ccf8724eea20255f09d",
+  "questions": [
+    {
+      "id": "fiszki-profesora-genetyka-i-plec-01",
+      "bookId": "fiszki-profesora",
+      "chapterId": "genetyka-i-plec",
+      "stems": [
+        "Genotyp to:"
+      ],
+      "correct": [
+        "wszystkie geny, także nieujawnione w cechach"
+      ],
+      "distractors": [
+        "zespół cech widocznych w organizmie",
+        "położenie genu w danym chromosomie",
+        "odmiana jednego, danego genu",
+        "jeden gen wpływający na kilka cech",
+        "liczba chromosomów w komórce",
+        "wpływ środowiska na daną cechę"
+      ],
+      "explanation": "Fenotyp – cechy ujawnione fizycznie; genotyp – wszystkie geny, również nieujawnione w fenotypie.",
+      "sourceExcerpt": "FENOTYP - zespół cech, które ujawniają się w sposób fizyczny ... GENOTYP - rzeczywisty, pełny obraz wszystkich genów (tzn. również tych które nie ujawniają się w fenotypie).",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-genetyka-i-plec-02",
+      "bookId": "fiszki-profesora",
+      "chapterId": "genetyka-i-plec",
+      "stems": [
+        "Allele to:"
+      ],
+      "correct": [
+        "odmiany danego genu"
+      ],
+      "distractors": [
+        "położenia genów w chromosomie",
+        "pary chromosomów płciowych",
+        "geny wpływające na kilka cech",
+        "fragmenty białek",
+        "cechy ujawnione w fenotypie",
+        "geny działające addytywnie"
+      ],
+      "explanation": "Allele to odmiany jednego genu; homozygota ma dwa takie same allele, heterozygota – różne. Locus to położenie genu w chromosomie.",
+      "sourceExcerpt": "ALLELE to odmiany danego genu; HOMOZYGOTA - oba allele ... takie same; HETEROZYGOTA - allele ... są różne; LOCUS - położenie danego genu w chromosomie",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-genetyka-i-plec-03",
+      "bookId": "fiszki-profesora",
+      "chapterId": "genetyka-i-plec",
+      "stems": [
+        "Osoba ma dwa różne allele danego genu. Jest więc:"
+      ],
+      "correct": [
+        "heterozygotą"
+      ],
+      "distractors": [
+        "homozygotą",
+        "hemizygotą",
+        "mutantem",
+        "nosicielem aneuploidii",
+        "osobnikiem poligenicznym",
+        "osobnikiem epistatycznym"
+      ],
+      "explanation": "Różne allele = heterozygota; takie same = homozygota.",
+      "sourceExcerpt": "HETEROZYGOTA - allele jakiegoś genu u danego osobnika są różne",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-genetyka-i-plec-04",
+      "bookId": "fiszki-profesora",
+      "chapterId": "genetyka-i-plec",
+      "stems": [
+        "Plejotropia to sytuacja, w której:"
+      ],
+      "correct": [
+        "jeden gen wpływa na kilka cech"
+      ],
+      "distractors": [
+        "wiele genów wpływa na jedną cechę",
+        "jeden gen wpływa na ekspresję innego",
+        "cecha występuje tylko u jednej płci",
+        "gen leży na chromosomie płciowym",
+        "allel dominuje u jednej płci, a u drugiej jest recesywny",
+        "środowisko zmienia sekwencję DNA"
+      ],
+      "explanation": "Plejotropia: jeden gen → kilka cech. Poligeniczność: wiele genów → jedna cecha. Epistaza: jeden gen wpływa na ekspresję innego.",
+      "sourceExcerpt": "PLEJOTROPIA - jeden gen wpływa na kształtowanie się kilku cech; POLIGENICZNOŚĆ – wiele genów wpływa na kształtowanie się jednej cechy",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-genetyka-i-plec-05",
+      "bookId": "fiszki-profesora",
+      "chapterId": "genetyka-i-plec",
+      "stems": [
+        "Wpływ jednego genu na ekspresję innego genu to:"
+      ],
+      "correct": [
+        "epistaza"
+      ],
+      "distractors": [
+        "plejotropia",
+        "poligeniczność",
+        "penetracja",
+        "imprinting",
+        "aneuploidia",
+        "kodominacja"
+      ],
+      "explanation": "Epistaza – oddziaływanie genów na siebie (działanie komplementarne, modyfikujące, duplikacyjne).",
+      "sourceExcerpt": "EPISTAZA - wpływ jednego genu na ekspresję innego genu",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-genetyka-i-plec-06",
+      "bookId": "fiszki-profesora",
+      "chapterId": "genetyka-i-plec",
+      "stems": [
+        "Dziedziczenie poligeniczne dotyczy cech, które:"
+      ],
+      "correct": [
+        "zależą od sumowanego działania wielu genów"
+      ],
+      "distractors": [
+        "zależą od jednego genu dominującego",
+        "występują wyłącznie u jednej płci",
+        "dziedziczą się wyłącznie po matce",
+        "nie podlegają żadnemu wpływowi środowiska",
+        "są zapisane na chromosomie Y",
+        "pojawiają się tylko u heterozygot"
+      ],
+      "explanation": "Dziedziczenie ilościowe: wiele genów kumulatywnych, których działanie się sumuje lub mnoży.",
+      "sourceExcerpt": "DZIEDZICZENIE POLIGENICZNE - wiele genów wpływa na cechę, której ekspresja zależy od ich addytywnego lub multiplikatywnego działania (dziedziczenie ilości.).",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-genetyka-i-plec-07",
+      "bookId": "fiszki-profesora",
+      "chapterId": "genetyka-i-plec",
+      "stems": [
+        "Łysienie to cecha autosomalna zależna od płci (sex-influenced), czyli:"
+      ],
+      "correct": [
+        "dominująca u jednej płci, a recesywna u drugiej"
+      ],
+      "distractors": [
+        "występująca wyłącznie u jednej płci",
+        "zapisana na chromosomie X",
+        "zapisana na chromosomie Y",
+        "niezależna od hormonów płciowych",
+        "dziedziczona tylko po ojcu",
+        "pojawiająca się tylko u homozygot recesywnych"
+      ],
+      "explanation": "Sex-influenced (łysienie, kozia broda) – dominująca u jednej płci, recesywna u drugiej. Sex-limited (broda, laktacja, prostata) – ujawnia się tylko u jednej płci. Sprzężone z płcią – geny na chromosomach płci.",
+      "sourceExcerpt": "cechy autosomalne, na które wpływ ma płeć (sex-influenced) - (łysienie, baranie rogi, kozia broda – to cechy dominujące u jednej płci a recesywne u drugiej)",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-genetyka-i-plec-08",
+      "bookId": "fiszki-profesora",
+      "chapterId": "genetyka-i-plec",
+      "stems": [
+        "Laktacja i broda to cechy autosomalne ograniczone do jednej płci (sex-limited), bo:"
+      ],
+      "correct": [
+        "geny ma każda płeć, ale cecha ujawnia się u jednej"
+      ],
+      "distractors": [
+        "ich geny leżą wyłącznie na chromosomie Y",
+        "ich geny leżą wyłącznie na chromosomie X",
+        "są dominujące u jednej płci, a recesywne u drugiej",
+        "dziedziczą się tylko w linii matczynej",
+        "zupełnie nie zależą od hormonów płciowych",
+        "występują wyłącznie u heterozygot"
+      ],
+      "explanation": "Cechy sex-limited są autosomalne, ale ujawniają się tylko u jednej płci (zależnie od hormonów płciowych).",
+      "sourceExcerpt": "cechy autosomalne, których występowanie ograniczone jest do jednej płci (sex-limited) – (broda, laktacja, prostata, upierzenie u ptaków)",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-genetyka-i-plec-09",
+      "bookId": "fiszki-profesora",
+      "chapterId": "genetyka-i-plec",
+      "stems": [
+        "Od czego może zależeć ekspresja i penetracja genu?"
+      ],
+      "correct": [
+        "od tła genetycznego, temperatury, diety i płci"
+      ],
+      "distractors": [
+        "wyłącznie od liczby chromosomów w komórce",
+        "tylko od wieku obojga rodziców",
+        "wyłącznie od dominacji jednego allelu",
+        "od niczego – jest zawsze taka sama",
+        "tylko od grupy krwi i czynnika Rh",
+        "wyłącznie od pory roku narodzin"
+      ],
+      "explanation": "Ekspresja i penetracja zależą od tła genetycznego (supresja, epistaza), temperatury, odżywiania i płci (hormonów płciowych).",
+      "sourceExcerpt": "Ekspresja i penetracja może zależeć od: Tła genetycznego (genetyczna supresja czy epistaza), Temperatury, Odżywiania, Płci (hormonów płciowych)",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-genetyka-i-plec-10",
+      "bookId": "fiszki-profesora",
+      "chapterId": "genetyka-i-plec",
+      "stems": [
+        "Zespół łamliwego chromosomu X jest wywołany:"
+      ],
+      "correct": [
+        "powtórzeniami CGG blokującymi gen FMR1"
+      ],
+      "distractors": [
+        "trzecią kopią chromosomu 21",
+        "brakiem jednego chromosomu X",
+        "delecją na chromosomie 15 od matki",
+        "mutacją genu PAH na chromosomie 12",
+        "dodatkowym chromosomem Y u chłopców",
+        "mutacją recesywnego genu HPRT1"
+      ],
+      "explanation": "Powtórzenia CGG blokują gen FMR1; brak jego białka zaburza budowę dendrytów. Częściej i ciężej dotyka mężczyzn.",
+      "sourceExcerpt": "ŁAMLIWY X – powielony odcinek CGG. Powtórzenia zapobiegają transkrypcji genu FMR1 – jeśli brak jego białkowego produktu – anomalie w budowie dendrytów.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-genetyka-i-plec-11",
+      "bookId": "fiszki-profesora",
+      "chapterId": "genetyka-i-plec",
+      "stems": [
+        "Fenyloketonuria to przykład choroby genetycznej, w której:"
+      ],
+      "correct": [
+        "pomaga interwencja środowiskowa – dieta"
+      ],
+      "distractors": [
+        "nie ma żadnej możliwości leczenia",
+        "przyczyną jest trzecia kopia chromosomu",
+        "objawy zależą od tego, kto przekazał delecję",
+        "typowe jest kompulsywne samookaleczanie",
+        "chorują wyłącznie kobiety",
+        "przyczyną jest brak chromosomu X"
+      ],
+      "explanation": "Mutacje genu PAH → brak hydroksylazy fenyloalaniny; dieta (ograniczenie fenyloalaniny) zapobiega upośledzeniu – geny nie są wyrokiem.",
+      "sourceExcerpt": "FENYLOKETONURIA – ... mutacji genu PAH ... brak hydroksylazy fenyloalaniny ... – skuteczna interwencja środowiskowa",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-genetyka-i-plec-12",
+      "bookId": "fiszki-profesora",
+      "chapterId": "genetyka-i-plec",
+      "stems": [
+        "Zespół Lesch-Nyhana charakteryzuje się m.in.:"
+      ],
+      "correct": [
+        "kompulsywnym samookaleczaniem"
+      ],
+      "distractors": [
+        "częstym śmiechem i nieprawidłowym chodem",
+        "objadaniem się i wybuchami złości",
+        "sterczącymi uszami i wydłużoną twarzą",
+        "wysokim wzrostem i gynoidalną sylwetką",
+        "niskim wzrostem i niepłodnością u kobiet",
+        "brakiem objawów u chłopców"
+      ],
+      "explanation": "Lesch-Nyhan (recesywny gen HPRT1 na chromosomie X): kompulsywne samookaleczanie, trudności w uczeniu się; dotyczy chłopców.",
+      "sourceExcerpt": "ZESPÓŁ LESCH-NYHANA Xq26-27, recesywny gen HPRT1 kompulsywne samookaleczenie się u 85%, trudności w uczeniu się",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-genetyka-i-plec-13",
+      "bookId": "fiszki-profesora",
+      "chapterId": "genetyka-i-plec",
+      "stems": [
+        "Zespół Downa to:"
+      ],
+      "correct": [
+        "trzy kopie chromosomu 21"
+      ],
+      "distractors": [
+        "brak jednego chromosomu X",
+        "dodatkowy chromosom Y",
+        "delecja na chromosomie 15",
+        "powtórzenia CGG na chromosomie X",
+        "mutacja genu PAH",
+        "dodatkowy chromosom X u mężczyzny"
+      ],
+      "explanation": "Zespół Downa – trisomia 21 (anomalia chromosomowa autosomów).",
+      "sourceExcerpt": "ZESPÓŁ DOWNA - 3 kopie chromosomu 21",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-genetyka-i-plec-14",
+      "bookId": "fiszki-profesora",
+      "chapterId": "genetyka-i-plec",
+      "stems": [
+        "Zespoły Angelmana i Pradera-Williego wynikają z tej samej delecji (15q11), ale różnią się, bo:"
+      ],
+      "correct": [
+        "liczy się, od którego rodzica jest delecja (imprinting)"
+      ],
+      "distractors": [
+        "jeden dotyczy chromosomu X, a drugi chromosomu Y",
+        "jeden jest trisomią, a drugi monosomią",
+        "jeden z nich występuje wyłącznie u kobiet",
+        "jeden z nich wynika z diety matki w ciąży",
+        "różnią się liczbą powtórzeń odcinka CGG",
+        "jeden jest dominujący, a drugi recesywny"
+      ],
+      "explanation": "Delecja od matki → Angelman (częsty śmiech, zaburzenia chodu i mowy); od ojca → Prader-Willi (objadanie się, wybuchy złości). To piętnowanie genomowe (imprinting).",
+      "sourceExcerpt": "ZESPÓŁ ANGELMANA (delecja 15q11) od matki ... ZESPÓŁ PRADERA-WILLIEGO od ojca ... (imprinting)",
+      "difficulty": 3,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-genetyka-i-plec-15",
+      "bookId": "fiszki-profesora",
+      "chapterId": "genetyka-i-plec",
+      "stems": [
+        "Kariotyp XXY to:"
+      ],
+      "correct": [
+        "zespół Klinefeltera"
+      ],
+      "distractors": [
+        "zespół Turnera",
+        "zespół Jacobsa",
+        "zespół nadkobiety",
+        "zespół Downa",
+        "zespół Angelmana",
+        "zespół łamliwego X"
+      ],
+      "explanation": "XXY – Klinefelter (wysoki wzrost, zaburzenia dojrzewania, sylwetka gynoidalna); X0 – Turner; XYY – Jacobs; XXX – nadkobieta.",
+      "sourceExcerpt": "XXY (ZESPÓŁ KLINEFELTERA) (1:500), duża wysokość ciała, zaburzenia dojrzewania płciowego, gynoidalna sylwetka",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-genetyka-i-plec-16",
+      "bookId": "fiszki-profesora",
+      "chapterId": "genetyka-i-plec",
+      "stems": [
+        "Kariotyp X0 (brak drugiego chromosomu płci) to:"
+      ],
+      "correct": [
+        "zespół Turnera"
+      ],
+      "distractors": [
+        "zespół Klinefeltera",
+        "zespół Jacobsa",
+        "zespół nadkobiety",
+        "zespół Pradera-Williego",
+        "zespół Downa",
+        "fenyloketonuria"
+      ],
+      "explanation": "X0 – zespół Turnera; większość takich ciąż kończy się poronieniem.",
+      "sourceExcerpt": "X0 (ZESPÓŁ TURNERA)",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-genetyka-i-plec-17",
+      "bookId": "fiszki-profesora",
+      "chapterId": "genetyka-i-plec",
+      "stems": [
+        "Które z poniższych NIE jest wymienianym poziomem płci?"
+      ],
+      "correct": [
+        "płeć immunologiczna"
+      ],
+      "distractors": [
+        "płeć chromosomalna",
+        "płeć gonadalna",
+        "płeć hormonalna",
+        "płeć somatyczna",
+        "płeć psychologiczna i społeczna",
+        "płeć genetyczna"
+      ],
+      "explanation": "Poziomy płci: genetyczna, chromosomalna, gonadalna, hormonalna, somatyczna, psychologiczna i społeczna – mogą się różnić u jednej osoby.",
+      "sourceExcerpt": "Problem PŁCI: Płeć genetyczna, chromosomalna, gonadalna, hormonalna, somatyczna, psychologiczna i społeczna",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-genetyka-i-plec-18",
+      "bookId": "fiszki-profesora",
+      "chapterId": "genetyka-i-plec",
+      "stems": [
+        "Wirylizacja dziewczynek z wrodzonym przerostem nadnerczy (CAH) jest dowodem na to, że:"
+      ],
+      "correct": [
+        "hormony w okresie prenatalnym wpływają na rozwój płci mózgu"
+      ],
+      "distractors": [
+        "płeć zależy wyłącznie od chromosomów",
+        "hormony nie wpływają na mózg przed urodzeniem",
+        "płeć psychologiczna jest wyłącznie wyuczona",
+        "o płci decyduje tylko budowa gonad",
+        "androgeny działają dopiero w okresie dojrzewania",
+        "płeć zależy od diety matki w ciąży"
+      ],
+      "explanation": "CAH (nadmiar androgenów), PCOS, CAIS (feminizacja mózgu), hormony w płynie owodniowym i bliźnięta różnej płci – to dowody wpływu hormonów prenatalnych na płeć mózgu.",
+      "sourceExcerpt": "Dowody na wpływ hormonów w okresie prenatalnym na rozwój płci mózgu: CAH - wirylizacja u dziewczynek ... CAIS – feminizacja mózgu",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-genetyka-i-plec-19",
+      "bookId": "fiszki-profesora",
+      "chapterId": "genetyka-i-plec",
+      "stems": [
+        "Współczynnik odziedziczalności (H) mierzy:"
+      ],
+      "correct": [
+        "ile zmienności cechy w danej populacji wyjaśniają geny"
+      ],
+      "distractors": [
+        "w ilu procentach cecha konkretnej osoby jest wrodzona",
+        "ile dokładnie genów wpływa na daną cechę",
+        "jakie jest ryzyko zachorowania dziecka",
+        "ile różnych alleli występuje w populacji",
+        "jak jeden gen wpływa na wiele cech",
+        "jak blisko spokrewnione są dwie osoby"
+      ],
+      "explanation": "H = VG/VP: udział zmienności genotypowej w całkowitej zmienności – zawsze dla danej populacji i danych warunków, a nie dla jednostki.",
+      "sourceExcerpt": "WSPÓŁCZYNNIK ODZIEDZICZALNOŚCI HB = VG/VP ... H mierzy względny udział zróżnicowania genotypowego i środowiskowego w całkowitej zmienności w danej populacji i w danych warunkach.",
+      "difficulty": 3,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-genetyka-i-plec-20",
+      "bookId": "fiszki-profesora",
+      "chapterId": "genetyka-i-plec",
+      "stems": [
+        "Osoby z krótkim allelem genu transportera serotoniny (S/S, S/L) mają wyższe ryzyko depresji głównie wtedy, gdy miały trudne dzieciństwo. To przykład:"
+      ],
+      "correct": [
+        "interakcji genotyp–środowisko"
+      ],
+      "distractors": [
+        "korelacji genotyp–środowisko pasywnej",
+        "plejotropii",
+        "epistazy",
+        "dziedziczenia sprzężonego z płcią",
+        "imprintingu",
+        "odziedziczalności równej 1"
+      ],
+      "explanation": "Interakcja: wpływ genu zależy od środowiska (i odwrotnie). Podobnie krótki allel MAOA zwiększa zachowania antyspołeczne u osób źle traktowanych w dzieciństwie.",
+      "sourceExcerpt": "INTERAKCJA GENOTYP-ŚRODOWISKO (!) 1. Gen transportera serotoniny (SERT lub 5-HTTLPR): short/short; short/long - wzrost ryzyka depresji, ale gdy trudne/stresujące dzieciństwo",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-genetyka-i-plec-21",
+      "bookId": "fiszki-profesora",
+      "chapterId": "genetyka-i-plec",
+      "stems": [
+        "Nauczyciel poświęca więcej uwagi zdolnemu uczniowi, przez co ten jeszcze bardziej się rozwija. To korelacja genotyp–środowisko:"
+      ],
+      "correct": [
+        "reaktywna"
+      ],
+      "distractors": [
+        "pasywna",
+        "aktywna",
+        "addytywna",
+        "epistatyczna",
+        "plejotropowa",
+        "multiplikatywna"
+      ],
+      "explanation": "Pasywna – dziecko dostaje od rodziców i geny, i środowisko; reaktywna – inni reagują różnie na osoby o różnych genotypach; aktywna – sami szukamy środowisk pasujących do genotypu.",
+      "sourceExcerpt": "KORELACJA GENOTYP-ŚRODOWISKO a) PASYWNA ... b) REAKTYWNA - inni reagują różnie na jednostki z różnymi genotypami (np. nauczyciel - zdolny uczeń) c) AKTYWNA",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-genetyka-i-plec-22",
+      "bookId": "fiszki-profesora",
+      "chapterId": "genetyka-i-plec",
+      "stems": [
+        "Uzdolniona muzycznie nastolatka sama szuka chóru i lekcji gry. To korelacja genotyp–środowisko:"
+      ],
+      "correct": [
+        "aktywna"
+      ],
+      "distractors": [
+        "pasywna",
+        "reaktywna",
+        "interakcyjna",
+        "epistatyczna",
+        "addytywna",
+        "dominująca"
+      ],
+      "explanation": "Korelacja aktywna: osoby o różnych genotypach same wybierają różne środowiska.",
+      "sourceExcerpt": "c) AKTYWNA - osobniki o różnych genotypach szukają innych środowisk",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "fiszki-profesora-genetyka-i-plec-23",
+      "bookId": "fiszki-profesora",
+      "chapterId": "genetyka-i-plec",
+      "stems": [
+        "Na czym opiera się metoda bliźniąt w szacowaniu odziedziczalności?"
+      ],
+      "correct": [
+        "na porównaniu bliźniąt jednojajowych i dwujajowych"
+      ],
+      "distractors": [
+        "na porównaniu dzieci z ich rodzicami adopcyjnymi",
+        "na sekwencjonowaniu całego genomu jednej osoby",
+        "na obserwacji jednego bliźniaka przez całe życie",
+        "na porównaniu rodzeństwa różnej płci",
+        "na liczeniu chromosomów w komórkach krwi",
+        "na badaniu rodzin z chorobami genetycznymi"
+      ],
+      "explanation": "Im bardziej MZ (100% wspólnych genów) są podobni w porównaniu z DZ (50%), tym wyższa odziedziczalność – np. wzór Falconera H = 2·(rMZ − rDZ). Inne metody: rodziny adopcyjne i badania rodzin.",
+      "sourceExcerpt": "METODA BLIŹNIĄT – Porównanie między MZ i DZ ... Wzór Falconera: H = 2*(r(MZ) – r(DZ))",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    }
+  ]
+}

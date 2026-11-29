@@ -202,3 +202,21 @@ kontrast → sztuczny analog glukozy: wnika do aktywnych komórek i jest potem w
 > 
 
   Rytmy aktywności (Alfa, beta, gamma itp.) nauczyć się który jest kiedy!!!
+
+# Emocje i stres
+
+**Emocje** - reakcje organizmu, które możemy obserwować i mierzyć 
+
+**Uczucia** - subiektywne, świadome przeżywanie emocji 
+
+#### Teoria Jamesa-Langego
+
+nie uciekamy, bo się boimy, lecz boimy się, ponieważ uciekamy, a nasze serce bije szybciej.
+
+Bodziec → Ciało → Mózg → Afekt
+
+#### Teoria Cannona-Barda
+
+Reakcja ciała i odczucie emocji…
+
+#### Teoria Schachtera-Singera
