@@ -3,6 +3,7 @@ import { marked } from "marked";
 import type { Answered, ChapterFile, Index, IndexBook, IndexExam, Question, Rendered } from "./types";
 import { LABELS, assembleOptions, mulberry32, randomSeed, sampleQuestions } from "./quiz";
 import { DEFAULT_ORAL_MODEL, ORAL_MODELS, isOralModel, type OralModel } from "./oral-models";
+import { NotesIndex, chunkMarkdown, type Chunk } from "./notes-search";
 
 const BASE = import.meta.env.BASE_URL;
 const app = document.getElementById("app")!;
@@ -125,6 +126,43 @@ function loadCheatsheet(path: string): Promise<string> {
 }
 type CheatItem = { path: string; book: string; title: string };
 
+/**
+ * Pan Mądraliński's library: every cheatsheet (chapters and exams) split into sections, plus the note quotes
+ * kept with the questions. Built once, on first use (~100 small fetches, cached by the browser).
+ */
+let notesIndexPromise: Promise<NotesIndex> | null = null;
+function loadNotesIndex(): Promise<NotesIndex> {
+  notesIndexPromise ??= (async () => {
+    const chunks: Chunk[] = [];
+    let sheet = 0;
+    const jobs: Promise<void>[] = [];
+    for (const b of index.books)
+      for (const c of b.chapters) {
+        const label = `${b.title} · ${c.title}`;
+        if (c.cheatsheet)
+          jobs.push(loadCheatsheet(`${b.id}/${c.id}`).then((md) => void chunks.push(...chunkMarkdown(md, `${label} (ściąga)`, `s${sheet++}-`))));
+        jobs.push(
+          loadChapter(b.id, c.id).then((f) => {
+            const seen = new Set<string>();
+            for (const q of f.questions) {
+              if (q.status !== "ok" || !q.sourceExcerpt || seen.has(q.sourceExcerpt)) continue;
+              seen.add(q.sourceExcerpt);
+              chunks.push({ id: `n${chunks.length}`, label: `${label} (cytat z notatek)`, kind: "notatki", text: q.sourceExcerpt });
+            }
+          }),
+        );
+      }
+    for (const e of index.exams ?? [])
+      if (e.cheatsheet) jobs.push(loadCheatsheet(`_zaliczenia/${e.id}`).then((md) => void chunks.push(...chunkMarkdown(md, `Zaliczenie: ${e.title} (ściąga)`, `s${sheet++}-`))));
+    await Promise.all(jobs);
+    return new NotesIndex(chunks);
+  })().catch((e) => {
+    notesIndexPromise = null; // let the next attempt retry
+    throw e;
+  });
+  return notesIndexPromise;
+}
+
 // ---------- helpers ----------
 function h<K extends keyof HTMLElementTagNameMap>(tag: K, attrs: Record<string, any> = {}, ...children: (Node | string | null | undefined | false)[]) {
   const el = document.createElement(tag);
@@ -159,7 +197,7 @@ let index: Index;
 const titles = new Map<string, { book: string; chapter: string }>();
 
 // Cheatsheet and oral-quiz views get their own history entry, so the browser/phone back button returns to the setup.
-const SUBVIEW_HASHES = ["#cheatsheet", "#przepytka"];
+const SUBVIEW_HASHES = ["#cheatsheet", "#przepytka", "#madralinski"];
 let inSubview = false;
 window.addEventListener("popstate", () => {
   if (inSubview) setupView();
@@ -190,6 +228,9 @@ function setupView(error?: string) {
   // "Przepytaj mnie": the button turns into a small form (API key, number of questions) in place.
   const oralBtn = h("button", { class: "secondary", onClick: () => showOralForm() }, "🎓 Przepytaj mnie") as HTMLButtonElement;
   const oralSlot = h("div", { class: "oral-slot" }, oralBtn);
+  const catBtn = h("button", { class: "secondary", onClick: () => showCatForm() }, "🐱 Pan Mądraliński") as HTMLButtonElement;
+  catBtn.title = "Zapytaj kotka – odpowiada tylko na podstawie notatek";
+  const catSlot = h("div", { class: "oral-slot" }, catBtn);
   const weakChk = h("input", { type: "checkbox", checked: saved.weak && hasStats, disabled: !hasStats }) as HTMLInputElement;
   const funChk = h("input", { type: "checkbox", checked: saved.fun !== false }) as HTMLInputElement;
   const imgChk = h("input", { type: "checkbox", checked: saved.images === true }) as HTMLInputElement;
@@ -471,6 +512,47 @@ function setupView(error?: string) {
     }
   }
 
+  /** Pan Mądraliński: same API key and model as „Przepytaj mnie”; searches all notes, so it needs no scope. */
+  function showCatForm() {
+    const savedKey = lsGet<string>(LS_API_KEY, "");
+    const keyInp = h("input", { type: "password", class: "field", placeholder: "sk-ant-…", autocomplete: "off", spellcheck: false, value: savedKey, "aria-label": "Klucz API Claude" }) as HTMLInputElement;
+    const remember = h("input", { type: "checkbox", checked: !!savedKey }) as HTMLInputElement;
+    const savedModel = lsGet<string>(LS_ORAL_MODEL, DEFAULT_ORAL_MODEL);
+    const modelSel = h("select", { class: "field", "aria-label": "Model" },
+      ...ORAL_MODELS.map((m) => h("option", { value: m.id, selected: m.id === savedModel }, m.label)),
+    ) as HTMLSelectElement;
+    const err = h("p", { class: "error", style: "display:none;margin:4px 0" });
+    const cancel = () => catSlot.replaceChildren(catBtn);
+    const form = h(
+      "form",
+      { class: "card oral-form", onSubmit: (e: Event) => { e.preventDefault(); go(); } },
+      h("h2", { style: "margin-top:0" }, "🐱 Pan Mądraliński"),
+      h("p", { class: "muted", style: "margin-top:-4px" }, "Smutny kotek odpowie na Twoje pytanie wyłącznie na podstawie notatek (ściąg i cytatów z całej bazy) i poda źródło. Jeśli czegoś w notatkach nie ma – powie to, zamiast zmyślać."),
+      h("label", { class: "field-label" }, "Klucz API Claude", keyInp),
+      h("label", { class: "field-label" }, "Model", modelSel),
+      h("label", { class: "chk", style: "padding:4px 0" }, remember, h("span", {}, "Zapamiętaj klucz na tym urządzeniu")),
+      h("p", { class: "muted", style: "font-size:0.8rem" }, "Klucz trafia tylko z Twojej przeglądarki do api.anthropic.com, a koszt zapytań idzie na Twoje konto Anthropic."),
+      err,
+      h("div", { class: "oral-actions" }, h("button", { type: "button", onClick: cancel }, "Cofnij"), h("button", { class: "primary", type: "submit" }, "Do kotka")),
+    );
+    catSlot.replaceChildren(form);
+    keyInp.focus();
+    function go() {
+      const key = keyInp.value.trim();
+      if (!key) {
+        err.textContent = "Wklej klucz API.";
+        err.style.display = "";
+        keyInp.focus();
+        return;
+      }
+      const model: OralModel = isOralModel(modelSel.value) ? modelSel.value : DEFAULT_ORAL_MODEL;
+      lsSet(LS_ORAL_MODEL, model);
+      if (remember.checked) lsSet(LS_API_KEY, key);
+      else lsDel(LS_API_KEY);
+      catView(key, model);
+    }
+  }
+
   async function start() {
     const chapters = [...selected];
     const chosenExams = exams.filter((e) => selectedExams.has(e.id));
@@ -530,6 +612,7 @@ function setupView(error?: string) {
     startBtn,
     cheatBtn,
     oralSlot,
+    catSlot,
     h("footer", { class: "muted" }, "Klawisze: 1–4 / A–D wybierają odpowiedź, Enter idzie dalej."),
   );
   refresh();
@@ -569,6 +652,84 @@ async function cheatsheetView(items: CheatItem[], missing: string[]) {
     missing.length ? h("div", { class: "card cs-missing" }, h("p", { class: "muted", style: "margin:0" }, `Bez ściągawki (${missing.length}): ${missing.join("; ")}`)) : "",
     h("footer", {}, h("button", { class: "ghost muted", onClick: back }, "← Wróć do wyboru zakresu")),
   );
+}
+
+/** Pan Mądraliński: the cat's latest line in a speech bubble, a question box, and the whole conversation below. */
+async function catView(apiKey: string, model: OralModel) {
+  setKeys(null);
+  enterSubview("#madralinski");
+  const bubble = h("div", { class: "cat-bubble", role: "status", "aria-live": "polite" });
+  const say = (...nodes: (Node | string)[]) => bubble.replaceChildren(...nodes);
+  const input = h("textarea", { class: "field cat-input", rows: 2, placeholder: "Zapytaj kotka…", title: "Enter wysyła, Shift+Enter – nowa linia", "aria-label": "Pytanie do kotka", disabled: true }) as HTMLTextAreaElement;
+  const askBtn = h("button", { class: "primary", type: "submit", disabled: true }, "Zapytaj") as HTMLButtonElement;
+  const log = h("div", { class: "cat-log" });
+  const logWrap = h("div", { class: "card cat-log-card", style: "display:none" }, h("p", { class: "muted", style: "margin-top:0" }, "Cała rozmowa"), log);
+  render(
+    h("div", { class: "topbar cs-topbar" }, h("button", { class: "ghost", onClick: () => leaveSubview() }, "← Zakres"), h("span", { class: "title" }, "🐱 Pan Mądraliński"), h("span", {})),
+    h("div", { class: "cat-stage" }, h("img", { class: "cat-img", src: `${BASE}madralinski.webp`, alt: "Smutny kot – Pan Mądraliński" }), bubble),
+    h("form", { class: "cat-ask", onSubmit: (e: Event) => { e.preventDefault(); ask(); } }, input, askBtn),
+    logWrap,
+  );
+  say(h("p", { class: "cat-thinking" }, "Czytam notatki…"));
+
+  let cat: import("./madralinski").Madralinski;
+  try {
+    const [notes, { Madralinski }] = await Promise.all([loadNotesIndex(), import("./madralinski")]);
+    cat = new Madralinski(apiKey, model, notes);
+  } catch (e) {
+    say(h("p", { class: "error", style: "margin:0" }, `Nie udało się wczytać notatek: ${(e as Error).message}`));
+    return;
+  }
+  if (!inSubview) return;
+  say(h("p", {}, "Co chcesz wiedzieć?"));
+  input.disabled = askBtn.disabled = false;
+  input.focus();
+  input.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" && !e.shiftKey && !e.isComposing) {
+      e.preventDefault();
+      ask();
+    }
+  });
+
+  const sourcesEl = (sources: Chunk[]) =>
+    sources.length
+      ? h("div", { class: "cat-sources" },
+          h("p", { class: "muted" }, "Źródła:"),
+          ...sources.map((c) => h("details", {}, h("summary", {}, c.label), h("blockquote", {}, c.text.length > 900 ? `${c.text.slice(0, 900)}…` : c.text))),
+        )
+      : "";
+  const logEntry = (who: "ty" | "kot", text: string, sources: Chunk[] = [], cls = "") => {
+    logWrap.style.display = "";
+    log.append(h("div", { class: `cat-msg ${who} ${cls}` }, h("p", { class: "cat-who" }, who === "ty" ? "Ty" : "🐱 Pan Mądraliński"), h("p", { class: "cat-text" }, text), sourcesEl(sources)));
+  };
+
+  let busy = false;
+  async function ask(retry?: string) {
+    const question = (retry ?? input.value).trim();
+    if (busy || !question) return;
+    busy = true;
+    input.disabled = askBtn.disabled = true;
+    if (!retry) {
+      input.value = "";
+      logEntry("ty", question);
+    }
+    const searched: string[] = [];
+    const thinking = () => say(h("p", { class: "cat-thinking" }, searched.length ? `Szukam w notatkach: ${searched.map((q) => `„${q}”`).join(", ")}…` : "Hmm… myślę…"));
+    thinking();
+    try {
+      const a = await cat.ask(question, (q) => { searched.push(q); thinking(); });
+      if (!inSubview) return;
+      say(h("p", { class: a.found ? "" : "cat-nf" }, a.text), sourcesEl(a.sources));
+      logEntry("kot", a.text, a.sources, a.found ? "" : "cat-nf");
+    } catch (e) {
+      if (!inSubview) return;
+      say(h("p", { class: "error", style: "margin-top:0" }, (e as Error).message), h("button", { type: "button", onClick: () => ask(question) }, "Spróbuj ponownie"));
+    } finally {
+      busy = false;
+      input.disabled = askBtn.disabled = false;
+      if (inSubview) input.focus({ preventScroll: true });
+    }
+  }
 }
 
 const VERDICT_UI: Record<string, { label: string; cls: string }> = {

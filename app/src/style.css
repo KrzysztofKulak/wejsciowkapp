@@ -264,3 +264,38 @@ footer { margin: 24px 0 8px; text-align: center; }
   50% { opacity: 0.45; }
   100% { opacity: 0.45; transform: scale(1.04); }
 }
+
+/* Pan Mądraliński: the cat with a speech bubble (its latest line), the question box, the conversation below */
+.cat-stage { display: grid; grid-template-columns: minmax(120px, 200px) 1fr; gap: 22px; align-items: center; margin: 8px 0 14px; }
+.cat-img { width: 100%; height: auto; border-radius: 16px; display: block; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25); }
+.cat-bubble { position: relative; background: var(--card); border: 2px solid var(--line); border-radius: 18px; padding: 12px 16px; min-height: 3em; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08); }
+.cat-bubble > p:first-child { margin-top: 0; }
+.cat-bubble > p { margin-bottom: 0; white-space: pre-wrap; line-height: 1.45; }
+.cat-bubble::before, .cat-bubble::after { content: ""; position: absolute; top: calc(50% - 12px); border: 12px solid transparent; }
+.cat-bubble::before { left: -26px; border-right: 14px solid var(--line); }
+.cat-bubble::after { left: -21px; border-right: 13px solid var(--card); }
+.cat-thinking { color: var(--muted); animation: pulse 1.4s ease-in-out infinite; }
+.cat-nf { color: var(--muted); font-style: italic; }
+.cat-sources { margin-top: 10px; font-size: 0.85rem; }
+.cat-sources > p { margin: 0 0 4px; }
+.cat-sources details { margin: 2px 0; }
+.cat-sources summary { cursor: pointer; color: var(--accent); }
+.cat-sources blockquote { margin: 6px 0 8px; padding: 6px 10px; border-left: 3px solid var(--line); white-space: pre-wrap; color: var(--muted); }
+.cat-ask { display: flex; gap: 8px; align-items: flex-end; margin-bottom: 14px; }
+.cat-input { flex: 1; resize: vertical; min-height: 52px; line-height: 1.4; margin: 0; }
+.cat-ask button.primary { width: auto; margin: 0; padding: 12px 18px; }
+.cat-log { display: flex; flex-direction: column; gap: 10px; }
+.cat-msg { padding: 8px 12px; border-radius: 12px; border: 1px solid var(--line); }
+.cat-msg.ty { align-self: flex-end; max-width: 85%; background: color-mix(in srgb, var(--accent) 10%, var(--card)); }
+.cat-msg.kot { align-self: flex-start; max-width: 95%; }
+.cat-msg p { margin: 0; }
+.cat-who { font-size: 0.75rem; color: var(--muted); margin-bottom: 2px !important; }
+.cat-text { white-space: pre-wrap; line-height: 1.45; }
+@media (max-width: 560px) {
+  .cat-stage { grid-template-columns: 1fr; gap: 16px; justify-items: center; }
+  .cat-img { width: min(170px, 50vw); order: 2; }
+  .cat-bubble { order: 1; width: 100%; box-sizing: border-box; }
+  .cat-bubble::before, .cat-bubble::after { top: auto; left: calc(50% - 12px); border: 12px solid transparent; }
+  .cat-bubble::before { bottom: -26px; border-top: 14px solid var(--line); }
+  .cat-bubble::after { bottom: -21px; border-top: 13px solid var(--card); }
+}
