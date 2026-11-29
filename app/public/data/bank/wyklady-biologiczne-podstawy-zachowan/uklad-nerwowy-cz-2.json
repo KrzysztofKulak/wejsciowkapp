@@ -1,0 +1,1345 @@
+{
+  "bookId": "wyklady-biologiczne-podstawy-zachowan",
+  "chapterId": "uklad-nerwowy-cz-2",
+  "chapterTitle": "Układ nerwowy (cz. 2)",
+  "sourceHash": "dfe74e718fe85a7137588bc7bdc706dcc4eee140",
+  "questions": [
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-01",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Za emocje awersyjne – strach, lęk, agresję – odpowiada przede wszystkim:"
+      ],
+      "correct": [
+        "ciało migdałowate"
+      ],
+      "distractors": [
+        "boczne podwzgórze",
+        "nakrywka śródmózgowia",
+        "kora czołowa",
+        "móżdżek",
+        "hipokamp",
+        "zwoje podstawy"
+      ],
+      "explanation": "Emocje awersyjne (strach, lęk, agresja) – ciało migdałowate; emocje pozytywne – boczne podwzgórze, nakrywka, kora czołowa. Na slajdzie: guz ciała migdałowatego u sprawcy zabójstw, a u małp po jego usunięciu – brak reakcji obronnych i łagodność.",
+      "sourceExcerpt": "Notatki: „Emocje awersyjne (strach, lęk, agresja) – ciało migdałowate. Emocje pozytywne – boczne podwzgórze, nakrywka, kora czołowa”. Slajd 3: guz ciała migdałowatego; po uszkodzeniu u małp brak reakcji obronnych, łagodność.",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-02",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Które struktury według wykładu odpowiadają za emocje pozytywne?"
+      ],
+      "correct": [
+        "boczne podwzgórze, nakrywka i kora czołowa"
+      ],
+      "distractors": [
+        "ciało migdałowate i hipokamp",
+        "móżdżek i most",
+        "rdzeń przedłużony i rdzeń kręgowy",
+        "szyszynka i przysadka",
+        "płat potyliczny i ciała kolankowate",
+        "zwoje podstawy i istota czarna"
+      ],
+      "explanation": "Pozytywne emocje – boczne podwzgórze, nakrywka, kora czołowa; awersyjne – ciało migdałowate.",
+      "sourceExcerpt": "Notatki: „Emocje pozytywne – boczne podwzgórze, nakrywka, kora czołowa”.",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-03",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Który układ ośrodków mózgowych odpowiada za emocje?"
+      ],
+      "correct": [
+        "napędowy (limbiczny)"
+      ],
+      "distractors": [
+        "czuciowy (wzrokowy)",
+        "ruchowy (korowy)",
+        "wzrokowy (potyliczny)",
+        "piramidowy (ruchowy)",
+        "siatkowaty (czuwania)",
+        "przedsionkowy (równowagi)"
+      ],
+      "explanation": "Układ napędowy (limbiczny): ośrodki podwzgórza, jądro migdałowate, przegroda i ośrodki kory przedczołowej. Czuciowy – analiza bodźców, ruchowy – kora ruchowa, przedruchowa i jądra podstawne.",
+      "sourceExcerpt": "Notatki: „Napędowy (limbiczny) – odpowiedzialny za emocje (ośrodki podwzgórza, jądro migdałowate, przegroda mózgu i ośrodki w korze przedczołowej)”.",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-04",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Gdzie leży najwyższe piętro analizy bodźców wzrokowych?"
+      ],
+      "correct": [
+        "w korze potylicznej i skroniowej"
+      ],
+      "distractors": [
+        "w ciałach czworaczych górnych",
+        "w ciałach kolankowatych bocznych wzgórza",
+        "w siatkówce",
+        "w skrzyżowaniu wzrokowym",
+        "w móżdżku",
+        "w korze przedruchowej"
+      ],
+      "explanation": "Droga wzrokowa: ciała czworacze górne (śródmózgowie), ciała kolankowate boczne (wzgórze), kora potyliczna i skroniowa – najwyższe piętro analizy.",
+      "sourceExcerpt": "Notatki: „układ wzrokowy – ciała czworacze górne w śródmózgowiu, wzgórza – ciała kolankowe boczne, kora potyliczna i kora skroniowa (najwyższe piętro analizy bodźców wzrokowych)”.",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-05",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Wdrukowanie genomowe polega na tym, że:"
+      ],
+      "correct": [
+        "ekspresja genu zależy od rodzica, od którego pochodzi"
+      ],
+      "distractors": [
+        "pisklę idzie za pierwszym ruchomym obiektem",
+        "geny zmieniają sekwencję pod wpływem środowiska",
+        "każdy gen działa tak samo bez względu na rodzica",
+        "dziecko uczy się widzenia obuocznego do 2,5 roku",
+        "geny od obojga rodziców zawsze się sumują",
+        "geny matki są zawsze dominujące nad ojcowskimi"
+      ],
+      "explanation": "Wdrukowanie genomowe (imprinting) – ekspresja genu zależy od rodzica, od którego pochodzi. Wdrukowanie behawioralne to np. gęsi idące za matką w okienku krytycznym.",
+      "sourceExcerpt": "Notatki: „Zjawisko wdrukowania – genomowy: pewne geny są wyłączane, jeśli pochodzą od ojca lub od matki; behawioralny: okienka wdrukowania”.",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-06",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Dziecko do 3. roku życia nie widziało na jedno oko; potem wzrok przywrócono. Czego najpewniej już nie odzyska i dlaczego?"
+      ],
+      "correct": [
+        "widzenia stereoskopowego – minęło okienko, kora przejęła inne funkcje"
+      ],
+      "distractors": [
+        "ostrości wzroku w tym oku – soczewka nie dojrzewa",
+        "widzenia barw – czopki zanikają po 2 latach",
+        "odruchu źrenicznego – nerw wzrokowy obumarł",
+        "widzenia nocnego – pręciki nie mają rodopsyny",
+        "odruchu mrugania – rdzeń przedłużony się nie rozwinął",
+        "niczego – mózg w pełni nadrobi braki"
+      ],
+      "explanation": "Widzenie obuoczne ma okienko wdrukowania (do ok. 2,5 roku). Jeśli wtedy brak bodźców z jednego oka, kora wzrokowa zostaje przeznaczona na co innego i stereoskopii nie da się już wykształcić.",
+      "sourceExcerpt": "Notatki: „widzenie obuoczne u dzieci do 2,5 roku – jeśli nie widziało na jedno oko do 2,5 roku życia, to przywrócenie wzroku później i tak nie da możliwości patrzenia stereoskopowego (kora już jest przeznaczona na coś innego)”.",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-07",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Gęsi idą za matką, którą zobaczą pierwszą po wykluciu, i nie da się tego później zmienić. To wdrukowanie:"
+      ],
+      "correct": [
+        "behawioralne, w okienku krytycznym"
+      ],
+      "distractors": [
+        "genomowe, zależne od rodzica",
+        "warunkowe, wyuczone przez nagrodę",
+        "przez modelowanie zachowań matki",
+        "zmienne przez całe życie",
+        "wywołane przez ciało migdałowate",
+        "zależne od uczenia się przez wgląd"
+      ],
+      "explanation": "Wdrukowanie behawioralne zachodzi w krótkim okienku po wykluciu i jest nieodwracalne; podobnie u ptaków powstaje obraz przyszłych partnerów.",
+      "sourceExcerpt": "Notatki: „behawioralny: okienka wdrukowania – gęsi idą za matką, którą zobaczą jako pierwszą (zaraz po wykluciu) i nie można już tego zmienić”.",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-08",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Co NIE należy do zmian w starzejącym się mózgu?"
+      ],
+      "correct": [
+        "pogłębienie i pofałdowanie kory"
+      ],
+      "distractors": [
+        "utrata masy i objętości mózgu",
+        "powiększanie się bruzd",
+        "wygładzanie powierzchni kory",
+        "duża zmienność między osobami",
+        "zmniejszenie objętości mózgu",
+        "wyraźniejsze, szersze bruzdy"
+      ],
+      "explanation": "Starzejący się mózg traci masę i objętość, bruzdy się powiększają, a kora się wygładza; tempo zmian bardzo różni się między ludźmi.",
+      "sourceExcerpt": "Notatki: „Starzenie się mózgu – utrata masy i objętości, powiększanie się bruzd, wygładzanie powierzchni kory, duża zmienność międzyosobnicza”.",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-09",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Pacjent po urazie pamięta dzieciństwo, ale nie zapamiętuje niczego nowego. To amnezja:"
+      ],
+      "correct": [
+        "następcza"
+      ],
+      "distractors": [
+        "wsteczna",
+        "dziecięca",
+        "proceduralna",
+        "emocjonalna",
+        "przestrzenna",
+        "wybiórcza"
+      ],
+      "explanation": "Następcza – brak zdolności uczenia się i zapamiętywania nowych rzeczy; wsteczna – brak pamięci zdarzeń sprzed zaburzenia.",
+      "sourceExcerpt": "Notatki: „Pamięć – typy amnezji: następcza – brak zdolności uczenia się i zapamiętywania; wsteczna – brak pamięci zdarzeń, które miały miejsce przed zaburzeniem”.",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-10",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Amnezja wsteczna to:"
+      ],
+      "correct": [
+        "brak pamięci zdarzeń sprzed urazu lub choroby"
+      ],
+      "distractors": [
+        "brak zdolności zapamiętywania nowych informacji",
+        "utrata pamięci ruchowej",
+        "zaburzenie pamięci emocji",
+        "zanik pamięci przestrzennej",
+        "brak pamięci krótkotrwałej",
+        "utrata wiedzy o faktach"
+      ],
+      "explanation": "Wsteczna – zapomniane zdarzenia sprzed zaburzenia; następcza – brak nowego zapamiętywania.",
+      "sourceExcerpt": "Notatki: „wsteczna – brak pamięci zdarzeń, które miały miejsce przed zaburzeniem”.",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-11",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Która struktura według wykładu odpowiada za pamięć przestrzenną?"
+      ],
+      "correct": [
+        "hipokamp"
+      ],
+      "distractors": [
+        "ciało migdałowate",
+        "zwoje podstawy",
+        "móżdżek",
+        "kora przedczołowa",
+        "kora węchowa",
+        "wzgórze"
+      ],
+      "explanation": "Hipokamp – pamięć przestrzenna; ciało migdałowate – pamięć emocji; zwoje (jądra) podstawy – pamięć proceduralna; kora przedczołowa – reakcje odroczone, przypominanie faktów.",
+      "sourceExcerpt": "Notatki: „ciało migdałowate – pamięć emocji; hipokamp – pamięć przestrzenna; zwoje jądra podstawy – pamięć proceduralna”.",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-12",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Która struktura odpowiada za pamięć proceduralną (nawyki, umiejętności ruchowe)?"
+      ],
+      "correct": [
+        "zwoje podstawy"
+      ],
+      "distractors": [
+        "hipokamp",
+        "ciało migdałowate",
+        "kora węchowa",
+        "kora potyliczna",
+        "szyszynka",
+        "ciało modzelowate"
+      ],
+      "explanation": "Pamięć proceduralną (jak coś robić) wiąże się ze zwojami podstawy (prążkowiem).",
+      "sourceExcerpt": "Notatki: „Zwoje jądra podstawy – pamięć proceduralna”. Slajd 8: umiejętności manualne, nawyki – struktury prążkowia.",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-13",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Pamiętasz, jak jeździć na rowerze, choć nie potrafisz tego opisać. To przykład pamięci:"
+      ],
+      "correct": [
+        "nieopisowej"
+      ],
+      "distractors": [
+        "opisowej",
+        "natychmiastowej",
+        "roboczej",
+        "krótkotrwałej",
+        "epizodycznej",
+        "semantycznej"
+      ],
+      "explanation": "Pamięć długotrwała dzieli się na opisową (fakty, zdarzenia) i nieopisową (umiejętności manualne i nawyki, warunkowanie, priming).",
+      "sourceExcerpt": "Slajd 8 „Rodzaje pamięci”: STM – pamięć robocza i natychmiastowa; LTM – opisowa (fakty, zdarzenia) i nieopisowa (umiejętności manualne, nawyki, warunkowanie, priming).",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-14",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Długotrwałe wzmocnienie synaptyczne (LTP), uważane za molekularne podłoże uczenia się, zależy od receptorów:"
+      ],
+      "correct": [
+        "glutaminianu i napływu wapnia"
+      ],
+      "distractors": [
+        "GABA i napływu chloru",
+        "acetylocholiny nikotynowych",
+        "dopaminy i odpływu potasu",
+        "serotoniny i napływu sodu",
+        "noradrenaliny i cyklicznego AMP",
+        "opioidowych i endorfin"
+      ],
+      "explanation": "Glutaminian pobudza receptory AMPA i NMDA; napływ Ca²⁺ przez NMDA uruchamia kinazy, które dobudowują nowe receptory AMPA – synapsa wzmacnia się na długo.",
+      "sourceExcerpt": "Slajd 9: Molekularny mechanizm długotrwałego wzmocnienia synaptycznego – LTP: glutamate, AMPA receptors, NMDA receptor, Ca²⁺, new AMPA receptor, CaM kinase II, CREB.",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-15",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Która struktura kontroluje rytm dobowy?"
+      ],
+      "correct": [
+        "jądro nadskrzyżowaniowe"
+      ],
+      "distractors": [
+        "szyszynka (nadwzgórze)",
+        "przysadka mózgowa",
+        "ciało migdałowate",
+        "hipokamp",
+        "móżdżek",
+        "rdzeń przedłużony"
+      ],
+      "explanation": "SCN w podwzgórzu to zegar biologiczny; informację o świetle dostaje z siatkówki i steruje m.in. wydzielaniem melatoniny przez szyszynkę.",
+      "sourceExcerpt": "Notatki: „jądro nadskrzyżowaniowe (SCN) – kontroler rytmu dobowego”.",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-16",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Dlaczego ekran telefonu wieczorem może utrudniać zasypianie?"
+      ],
+      "correct": [
+        "niebieskie światło hamuje wydzielanie melatoniny"
+      ],
+      "distractors": [
+        "niebieskie światło zwiększa wydzielanie melatoniny",
+        "ekran obniża poziom kortyzolu przed snem",
+        "światło ekranu niszczy pręciki siatkówki",
+        "ekran pobudza wyłącznie móżdżek i ruch",
+        "patrzenie z bliska męczy mięsień rzęskowy",
+        "światło na stałe zatrzymuje pracę SCN"
+      ],
+      "explanation": "Melatonina usypia, kortyzol wybudza. Światło niebieskie na siatkówce hamuje wytwarzanie melatoniny, więc trudniej zasnąć.",
+      "sourceExcerpt": "Notatki: „wytwarzanie melatoniny jest zaburzone, jeśli na siatkówkę oka pada światło niebieskie; melatonina – usypia, kortyzol – wybudza”.",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-17",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Jaki jest naturalny rytm dobowy człowieka pozbawionego wskazówek z otoczenia?"
+      ],
+      "correct": [
+        "ok. 25 godzin"
+      ],
+      "distractors": [
+        "dokładnie 24 godziny",
+        "ok. 12 godzin",
+        "ok. 20 godzin",
+        "ok. 36 godzin",
+        "zupełnie nieregularny",
+        "zależny od posiłków"
+      ],
+      "explanation": "Wewnętrzny cykl trwa ok. 25 godzin; światło codziennie „przestawia” zegar do 24 godzin.",
+      "sourceExcerpt": "Notatki: „cykl dobowy człowieka naturalnie jest 25-godzinny”.",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-18",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Który nerw czaszkowy unerwia język (ruchowo)?"
+      ],
+      "correct": [
+        "XII – podjęzykowy"
+      ],
+      "distractors": [
+        "XI – dodatkowy",
+        "X – błędny",
+        "VII – twarzowy",
+        "III – okoruchowy",
+        "VIII – przedsionkowo-ślimakowy",
+        "II – wzrokowy"
+      ],
+      "explanation": "XII (podjęzykowy) porusza językiem; XI (dodatkowy) – ruchy głowy i barków; III, IV, VI – ruchy gałek ocznych.",
+      "sourceExcerpt": "Notatki: „Ruchowe – III, IV i VI (ruch gałek ocznych), XI (nerw dodatkowy, ruch głowy, barków), XII (podjęzykowy, unerwia język)”.",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-19",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Za ruchy gałek ocznych odpowiadają nerwy czaszkowe:"
+      ],
+      "correct": [
+        "III, IV i VI"
+      ],
+      "distractors": [
+        "I, II i VIII",
+        "V, VII i IX",
+        "X i XI",
+        "XI i XII",
+        "II i VIII",
+        "VII i XII"
+      ],
+      "explanation": "III (okoruchowy), IV (bloczkowy) i VI (odwodzący) poruszają gałką oczną; II przewodzi obraz.",
+      "sourceExcerpt": "Notatki: „Ruchowe – III, IV i VI (ruch gałek ocznych)”.",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-20",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Nerw trójdzielny (V) to nerw mieszany, który odpowiada za:"
+      ],
+      "correct": [
+        "czucie skóry twarzy i ruchy żuchwy"
+      ],
+      "distractors": [
+        "ruchy mięśni mimicznych twarzy",
+        "słuch oraz utrzymanie równowagi",
+        "pracę narządów wewnętrznych",
+        "ruchy języka przy mówieniu",
+        "ruchy gałek ocznych na boki",
+        "węch i rozpoznawanie zapachów"
+      ],
+      "explanation": "V – czucie twarzy i żucie; VII – mięśnie twarzy; IX – językowo-gardłowy (uszkodzenie – zaburzenia mowy); X – narządy wewnętrzne.",
+      "sourceExcerpt": "Notatki: „Mieszane – V (czucie skóry twarzy, ruszanie żuchwą), VII (mięśnie twarzy), IX (językowo-gardłowy), X (działanie narządów wewnętrznych)”.",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-21",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "W silnym strachu ktoś traci kontrolę nad pęcherzem. Jak to wyjaśnić?"
+      ],
+      "correct": [
+        "to kontrreakcja przywspółczulna po silnej reakcji współczulnej"
+      ],
+      "distractors": [
+        "to typowa reakcja samego układu współczulnego",
+        "to skutek silnego pobudzenia kory ruchowej",
+        "to odruch somatyczny z szyjnego odcinka rdzenia",
+        "to efekt nagłego wyrzutu melatoniny do krwi",
+        "to reakcja móżdżku na silny stres emocjonalny",
+        "to brak acetylocholiny we włóknach przedzwojowych"
+      ],
+      "explanation": "Współczulny utrudnia opróżnianie pęcherza; ale po bardzo intensywnej reakcji współczulnej bywa gwałtowna kontrreakcja przywspółczulna – niekontrolowana defekacja czy oddanie moczu.",
+      "sourceExcerpt": "Notatki: „Czasami przy intensywnych reakcjach układu sympatycznego jest silna kontrreakcja układu parasympatycznego – niekontrolowana defekacja, oddawanie moczu”.",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-22",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Przed egzaminem masz suchość w ustach, rozszerzone źrenice i szybkie tętno. To działanie układu:"
+      ],
+      "correct": [
+        "współczulnego"
+      ],
+      "distractors": [
+        "przywspółczulnego",
+        "somatycznego",
+        "pozapiramidowego",
+        "limbicznego wyłącznie",
+        "przedsionkowego",
+        "piramidowego"
+      ],
+      "explanation": "Współczulny: hamuje ślinę, rozszerza źrenice, przyspiesza tętno, podnosi ciśnienie, kieruje krew do mózgu – przygotowanie do walki lub ucieczki.",
+      "sourceExcerpt": "Notatki – Reakcje Układu Współczulnego: hamowanie wydzielania śliny i suchość w ustach (przy strachu); wzrost tętna; rozszerzenie źrenic.",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-23",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Dlaczego światło jest dobrym nośnikiem informacji?"
+      ],
+      "correct": [
+        "dociera natychmiast i nie ugina się, więc wskazuje kierunek"
+      ],
+      "distractors": [
+        "ugina się wokół przeszkód, więc dociera wszędzie",
+        "rozchodzi się tylko w ośrodku sprężystym",
+        "niesie dużo energii, więc pobudza układ wegetatywny",
+        "jego natężenie rośnie liniowo z odległością",
+        "jego odbiór nie zależy od długości fali",
+        "działa wyłącznie na pręciki siatkówki"
+      ],
+      "explanation": "Światło ma ogromną prędkość i (przy krótkich falach) się nie ugina – można określić kierunek i źródło. Wzrokiem odbieramy ok. 80% informacji.",
+      "sourceExcerpt": "Notatki/slajd 31: „Światło – nośnik informacji. Bodźce docierają natychmiast, nie ugina się przy krótkich falach – można określać kierunek i źródło”.",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-24",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Źrenica zwęża się, gdy patrzysz na przedmiot zbliżający się do oczu. To reakcja źrenicy:"
+      ],
+      "correct": [
+        "na zbieżność"
+      ],
+      "distractors": [
+        "na światło",
+        "na nastawienie (akomodację)",
+        "na ból",
+        "na hałas",
+        "na ciemność",
+        "na zapach"
+      ],
+      "explanation": "Trzy reakcje źrenic: na światło (zwężanie przy oświetleniu siatkówki), na zbieżność (przedmiot się zbliża), na nastawienie (zmiana patrzenia z dalekiego na bliski).",
+      "sourceExcerpt": "Slajd 39: „3 reakcje źrenic: na światło – zwężanie przy oświetleniu siatkówki; na zbieżność – zwężanie przy obserwacji przedmiotu zbliżającego się; na nastawienie – zmiana akomodacyjna”.",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-25",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Plamka ślepa to miejsce na siatkówce, gdzie:"
+      ],
+      "correct": [
+        "wychodzi nerw wzrokowy i brak fotoreceptorów"
+      ],
+      "distractors": [
+        "jest największe zagęszczenie czopków",
+        "występują wyłącznie same pręciki",
+        "obraz jest najbardziej ostry",
+        "krzyżują się włókna nerwów wzrokowych",
+        "powstaje najwięcej rodopsyny",
+        "leżą głównie komórki poziome"
+      ],
+      "explanation": "Plamka żółta (fovea) – zagęszczenie czopków, najostrzejsze widzenie; plamka ślepa – ujście nerwu wzrokowego, brak fotoreceptorów.",
+      "sourceExcerpt": "Notatki: „Plamka żółta (fovea) – zagęszczenie czopków; Plamka ślepa – ujście nerwu wzrokowego, brak fotoreceptorów”.",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-26",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Najostrzejsze widzenie zapewnia plamka żółta (fovea), bo:"
+      ],
+      "correct": [
+        "jest w niej najwięcej czopków"
+      ],
+      "distractors": [
+        "są w niej wyłącznie pręciki",
+        "nie ma w niej żadnych fotoreceptorów",
+        "wychodzi z niej nerw wzrokowy",
+        "leży najbliżej soczewki",
+        "ma najwięcej komórek poziomych",
+        "jest pokryta naczyniówką"
+      ],
+      "explanation": "W fovei skupione są czopki (ok. 2 mln), połączone z niewieloma komórkami zwojowymi – stąd wysoka rozdzielczość.",
+      "sourceExcerpt": "Slajd 46: „Plamka żółta (fovea) – zagęszczenie czopków (około 2 mln komórek)”.",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-27",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Komórki zwojowe siatkówki mają pola recepcyjne z centrum i otoczką. Do czego to służy?"
+      ],
+      "correct": [
+        "do wykrywania krawędzi i kontrastów"
+      ],
+      "distractors": [
+        "do widzenia barw",
+        "do akomodacji soczewki",
+        "do zwężania źrenicy",
+        "do wytwarzania rodopsyny",
+        "do odbioru ciepła",
+        "do widzenia w całkowitej ciemności"
+      ],
+      "explanation": "Koncentryczne pola (centrum–otoczka) reagują na różnice jasności, więc komórki zwojowe pozwalają zauważyć krawędzie.",
+      "sourceExcerpt": "Notatki: „Komórki zwojowe – pozwalają zauważyć krawędzie”. Slajd 51: „mają koncentryczną budowę z centrum i otoczką”.",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-28",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Do czego służy skrzyżowanie wzrokowe?"
+      ],
+      "correct": [
+        "składa obraz z dwóch połówek pola widzenia"
+      ],
+      "distractors": [
+        "odwraca obraz do pozycji pionowej",
+        "wzmacnia sygnał docierający z pręcików",
+        "zmienia krzywiznę soczewki oka",
+        "rozkłada rodopsynę w ciemności",
+        "przesyła obraz wprost do móżdżku",
+        "łączy drogę wzrokową z drogą słuchową"
+      ],
+      "explanation": "Część włókien nerwów wzrokowych krzyżuje się, dzięki czemu każda półkula dostaje informację z przeciwległej połowy pola widzenia obu oczu.",
+      "sourceExcerpt": "Notatki: „Skrzyżowanie wzrokowe – pozwala złożyć obraz z dwóch połówek”.",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-29",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "O zmierzchu czerwone kwiaty wydają się ciemne, a zielona trawa – jaśniejsza. To:"
+      ],
+      "correct": [
+        "zjawisko Purkiniego"
+      ],
+      "distractors": [
+        "oczopląs fizjologiczny",
+        "częstość krytyczna",
+        "akomodacja",
+        "zaćma",
+        "astygmatyzm",
+        "daltonizm"
+      ],
+      "explanation": "Przy przejściu z widzenia dziennego (czopki) na nocne (pręciki) zmienia się, które długości fal widzimy najjaśniej – czerwień ciemnieje, zieleń jaśnieje.",
+      "sourceExcerpt": "Notatki: „Zjawisko Purkiniego – trawa o zmierzchu bardziej jaskrawa … subiektywna zmiana postrzeganej jasności barw w trakcie adaptacji z widzenia fototopowego do skototopowego”.",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-30",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Funkcją naczyniówki jest:"
+      ],
+      "correct": [
+        "odżywianie siatkówki i dostarczanie tlenu"
+      ],
+      "distractors": [
+        "zmiana kształtu soczewki przy akomodacji",
+        "regulacja ilości światła wpadającego do oka",
+        "odbiór światła przez fotoreceptory",
+        "wytwarzanie cieczy wodnistej w komorze",
+        "ochrona gałki ocznej przed wysychaniem",
+        "przewodzenie obrazu do kory mózgowej"
+      ],
+      "explanation": "Błona naczyniowa: naczyniówka odżywia siatkówkę; ciało rzęskowe (mięśnie rzęskowe) zmienia kształt soczewki; tęczówka reguluje światło.",
+      "sourceExcerpt": "Slajd 38: „Pośrednia błona naczyniowa – naczyniówka – odżywia i dostarcza tlen siatkówce; ciało rzęskowe – zbudowane z mięśni rzęskowych powodujących zmiany kształtu soczewki; tęczówka”.",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-31",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Schemat mózgu: jaka struktura jest wskazana liniami od „?” (lewy dolny opis)?"
+      ],
+      "correct": [
+        "ciało migdałowate"
+      ],
+      "distractors": [
+        "hipokamp mózgu",
+        "podwzgórze",
+        "wzgórze",
+        "przysadka mózgowa",
+        "ciało modzelowate",
+        "twór siatkowaty"
+      ],
+      "explanation": "To ciało migdałowate – część układu limbicznego związana z emocjami, zwłaszcza strachem i agresją.",
+      "sourceExcerpt": "Slajd 4: schemat mózgu z podpisami – amygdala (centra limbiczne związane z emocjami), hippocampus (związany z pamięcią), thalamus, hypothalamus (funkcje podtrzymujące życie, np. jedzenie; układ dokrewny; emocje i nagroda), pituitary, reticular formation, medulla, cerebellum.",
+      "difficulty": 2,
+      "status": "ok",
+      "image": {
+        "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-uklad-limbiczny-amyg.webp",
+        "alt": "Przekrój mózgu z zaznaczonymi strukturami układu limbicznego; podpisy wybranych struktur zakryte, przy jednym znak zapytania",
+        "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-uklad-limbiczny-oryginal.webp"
+      }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-32",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Schemat mózgu: jaka struktura jest wskazana liniami od „?” (lewy dolny opis)?"
+      ],
+      "correct": [
+        "hipokamp"
+      ],
+      "distractors": [
+        "ciało migdałowate",
+        "podwzgórze",
+        "wzgórze",
+        "przysadka",
+        "ciało modzelowate",
+        "móżdżek",
+        "twór siatkowaty"
+      ],
+      "explanation": "To hipokamp – struktura limbiczna związana z pamięcią (m.in. przestrzenną).",
+      "sourceExcerpt": "Slajd 4: schemat mózgu z podpisami – amygdala (centra limbiczne związane z emocjami), hippocampus (związany z pamięcią), thalamus, hypothalamus (funkcje podtrzymujące życie, np. jedzenie; układ dokrewny; emocje i nagroda), pituitary, reticular formation, medulla, cerebellum.",
+      "difficulty": 2,
+      "status": "ok",
+      "image": {
+        "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-uklad-limbiczny-hipo.webp",
+        "alt": "Przekrój mózgu z zaznaczonymi strukturami układu limbicznego; podpisy wybranych struktur zakryte, przy jednym znak zapytania",
+        "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-uklad-limbiczny-oryginal.webp"
+      }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-33",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Schemat mózgu: jaka struktura jest wskazana linią od opisu „?” (środkowa kolumna)?"
+      ],
+      "correct": [
+        "podwzgórze"
+      ],
+      "distractors": [
+        "ciało migdałowate",
+        "hipokamp",
+        "wzgórze",
+        "przysadka",
+        "ciało modzelowate",
+        "móżdżek",
+        "twór siatkowaty"
+      ],
+      "explanation": "To podwzgórze – kontroluje funkcje podtrzymujące życie (np. jedzenie), układ dokrewny, emocje i nagrodę.",
+      "sourceExcerpt": "Slajd 4: schemat mózgu z podpisami – amygdala (centra limbiczne związane z emocjami), hippocampus (związany z pamięcią), thalamus, hypothalamus (funkcje podtrzymujące życie, np. jedzenie; układ dokrewny; emocje i nagroda), pituitary, reticular formation, medulla, cerebellum.",
+      "difficulty": 2,
+      "status": "ok",
+      "image": {
+        "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-uklad-limbiczny-podw.webp",
+        "alt": "Przekrój mózgu z zaznaczonymi strukturami układu limbicznego; podpisy wybranych struktur zakryte, przy jednym znak zapytania",
+        "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-uklad-limbiczny-oryginal.webp"
+      }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-34",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Drzewko rodzajów pamięci: jak nazywa się gałąź pamięci długotrwałej oznaczona „?”, obejmująca fakty i zdarzenia?"
+      ],
+      "correct": [
+        "pamięć opisowa (deklaratywna)"
+      ],
+      "distractors": [
+        "pamięć nieopisowa (niedeklaratywna)",
+        "pamięć robocza",
+        "pamięć natychmiastowa",
+        "pamięć krótkotrwała",
+        "pamięć sensoryczna",
+        "pamięć ruchowa wyłącznie"
+      ],
+      "explanation": "Fakty i zdarzenia to pamięć opisowa (deklaratywna) – można ją wyrazić słowami.",
+      "sourceExcerpt": "Slajd 8 „Rodzaje pamięci”: STM (pamięć robocza, natychmiastowa) i LTM (długotrwała): opisowa – fakty, zdarzenia (płaty skroniowe dolne, płaty czołowe, układ limbiczny); nieopisowa – umiejętności manualne i nawyki (struktury prążkowia), warunkowanie (emocjonalne – jądra migdałowate, mięśniowe – móżdżek), priming (neocortex).",
+      "difficulty": 1,
+      "status": "ok",
+      "image": {
+        "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-rodzaje-pamieci-opisowa.webp",
+        "alt": "Drzewko rodzajów pamięci (STM i LTM z gałęziami); niektóre nazwy zakryte, w jednym miejscu znak zapytania",
+        "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-rodzaje-pamieci-oryginal.webp"
+      }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-35",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Drzewko rodzajów pamięci: jak nazywa się gałąź „?”, obejmująca umiejętności manualne, warunkowanie i priming?"
+      ],
+      "correct": [
+        "pamięć nieopisowa"
+      ],
+      "distractors": [
+        "pamięć opisowa",
+        "pamięć robocza",
+        "pamięć natychmiastowa",
+        "pamięć krótkotrwała",
+        "pamięć sensoryczna",
+        "pamięć epizodyczna"
+      ],
+      "explanation": "Umiejętności, nawyki, warunkowanie i priming to pamięć nieopisowa – działa bez świadomego przywoływania.",
+      "sourceExcerpt": "Slajd 8 „Rodzaje pamięci”: STM (pamięć robocza, natychmiastowa) i LTM (długotrwała): opisowa – fakty, zdarzenia (płaty skroniowe dolne, płaty czołowe, układ limbiczny); nieopisowa – umiejętności manualne i nawyki (struktury prążkowia), warunkowanie (emocjonalne – jądra migdałowate, mięśniowe – móżdżek), priming (neocortex).",
+      "difficulty": 1,
+      "status": "ok",
+      "image": {
+        "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-rodzaje-pamieci-nieopisowa.webp",
+        "alt": "Drzewko rodzajów pamięci (STM i LTM z gałęziami); niektóre nazwy zakryte, w jednym miejscu znak zapytania",
+        "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-rodzaje-pamieci-oryginal.webp"
+      }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-36",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Drzewko rodzajów pamięci: jakie struktury (opis „?”) odpowiadają za umiejętności manualne i nawyki?"
+      ],
+      "correct": [
+        "struktury prążkowia"
+      ],
+      "distractors": [
+        "jądra migdałowate",
+        "móżdżek i robak",
+        "kora nowa (neocortex)",
+        "płaty skroniowe dolne",
+        "hipokamp i sklepienie",
+        "płaty czołowe"
+      ],
+      "explanation": "Nawyki i umiejętności manualne zależą od prążkowia (zwojów podstawy); warunkowanie emocjonalne – od jąder migdałowatych, mięśniowe – od móżdżku.",
+      "sourceExcerpt": "Slajd 8 „Rodzaje pamięci”: STM (pamięć robocza, natychmiastowa) i LTM (długotrwała): opisowa – fakty, zdarzenia (płaty skroniowe dolne, płaty czołowe, układ limbiczny); nieopisowa – umiejętności manualne i nawyki (struktury prążkowia), warunkowanie (emocjonalne – jądra migdałowate, mięśniowe – móżdżek), priming (neocortex).",
+      "difficulty": 2,
+      "status": "ok",
+      "image": {
+        "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-rodzaje-pamieci-prazkowie.webp",
+        "alt": "Drzewko rodzajów pamięci (STM i LTM z gałęziami); niektóre nazwy zakryte, w jednym miejscu znak zapytania",
+        "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-rodzaje-pamieci-oryginal.webp"
+      }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-37",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Schemat rytmu dobowego: jaka struktura, oznaczona „?”, dostaje informację o świetle z siatkówki i jest kontrolerem rytmu dobowego?"
+      ],
+      "correct": [
+        "jądro nadskrzyżowaniowe"
+      ],
+      "distractors": [
+        "szyszynka (nadwzgórze)",
+        "przysadka mózgowa",
+        "ciało migdałowate",
+        "hipokamp",
+        "wzgórze",
+        "skrzyżowanie wzrokowe"
+      ],
+      "explanation": "To jądro nadskrzyżowaniowe (SCN) – zegar biologiczny; steruje m.in. szyszynką.",
+      "sourceExcerpt": "Slajd 11 „Cykl dobowy – melatonina”: jądro nadskrzyżowaniowe (SCN) – kontroler rytmu dobowego; informacja o świetle z siatkówki (RHT); szyszynka (pineal gland) wydziela melatoninę w nocy.",
+      "difficulty": 1,
+      "status": "ok",
+      "image": {
+        "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-rytm-dobowy-scn.webp",
+        "alt": "Schemat głowy: światło dociera przez oko do struktury mózgu, która steruje szyszynką i wydzielaniem melatoniny; podpisy zakryte, przy jednym znak zapytania",
+        "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-rytm-dobowy-oryginal.webp"
+      }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-38",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Schemat rytmu dobowego: jaki gruczoł, oznaczony „?”, wydziela w nocy melatoninę?"
+      ],
+      "correct": [
+        "szyszynka"
+      ],
+      "distractors": [
+        "jądro nadskrzyżowaniowe (SCN)",
+        "przysadka",
+        "ciało migdałowate",
+        "hipokamp",
+        "wzgórze",
+        "móżdżek",
+        "skrzyżowanie wzrokowe"
+      ],
+      "explanation": "Szyszynka wydziela melatoninę – „hormon snu”; jej wydzielanie hamuje światło (zwłaszcza niebieskie).",
+      "sourceExcerpt": "Slajd 11 „Cykl dobowy – melatonina”: jądro nadskrzyżowaniowe (SCN) – kontroler rytmu dobowego; informacja o świetle z siatkówki (RHT); szyszynka (pineal gland) wydziela melatoninę w nocy.",
+      "difficulty": 1,
+      "status": "ok",
+      "image": {
+        "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-rytm-dobowy-szyszynka.webp",
+        "alt": "Schemat głowy: światło dociera przez oko do struktury mózgu, która steruje szyszynką i wydzielaniem melatoniny; podpisy zakryte, przy jednym znak zapytania",
+        "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-rytm-dobowy-oryginal.webp"
+      }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-39",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Lewa droga to układ współczulny. Jaki neuroprzekaźnik (oznaczony „?”) wydziela jego neuron zazwojowy przy narządzie docelowym?"
+      ],
+      "correct": [
+        "noradrenalina"
+      ],
+      "distractors": [
+        "acetylocholina",
+        "dopamina",
+        "serotonina",
+        "GABA",
+        "adrenalina z kory nadnerczy",
+        "glutaminian"
+      ],
+      "explanation": "Zazwojowe włókna współczulne wydzielają głównie noradrenalinę (układ adrenergiczny); przywspółczulne – acetylocholinę.",
+      "sourceExcerpt": "Slajd 17: schemat dróg współczulnej (sympathetic) i przywspółczulnej (parasympathetic): neuron przedzwojowy → acetylocholina → neuron zazwojowy → narząd docelowy: w współczulnym norepinephrine (noradrenalina), w przywspółczulnym acetylocholina.",
+      "difficulty": 2,
+      "status": "ok",
+      "image": {
+        "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-autonomiczny-noradrenalina.webp",
+        "alt": "Schemat dwóch dróg autonomicznych od OUN przez zwój do narządu docelowego; nazwy neuroprzekaźników zakryte, przy jednym znak zapytania",
+        "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-autonomiczny-oryginal.webp"
+      }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-40",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Jaki neuroprzekaźnik (opis „?”) działa w zwojach obu układów – między neuronem przedzwojowym a zazwojowym?"
+      ],
+      "correct": [
+        "acetylocholina"
+      ],
+      "distractors": [
+        "noradrenalina",
+        "dopamina",
+        "serotonina",
+        "GABA",
+        "adrenalina z kory nadnerczy",
+        "glutaminian"
+      ],
+      "explanation": "Włókna przedzwojowe w obu układach zawsze wydzielają acetylocholinę.",
+      "sourceExcerpt": "Slajd 17: schemat dróg współczulnej (sympathetic) i przywspółczulnej (parasympathetic): neuron przedzwojowy → acetylocholina → neuron zazwojowy → narząd docelowy: w współczulnym norepinephrine (noradrenalina), w przywspółczulnym acetylocholina.",
+      "difficulty": 2,
+      "status": "ok",
+      "image": {
+        "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-autonomiczny-przedzwojowe.webp",
+        "alt": "Schemat dwóch dróg autonomicznych od OUN przez zwój do narządu docelowego; nazwy neuroprzekaźników zakryte, przy jednym znak zapytania",
+        "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-autonomiczny-oryginal.webp"
+      }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-41",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Przekrój oka: jaka struktura jest wskazana linią prowadzącą do „?”?"
+      ],
+      "correct": [
+        "soczewka"
+      ],
+      "distractors": [
+        "rogówka",
+        "ślepa plamka",
+        "siatkówka",
+        "tęczówka",
+        "twardówka",
+        "naczyniówka"
+      ],
+      "explanation": "Soczewka załamuje światło; zmiana jej krzywizny (akomodacja) pozwala widzieć ostro z różnych odległości.",
+      "sourceExcerpt": "Slajd 41 „Szczegółowa budowa oka”: soczewka, rogówka, źrenica, tęczówka, ciało rzęskowe (mięsień rzęskowy), więzadła obwódkowe, siatkówka, naczyniówka, twardówka, „ślepa plamka”, nerw wzrokowy, komora przednia z cieczą wodnistą.",
+      "difficulty": 2,
+      "status": "ok",
+      "image": {
+        "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-oko-soczewka.webp",
+        "alt": "Przekrój gałki ocznej z liniami wskaźników; wszystkie podpisy zakryte, przy jednej linii znak zapytania",
+        "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-oko-oryginal.webp"
+      }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-42",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Przekrój oka: jaka struktura jest wskazana linią prowadzącą do „?”?"
+      ],
+      "correct": [
+        "rogówka"
+      ],
+      "distractors": [
+        "soczewka",
+        "ślepa plamka",
+        "siatkówka",
+        "tęczówka",
+        "twardówka",
+        "naczyniówka"
+      ],
+      "explanation": "Rogówka to przezroczysta, przednia część zewnętrznej błony włóknistej (z twardówką).",
+      "sourceExcerpt": "Slajd 41 „Szczegółowa budowa oka”: soczewka, rogówka, źrenica, tęczówka, ciało rzęskowe (mięsień rzęskowy), więzadła obwódkowe, siatkówka, naczyniówka, twardówka, „ślepa plamka”, nerw wzrokowy, komora przednia z cieczą wodnistą.",
+      "difficulty": 2,
+      "status": "ok",
+      "image": {
+        "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-oko-rogowka.webp",
+        "alt": "Przekrój gałki ocznej z liniami wskaźników; wszystkie podpisy zakryte, przy jednej linii znak zapytania",
+        "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-oko-oryginal.webp"
+      }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-43",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Przekrój oka: jaka struktura jest wskazana linią prowadzącą do „?”?"
+      ],
+      "correct": [
+        "ślepa plamka"
+      ],
+      "distractors": [
+        "soczewka",
+        "rogówka",
+        "siatkówka",
+        "tęczówka",
+        "twardówka",
+        "naczyniówka"
+      ],
+      "explanation": "W miejscu wyjścia nerwu wzrokowego nie ma fotoreceptorów – to plamka ślepa.",
+      "sourceExcerpt": "Slajd 41 „Szczegółowa budowa oka”: soczewka, rogówka, źrenica, tęczówka, ciało rzęskowe (mięsień rzęskowy), więzadła obwódkowe, siatkówka, naczyniówka, twardówka, „ślepa plamka”, nerw wzrokowy, komora przednia z cieczą wodnistą.",
+      "difficulty": 2,
+      "status": "ok",
+      "image": {
+        "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-oko-slepa-plamka.webp",
+        "alt": "Przekrój gałki ocznej z liniami wskaźników; wszystkie podpisy zakryte, przy jednej linii znak zapytania",
+        "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-oko-oryginal.webp"
+      }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-44",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Przekrój oka: jaka struktura jest wskazana linią prowadzącą do „?”?"
+      ],
+      "correct": [
+        "siatkówka"
+      ],
+      "distractors": [
+        "soczewka",
+        "rogówka",
+        "„ślepa plamka” (tarcza nerwu wzrokowego)",
+        "mięsień rzęskowy",
+        "tęczówka",
+        "twardówka",
+        "naczyniówka"
+      ],
+      "explanation": "Siatkówka to wewnętrzna, światłoczuła warstwa z fotoreceptorami i komórkami nerwowymi.",
+      "sourceExcerpt": "Slajd 41 „Szczegółowa budowa oka”: soczewka, rogówka, źrenica, tęczówka, ciało rzęskowe (mięsień rzęskowy), więzadła obwódkowe, siatkówka, naczyniówka, twardówka, „ślepa plamka”, nerw wzrokowy, komora przednia z cieczą wodnistą.",
+      "difficulty": 2,
+      "status": "ok",
+      "image": {
+        "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-oko-siatkowka.webp",
+        "alt": "Przekrój gałki ocznej z liniami wskaźników; wszystkie podpisy zakryte, przy jednej linii znak zapytania",
+        "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-oko-oryginal.webp"
+      }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-45",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Przekrój oka: jaka struktura jest wskazana linią prowadzącą do „?”?"
+      ],
+      "correct": [
+        "tęczówka"
+      ],
+      "distractors": [
+        "soczewka",
+        "rogówka",
+        "ślepa plamka",
+        "siatkówka",
+        "twardówka",
+        "naczyniówka"
+      ],
+      "explanation": "Tęczówka (nieprzezroczysta, umięśniona) reguluje wielkość źrenicy, a więc ilość światła wpadającego do oka.",
+      "sourceExcerpt": "Slajd 41 „Szczegółowa budowa oka”: soczewka, rogówka, źrenica, tęczówka, ciało rzęskowe (mięsień rzęskowy), więzadła obwódkowe, siatkówka, naczyniówka, twardówka, „ślepa plamka”, nerw wzrokowy, komora przednia z cieczą wodnistą.",
+      "difficulty": 2,
+      "status": "ok",
+      "image": {
+        "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-oko-teczowka.webp",
+        "alt": "Przekrój gałki ocznej z liniami wskaźników; wszystkie podpisy zakryte, przy jednej linii znak zapytania",
+        "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-oko-oryginal.webp"
+      }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-46",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Przekrój oka: struktura wskazana linią od „?” przy brzegu soczewki – co robi?"
+      ],
+      "correct": [
+        "zmienia kształt soczewki"
+      ],
+      "distractors": [
+        "reguluje wielkość źrenicy",
+        "odżywia siatkówkę",
+        "obraca gałką oczną",
+        "wytwarza łzy w worku",
+        "przewodzi obraz do mózgu",
+        "odbiera światło"
+      ],
+      "explanation": "To mięsień rzęskowy w ciele rzęskowym: przez więzadła obwódkowe zmienia krzywiznę soczewki.",
+      "sourceExcerpt": "Slajd 41 „Szczegółowa budowa oka”: soczewka, rogówka, źrenica, tęczówka, ciało rzęskowe (mięsień rzęskowy), więzadła obwódkowe, siatkówka, naczyniówka, twardówka, „ślepa plamka”, nerw wzrokowy, komora przednia z cieczą wodnistą. Slajd 38: ciało rzęskowe – mięśnie rzęskowe powodują zmiany kształtu soczewki.",
+      "difficulty": 2,
+      "status": "ok",
+      "image": {
+        "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-oko-miesien-rzeskowy.webp",
+        "alt": "Przekrój gałki ocznej z liniami wskaźników; wszystkie podpisy zakryte, przy jednej linii znak zapytania",
+        "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-oko-oryginal.webp"
+      }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-47",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Budowa siatkówki: jaka komórka jest wskazana linią od „?”?"
+      ],
+      "correct": [
+        "komórka zwojowa"
+      ],
+      "distractors": [
+        "komórka dwubiegunowa",
+        "czopek",
+        "pręcik",
+        "komórka pozioma",
+        "komórka amakrynowa",
+        "nabłonek barwnikowy"
+      ],
+      "explanation": "W warstwie 3 leżą komórki zwojowe – ich aksony tworzą nerw wzrokowy.",
+      "sourceExcerpt": "Slajd 45 „Budowa siatkówki”: 3 warstwy – warstwa 1: nabłonek barwnikowy, pręciki, czopki; warstwa 2: komórki poziome, dwubiegunowe, amakrynowe; warstwa 3: komórki zwojowe i włókna nerwu wzrokowego; promienie świetlne wpadają od strony komórek zwojowych.",
+      "difficulty": 2,
+      "status": "ok",
+      "image": {
+        "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-siatkowka-zwojowa.webp",
+        "alt": "Schemat trzech warstw siatkówki z komórkami; podpisy po prawej zakryte, przy jednym znak zapytania",
+        "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-siatkowka-oryginal.webp"
+      }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-48",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Budowa siatkówki: jaka komórka jest wskazana linią od „?”?"
+      ],
+      "correct": [
+        "komórka dwubiegunowa"
+      ],
+      "distractors": [
+        "komórka zwojowa",
+        "czopek",
+        "pręcik",
+        "komórka pozioma",
+        "komórka amakrynowa",
+        "nabłonek barwnikowy"
+      ],
+      "explanation": "Komórki dwubiegunowe (warstwa 2) przekazują sygnał z fotoreceptorów do komórek zwojowych.",
+      "sourceExcerpt": "Slajd 45 „Budowa siatkówki”: 3 warstwy – warstwa 1: nabłonek barwnikowy, pręciki, czopki; warstwa 2: komórki poziome, dwubiegunowe, amakrynowe; warstwa 3: komórki zwojowe i włókna nerwu wzrokowego; promienie świetlne wpadają od strony komórek zwojowych.",
+      "difficulty": 2,
+      "status": "ok",
+      "image": {
+        "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-siatkowka-dwubiegunowa.webp",
+        "alt": "Schemat trzech warstw siatkówki z komórkami; podpisy po prawej zakryte, przy jednym znak zapytania",
+        "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-siatkowka-oryginal.webp"
+      }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-49",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Budowa siatkówki: jaka komórka jest wskazana linią od „?”?"
+      ],
+      "correct": [
+        "czopek"
+      ],
+      "distractors": [
+        "zwojowa",
+        "dwubiegunowa",
+        "pręcik",
+        "pozioma",
+        "amakrynowa",
+        "barwnikowa"
+      ],
+      "explanation": "Czopek – fotoreceptor odpowiedzialny za widzenie barw i ostre widzenie dzienne.",
+      "sourceExcerpt": "Slajd 45 „Budowa siatkówki”: 3 warstwy – warstwa 1: nabłonek barwnikowy, pręciki, czopki; warstwa 2: komórki poziome, dwubiegunowe, amakrynowe; warstwa 3: komórki zwojowe i włókna nerwu wzrokowego; promienie świetlne wpadają od strony komórek zwojowych.",
+      "difficulty": 2,
+      "status": "ok",
+      "image": {
+        "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-siatkowka-czopek.webp",
+        "alt": "Schemat trzech warstw siatkówki z komórkami; podpisy po prawej zakryte, przy jednym znak zapytania",
+        "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-siatkowka-oryginal.webp"
+      }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-50",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Budowa siatkówki: jaka komórka jest wskazana linią od „?”?"
+      ],
+      "correct": [
+        "pręcik"
+      ],
+      "distractors": [
+        "zwojowa",
+        "dwubiegunowa",
+        "czopek",
+        "pozioma",
+        "amakrynowa",
+        "barwnikowa"
+      ],
+      "explanation": "Pręcik – bardzo czuły fotoreceptor z rodopsyną, odpowiada za widzenie przy słabym świetle.",
+      "sourceExcerpt": "Slajd 45 „Budowa siatkówki”: 3 warstwy – warstwa 1: nabłonek barwnikowy, pręciki, czopki; warstwa 2: komórki poziome, dwubiegunowe, amakrynowe; warstwa 3: komórki zwojowe i włókna nerwu wzrokowego; promienie świetlne wpadają od strony komórek zwojowych.",
+      "difficulty": 2,
+      "status": "ok",
+      "image": {
+        "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-siatkowka-precik.webp",
+        "alt": "Schemat trzech warstw siatkówki z komórkami; podpisy po prawej zakryte, przy jednym znak zapytania",
+        "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-siatkowka-oryginal.webp"
+      }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-51",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Droga wzrokowa: jaka stacja przekaźnikowa jest wskazana linią od „?”?"
+      ],
+      "correct": [
+        "ciało kolankowate boczne"
+      ],
+      "distractors": [
+        "pierwotna kora wzrokowa",
+        "nerw wzrokowy",
+        "szlak wzrokowy",
+        "skrzyżowanie wzrokowe",
+        "ciała czworacze górne",
+        "móżdżek i robak"
+      ],
+      "explanation": "Ciało kolankowate boczne we wzgórzu przekazuje sygnał wzrokowy do kory.",
+      "sourceExcerpt": "Slajd 55 „Drogi nerwowe”: nerw wzrokowy → szlak wzrokowy → ciało kolankowate boczne → pierwotna kora wzrokowa.",
+      "difficulty": 2,
+      "status": "ok",
+      "image": {
+        "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-drogi-wzrokowe-cialo-kolankowate.webp",
+        "alt": "Przekrój mózgu z drogą wzrokową od oka do tyłu mózgu; podpisy zakryte, przy jednym znak zapytania",
+        "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-drogi-wzrokowe-oryginal.webp"
+      }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-52",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Droga wzrokowa: gdzie kończy się droga wskazana linią od „?” (z tyłu mózgu)?"
+      ],
+      "correct": [
+        "pierwotna kora wzrokowa"
+      ],
+      "distractors": [
+        "ciało kolankowate boczne",
+        "nerw wzrokowy",
+        "szlak wzrokowy",
+        "skrzyżowanie wzrokowe",
+        "ciała czworacze górne",
+        "móżdżek i robak"
+      ],
+      "explanation": "Droga wzrokowa kończy się w pierwotnej korze wzrokowej w płacie potylicznym.",
+      "sourceExcerpt": "Slajd 55 „Drogi nerwowe”: nerw wzrokowy → szlak wzrokowy → ciało kolankowate boczne → pierwotna kora wzrokowa.",
+      "difficulty": 2,
+      "status": "ok",
+      "image": {
+        "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-drogi-wzrokowe-kora-wzrokowa.webp",
+        "alt": "Przekrój mózgu z drogą wzrokową od oka do tyłu mózgu; podpisy zakryte, przy jednym znak zapytania",
+        "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-drogi-wzrokowe-oryginal.webp"
+      }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-53",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Schemat pokazuje, jak oko odbiera obraz wieży. Jaki jest obraz na siatkówce i co robi z nim mózg?"
+      ],
+      "correct": [
+        "odwrócony – mózg automatycznie go odwraca"
+      ],
+      "distractors": [
+        "prosty – mózg go nie zmienia",
+        "pomniejszony – mózg go powiększa",
+        "podwójny – mózg go scala w jeden",
+        "rozmyty – mózg go wyostrza",
+        "czarno-biały – mózg dodaje barwy",
+        "odwrócony – i tak go widzimy"
+      ],
+      "explanation": "Po załamaniu w oku obraz na siatkówce jest odwrócony; mózg automatycznie przywraca „prawidłowy” obraz.",
+      "sourceExcerpt": "Slajd 44: „Światło … po przejściu przez źrenicę daje odwrócony obraz na siatkówce. Mózg automatycznie przywraca prawidłowy obraz”.",
+      "difficulty": 1,
+      "status": "ok",
+      "image": {
+        "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-obraz-odwrocony.webp",
+        "alt": "Schemat: wieża Eiffla, jej obraz w oku i obraz odbierany przez mózg"
+      }
+    }
+  ]
+}

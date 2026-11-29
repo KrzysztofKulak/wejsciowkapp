@@ -374,21 +374,21 @@
       "bookId": "fiszki-profesora",
       "chapterId": "uklad-autonomiczny-i-nerwy-czaszkowe",
       "stems": [
-        "Nerw trójdzielny (V) to nerw:"
+        "Nerw trójdzielny (V) to nerw mieszany. Za co odpowiada?"
       ],
       "correct": [
-        "mieszany i najgrubszy"
+        "czucie skóry twarzy i ruchy żuchwy"
       ],
       "distractors": [
-        "czuciowy i najdłuższy",
-        "ruchowy i najcieńszy",
-        "czuciowy z milionem włókien",
-        "ruchowy oka",
-        "wyłącznie przywspółczulny",
-        "węchowy z ok. 30 włóknami"
+        "ruchy mięśni mimicznych twarzy",
+        "słuch oraz utrzymanie równowagi",
+        "pracę narządów wewnętrznych",
+        "ruchy języka przy mówieniu",
+        "ruchy gałek ocznych na boki",
+        "węch i rozpoznawanie zapachów"
       ],
-      "explanation": "Nerw V jest mieszany i najgrubszy; nerw X (błędny) – najdłuższy; nerw II ma ok. miliona włókien.",
-      "sourceExcerpt": "N. mieszane - V, VII, IX, X ... V n. (trójdzielny) - najgrubszy. X n. (błędny) - najdłuższy",
+      "explanation": "Nerw V (trójdzielny) – czucie twarzy i żucie; VII – mięśnie mimiczne; IX – językowo-gardłowy; X (błędny) – narządy wewnętrzne. (O grubość nerwów prowadzący nie pyta.)",
+      "sourceExcerpt": "Fiszki: „N. mieszane – V, VII, IX, X”. Notatki z wykładu: „Mieszane – V (czucie skóry twarzy, ruszanie żuchwą), VII (mięśnie twarzy), IX (językowo-gardłowy), X (działanie narządów wewnętrznych)”.",
       "difficulty": 2,
       "status": "ok",
       "tags": [

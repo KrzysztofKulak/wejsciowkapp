@@ -94,7 +94,13 @@ export function splitNotes(md: string): Book[] {
       if (topicLevel && lvl === topicLevel) {
         flush();
         if (!book) book = getBook(pageTitle);
-        chapter = { id: slugify(title), title: title.replace(/[\s.:;,–-]+$/, ""), text: "", words: 0, hash: "" };
+        // a topic heading repeated in a later lecture ("Układ nerwowy" twice) → "cz. 2", like numbered chapters
+        const baseId = slugify(title);
+        const baseTitle = title.replace(/[\s.:;,–-]+$/, "");
+        const dupes = book.chapters.filter((c) => c.id === baseId || c.id.startsWith(`${baseId}-cz-`)).length;
+        chapter = dupes
+          ? { id: `${baseId}-cz-${dupes + 1}`, title: `${baseTitle} (cz. ${dupes + 1})`, text: "", words: 0, hash: "" }
+          : { id: baseId, title: baseTitle, text: "", words: 0, hash: "" };
         book.chapters.push(chapter);
         continue;
       }

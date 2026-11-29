@@ -1,0 +1,1491 @@
+{
+  "bookId": "wyklady-biologiczne-podstawy-zachowan",
+  "chapterId": "29-11-2026",
+  "chapterTitle": "29.11.2026",
+  "sourceHash": "7ee31e1f4de60adecefacf4e789f747fa0aadd4c",
+  "questions": [
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-01",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Akomodacja oka to:"
+      ],
+      "correct": [
+        "zmiana krzywizny soczewki dla ostrego widzenia"
+      ],
+      "distractors": [
+        "zwężanie źrenicy pod wpływem światła",
+        "przystosowanie oka do ciemności",
+        "zbieganie się gałek ocznych do środka",
+        "przesuwanie się obrazu po siatkówce",
+        "zmiana liczby czopków w siatkówce",
+        "rozkład rodopsyny w pręcikach"
+      ],
+      "explanation": "Akomodacja = zmiana krzywizny soczewki (mięsień rzęskowy), dzięki której ostro widzimy obiekty bliskie i dalekie.",
+      "sourceExcerpt": "Notatki: „Akomodacja oka – zmiana krzywizny soczewki oka pozwala zmieniać ostrość”.",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-02",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Co NIE jest metodą wykrywania głębi według wykładu?"
+      ],
+      "correct": [
+        "częstość krytyczna"
+      ],
+      "distractors": [
+        "stereoskopia",
+        "konwergencja gałek ocznych",
+        "wielkość obiektu na siatkówce",
+        "nakładanie się obrazów z obu oczu",
+        "zbieganie się oczu na bliskim obiekcie",
+        "porównanie wielkości obrazu"
+      ],
+      "explanation": "Głębię oceniamy dzięki stereoskopii (dwa obrazy w korze), konwergencji oczu i wielkości obiektu na siatkówce. Częstość krytyczna dotyczy widzenia ruchu w czasie.",
+      "sourceExcerpt": "Notatki: „Metoda wykrywania głębi – stereoskopia …, konwergencja gałek ocznych …, wielkość obiektu na siatkówce”.",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-03",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Stereoskopia to:"
+      ],
+      "correct": [
+        "analiza w korze nakładających się obrazów z obu oczu"
+      ],
+      "distractors": [
+        "zbieganie się oczu na zbliżającym się obiekcie",
+        "zmiana krzywizny soczewki",
+        "drobne ruchy oczu zapobiegające adaptacji",
+        "zlewanie się klatek w ruch",
+        "ocena głębi na podstawie wielkości obiektu",
+        "widzenie barw przez trzy typy czopków"
+      ],
+      "explanation": "Stereoskopia – mózg porównuje nieco różne obrazy z obu oczu i z różnic odczytuje głębię.",
+      "sourceExcerpt": "Notatki: „Stereoskopia – analiza na poziomie kory mózgowej nakładających się na siebie obrazów”.",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-04",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Po co oczy wykonują nieustanne drobne ruchy (oczopląs fizjologiczny)?"
+      ],
+      "correct": [
+        "zapobiegają adaptacji fotoreceptorów"
+      ],
+      "distractors": [
+        "pozwalają ocenić głębię i odległość",
+        "zmieniają krzywiznę soczewki",
+        "chronią przed zbyt silnym światłem",
+        "zwiększają ilość rodopsyny",
+        "pozwalają rozróżniać barwy",
+        "nawilżają rogówkę i spojówkę"
+      ],
+      "explanation": "Gdyby obraz stał nieruchomo, fotoreceptory by się zaadaptowały i obraz by „zniknął”; mikroruchy zapewniają stałe pobudzenie.",
+      "sourceExcerpt": "Notatki: „Oczopląs fizjologiczny – … zapobiega adaptacji czopków i pręcików do działającego bodźca, zapewnia stałe pobudzenie fotoreceptorów”.",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-05",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Dlaczego film złożony z szybko wyświetlanych klatek widzimy jako płynny ruch?"
+      ],
+      "correct": [
+        "wrażenie trwa dłużej niż obraz, więc klatki się zlewają"
+      ],
+      "distractors": [
+        "oczy nadążają osobno za każdą pojedynczą klatką",
+        "pręciki siatkówki odbierają wyłącznie ruch",
+        "soczewka uśrednia kolejne obrazy na siatkówce",
+        "skrzyżowanie wzrokowe łączy kolejne klatki",
+        "kora potyliczna przyspiesza odbierany obraz",
+        "źrenica zwęża się w przerwie między klatkami"
+      ],
+      "explanation": "Pobudzenie fotoreceptorów trwa nieco dłużej niż sam obraz, więc przy dużej częstości (u człowieka kilkadziesiąt Hz) pojedyncze wrażenia zlewają się w obraz ciągły.",
+      "sourceExcerpt": "Notatki: „Częstość krytyczna – pobudzenie fotoreceptorów … trwa nieco dłużej niż samo trwanie obrazu na siatkówce (widzimy w klatkach)”. Slajd 66: pojedyncze wrażenia zlewają się we wrażenie obrazu ciągłego.",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-06",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "W krótkowzroczności ognisko wypada przed siatkówką. Jaką soczewkę stosuje się w korekcji?"
+      ],
+      "correct": [
+        "wklęsłą (rozpraszającą)"
+      ],
+      "distractors": [
+        "wypukłą (skupiającą)",
+        "cylindryczną",
+        "pryzmatyczną",
+        "przyciemnianą",
+        "żadną – wystarczą ćwiczenia",
+        "wypukło-wklęsłą dwuogniskową"
+      ],
+      "explanation": "Krótkowzroczność – ognisko przed siatkówką → soczewka wklęsła; dalekowzroczność – za siatkówką → soczewka wypukła.",
+      "sourceExcerpt": "Notatki: „Krótkowzroczność – ogniskowa soczewki wypada przed siatkówką → soczewka wklęsła; Dalekowzroczność – za siatkówką → soczewka wypukła”.",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-07",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Jaskra to:"
+      ],
+      "correct": [
+        "uszkodzenie nerwu wzrokowego przez ciśnienie w oku"
+      ],
+      "distractors": [
+        "zmętnienie soczewki prowadzące do ślepoty",
+        "ognisko obrazu wypadające przed siatkówką",
+        "brak jednego z trzech typów czopków",
+        "odklejenie się siatkówki od naczyniówki",
+        "zapalenie spojówki i powiek",
+        "niezborność rogówki (astygmatyzm)"
+      ],
+      "explanation": "Jaskra – wysokie ciśnienie wewnątrzgałkowe niszczy nerw wzrokowy i komórki zwojowe; zaćma – zmętnienie soczewki.",
+      "sourceExcerpt": "Notatki: „Jaskra – uszkodzenie nerwu wzrokowego i komórek zwojowych siatkówki powodowane nadmiernym ciśnieniem wewnątrz gałki ocznej. Zaćma – zmętnienie soczewki”.",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-08",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Zaćma (katarakta) to:"
+      ],
+      "correct": [
+        "zmętnienie soczewki prowadzące do ślepoty"
+      ],
+      "distractors": [
+        "uszkodzenie nerwu wzrokowego przez ciśnienie",
+        "ognisko obrazu wypadające za siatkówką",
+        "zanik pręcików w siatkówce",
+        "zanik plamki żółtej z wiekiem",
+        "nadmiar cieczy wodnistej w oku",
+        "nieregularne skrzywienie rogówki"
+      ],
+      "explanation": "Zaćma – soczewka mętnieje i przestaje przepuszczać światło; jaskra – uszkodzenie nerwu przez ciśnienie.",
+      "sourceExcerpt": "Notatki: „Zaćma (katarakta) – zmętnienie soczewki prowadzące do ślepoty”.",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-09",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Dlaczego w kosmosie nie ma dźwięku?"
+      ],
+      "correct": [
+        "dźwięk to fala ciśnienia – potrzebuje ośrodka sprężystego"
+      ],
+      "distractors": [
+        "dźwięk to fala elektromagnetyczna pochłaniana przez próżnię",
+        "w kosmosie jest zbyt zimno, by fala mogła powstać",
+        "próżnia przyspiesza fale dźwiękowe do nieskończoności",
+        "w kosmosie brakuje światła, które niesie dźwięk",
+        "fale dźwiękowe mają tam zbyt dużą energię",
+        "ucho przestaje działać w stanie nieważkości"
+      ],
+      "explanation": "Fala dźwiękowa to fala ciśnienia – powstaje i rozchodzi się tylko w ośrodku sprężystym (np. powietrzu); w próżni nie ma czego ściskać.",
+      "sourceExcerpt": "Slajd 73: „Fala dźwiękowa – fala ciśnienia – powstaje w ośrodku sprężystym (brak dźwięku w kosmosie)”.",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-10",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Dlaczego natężenie dźwięku mierzy się w skali logarytmicznej (decybelach)?"
+      ],
+      "correct": [
+        "doznanie rośnie jak logarytm natężenia bodźca"
+      ],
+      "distractors": [
+        "ucho odbiera wyłącznie dźwięki powyżej 1 kHz",
+        "fala dźwiękowa niesie bardzo dużą energię",
+        "głośność rośnie liniowo z ciśnieniem fali",
+        "każde ucho słyszy ten sam dźwięk inaczej",
+        "dźwięk nie rozchodzi się w próżni",
+        "próg bólu przyjęto jako wartość zero"
+      ],
+      "explanation": "Wrażenie głośności rośnie jak logarytm natężenia – dlatego w akustyce używa się decybeli; zakres od progu słyszenia do granicy bólu jest ogromny.",
+      "sourceExcerpt": "Notatki: „Odbiór bodźców słuchowych – subiektywne doznanie rośnie proporcjonalnie do logarytmu podniety. Stąd skala logarytmiczna”.",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-11",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Słuch dostarcza informacji głównie o niebezpieczeństwie, dlatego dźwięk:"
+      ],
+      "correct": [
+        "pobudza układ wegetatywny"
+      ],
+      "distractors": [
+        "hamuje układ współczulny",
+        "obniża czujność",
+        "działa wyłącznie przez korę wzrokową",
+        "wywołuje akomodację soczewki",
+        "zawsze uspokaja",
+        "nie wpływa na reakcje ciała"
+      ],
+      "explanation": "Fala dźwiękowa ma niską energię, ale niesie informację o zagrożeniu – stąd silne reakcje autonomiczne na hałas.",
+      "sourceExcerpt": "Notatki: „Informacje głównie o niebezpieczeństwie – pobudzanie układu wegetatywnego”.",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-12",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Woskowina w przewodzie słuchowym zewnętrznym:"
+      ],
+      "correct": [
+        "chroni błonę bębenkową przed wysychaniem"
+      ],
+      "distractors": [
+        "wzmacnia drgania kosteczek",
+        "wyrównuje ciśnienie w uchu środkowym",
+        "zamienia dźwięk na impulsy",
+        "chroni narząd Cortiego przed hałasem",
+        "odbiera ruchy obrotowe głowy",
+        "przewodzi dźwięk do ślimaka"
+      ],
+      "explanation": "Ucho zewnętrzne chroni błonę bębenkową przed urazami i wysychaniem; woskowina zapewnia jej wilgotność. Kształt przewodu działa jak rezonator.",
+      "sourceExcerpt": "Notatki: „Woskowina zapewnia wilgotność błonie bębenkowej”. Slajd 80: ucho zewnętrzne – ochrona przed uszkodzeniem i wysychaniem błony bębenkowej.",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-13",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Kiedy otwiera się kanał słuchowo-gardłowy (trąbka Eustachiusza)?"
+      ],
+      "correct": [
+        "przy połykaniu, ziewaniu i dmuchaniu nosa"
+      ],
+      "distractors": [
+        "przy każdym głośnym dźwięku z otoczenia",
+        "wyłącznie podczas snu, gdy leżymy",
+        "jest otwarty stale, przez cały czas",
+        "przy każdym szybkim obrocie głowy",
+        "przy zamknięciu powiek i mrugnięciu",
+        "przy skurczu mięśnia strzemiączkowego"
+      ],
+      "explanation": "Kanał jest zwykle zamknięty; otwiera się przy połykaniu, ziewaniu i dmuchaniu nosa, wyrównując ciśnienie po obu stronach błony bębenkowej.",
+      "sourceExcerpt": "Notatki: „kanał słuchowo-gardłowy – otwiera się przy połykaniu, ziewaniu, nadciśnieniu w trakcie czyszczenia nosa”.",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-14",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Na nagły, głośny huk ciało reaguje odruchowo m.in.:"
+      ],
+      "correct": [
+        "zgięciem ramion i kolan oraz zamknięciem powiek"
+      ],
+      "distractors": [
+        "wyprostowaniem i odchyleniem głowy do tyłu",
+        "rozszerzeniem źrenic i szerokim otwarciem oczu",
+        "rozluźnieniem wszystkich mięśni ciała",
+        "zwolnieniem tętna i spokojnym oddechem",
+        "uniesieniem obu rąk wysoko nad głowę",
+        "skurczem mięśni gładkich jelit i pęcherza"
+      ],
+      "explanation": "Reakcja na nagły hałas: zgięcie ramion i kolan, nachylenie tułowia, otwarcie ust z grymasem, zamknięcie powiek – postawa ochronna.",
+      "sourceExcerpt": "Notatki: „Reakcja na nagły hałas – zgięcie ramion i kolan, nachylenie tułowia, otwieranie ust i grymas, zamknięcie powiek”.",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-15",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Audioanalgezja to:"
+      ],
+      "correct": [
+        "słabsze czucie bólu przy bardzo głośnym dźwięku"
+      ],
+      "distractors": [
+        "trwała utrata słuchu po hałasie",
+        "ból głowy wywołany hałasem",
+        "nadwrażliwość na ciche dźwięki",
+        "oczopląs pojawiający się przy hałasie",
+        "zaburzenia równowagi przy hałasie",
+        "szum w uszach po koncercie"
+      ],
+      "explanation": "Bardzo głośne dźwięki zaburzają czucie bólu (audioanalgezja); przy dużym natężeniu pojawiają się też oczopląs, ból głowy, zaburzenia równowagi.",
+      "sourceExcerpt": "Notatki: „zaburzenie czucia bólu: audioanalgezja”.",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-16",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Dlaczego dla niskich tonów (< 1 kHz) mózg lokalizuje dźwięk głównie po różnicy czasu dotarcia do uszu?"
+      ],
+      "correct": [
+        "niskie tony mało słabną w głowie, więc głośność w obu uszach jest podobna"
+      ],
+      "distractors": [
+        "niskich dźwięków w ogóle nie słychać jednym uchem",
+        "niskie dźwięki docierają do obu uszu zawsze jednocześnie",
+        "dla niskich tonów działa wyłącznie lewe ucho",
+        "niskie dźwięki są zawsze głośniejsze od wysokich",
+        "różnica czasu działa wyłącznie dla wysokich tonów",
+        "natężenie niskich tonów mierzy błędnik, nie ślimak"
+      ],
+      "explanation": "Niskie dźwięki przechodzą przez głowę prawie bez strat, więc różnicy natężenia brak – zostaje różnica czasu. Dla wysokich (> 1 kHz) głowa robi „cień” i porównuje się natężenie.",
+      "sourceExcerpt": "Notatki: „Przy tonach mniejszych niż 1 kHz – układ nerwowy mierzy czas … (bo niskie dźwięki wytracają mniej energii gdy przechodzą przez ciało); przy większych – porównanie natężenia”.",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-17",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Czym zmęczenie słuchu różni się od adaptacji słuchu?"
+      ],
+      "correct": [
+        "zmęczenie trwa po wyłączeniu bodźca, adaptacja – w trakcie"
+      ],
+      "distractors": [
+        "adaptacja trwa po wyłączeniu bodźca, zmęczenie w trakcie",
+        "to dwie różne nazwy dokładnie tego samego zjawiska",
+        "zmęczenie dotyczy wyłącznie wysokich tonów",
+        "adaptacja to trwała utrata słuchu po hałasie",
+        "zmęczenie powstaje wyłącznie w uchu środkowym",
+        "adaptacja dotyczy zawsze tylko jednego ucha"
+      ],
+      "explanation": "Adaptacja – stopniowy spadek wrażliwości w trakcie działania bodźca; zmęczenie – czasowa utrata czułości po jego wyłączeniu (spadek wrażliwości receptorów).",
+      "sourceExcerpt": "Slajdy 104–105: „Adaptacja słuchu – stopniowy spadek wrażliwości słuchu na dany bodziec w trakcie działania podniety. Zmęczenie słuchu – czasowa utrata czułości słuchu po wyłączeniu bodźca”.",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-18",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Wydzielina gruczołów łojowych ma odczyn kwaśny. Jaką pełni rolę?"
+      ],
+      "correct": [
+        "chroni przed bakteriami"
+      ],
+      "distractors": [
+        "chłodzi skórę przez parowanie",
+        "wytwarza witaminę D",
+        "odbiera bodźce dotykowe",
+        "reguluje temperaturę krwi",
+        "wydziela hormony płciowe",
+        "zwiększa ukrwienie skóry"
+      ],
+      "explanation": "Łój uchodzi do mieszka włosowego; jego kwaśny odczyn chroni przed drobnoustrojami. Zatykanie i zakażenie ujść gruczołów łojowych to trądzik.",
+      "sourceExcerpt": "Slajd 112–113: „Gruczoły łojowe – wydzielina ma odczyn kwaśny, stanowi ochronę przed bakteriami i drobnoustrojami. Trądzik – zatykanie i infekcja kanałów ujściowych”.",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-19",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Gdzie skóra ma największe zagęszczenie receptorów (i największą wrażliwość na dotyk)?"
+      ],
+      "correct": [
+        "na nosie, opuszkach palców i wargach"
+      ],
+      "distractors": [
+        "na udach, grzbiecie i ramionach",
+        "na brzuchu i plecach",
+        "na łokciach i kolanach",
+        "na piętach i podeszwach",
+        "na karku i barkach",
+        "równomiernie na całym ciele"
+      ],
+      "explanation": "Najwięcej receptorów – nos, opuszki palców, wargi; najmniej – uda, grzbiet, ramiona. Im gęściej, tym większa czułość dotyku.",
+      "sourceExcerpt": "Slajd 117: „Największe zagęszczenie receptorów skóry jest na nosie, opuszkach palców, wargach. Najmniej receptorów jest na udach, grzbiecie, ramionach”.",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-20",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Dlaczego ból piekący z włókien typu C jest rozlany i trudny do umiejscowienia?"
+      ],
+      "correct": [
+        "przewodzą go wolne włókna bez mieliny, jak ból z trzewi"
+      ],
+      "distractors": [
+        "przewodzą go szybkie włókna z grubą osłonką mielinową",
+        "nocyceptory bardzo szybko adaptują się do bodźca",
+        "ból ten powstaje w korze ruchowej płata czołowego",
+        "pobudzane są przez niego głównie receptory Merkela",
+        "bradykinina całkowicie blokuje działanie nocyceptorów",
+        "przewodzi go nerw wzrokowy razem z obrazem"
+      ],
+      "explanation": "Włókna z mieliną – szybki, ostry, dobrze umiejscowiony ból; bezmielinowe typu C – wolny, piekący, rozlany ból, także z narządów wewnętrznych.",
+      "sourceExcerpt": "Notatki: „bezmielinowe (włókna typu C) – ból piekący, rozlany, trudny do umiejscowienia. Tą drogą przewodzone są impulsy z organów trzewnych”.",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-21",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Co powoduje depolaryzację nocyceptorów w uszkodzonej tkance?"
+      ],
+      "correct": [
+        "kininy, np. bradykinina"
+      ],
+      "distractors": [
+        "melatonina z szyszynki",
+        "endorfiny z przysadki",
+        "acetylocholina z płytki",
+        "rodopsyna z siatkówki",
+        "insulina z trzustki",
+        "łój z gruczołów łojowych"
+      ],
+      "explanation": "Uszkodzenie tkanki aktywuje enzymy → powstają kininy (bradykinina) → depolaryzują nocyceptory. Maksymalny ból pojawia się już przy dwukrotnie wyższej energii od progowej.",
+      "sourceExcerpt": "Notatki: „W uszkodzonych tkankach → aktywacja enzymów → powstanie kinin (np. bradykinina) → powoduje depolaryzację nocyceptorów”.",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-22",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Ile podstawowych smaków wymienia wykład?"
+      ],
+      "correct": [
+        "pięć: słodki, słony, kwaśny, gorzki i umami"
+      ],
+      "distractors": [
+        "cztery: słodki, słony, kwaśny, gorzki",
+        "trzy: słodki, gorzki, kwaśny",
+        "sześć: z ostrym",
+        "siedem: z ostrym i metalicznym",
+        "dwa: przyjemny i nieprzyjemny",
+        "pięć: z ostrym zamiast umami"
+      ],
+      "explanation": "Pięć smaków: słodki, słony, kwaśny, gorzki i umami (białka). Ostry to nie smak, tylko pobudzenie receptorów bólu.",
+      "sourceExcerpt": "Notatki: „Gorzki, Słony, Słodki, Umami – obecność białek w pokarmie, Kwaśny”.",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-23",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "O czym informuje smak umami?"
+      ],
+      "correct": [
+        "o białkach w pokarmie"
+      ],
+      "distractors": [
+        "o obecności cukrów",
+        "o toksycznych substancjach",
+        "o kwasach w zepsutym jedzeniu",
+        "o zawartości soli",
+        "o temperaturze pokarmu",
+        "o ostrości przypraw"
+      ],
+      "explanation": "Umami – „piąty smak”; receptor reszt aminokwasowych, reaguje np. na glutaminian sodu – sygnał białka w jedzeniu.",
+      "sourceExcerpt": "Slajdy 145–147: „Smak umami – informuje o obecności białek w pokarmie; receptor reszt aminokwasowych; reaguje m.in. na glutaminian sodu”.",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-24",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Dlaczego jesteśmy najbardziej wrażliwi na smak gorzki?"
+      ],
+      "correct": [
+        "bo wiele trucizn jest gorzkich – czułość pomaga ich unikać"
+      ],
+      "distractors": [
+        "bo gorzkie pokarmy są najbardziej kaloryczne",
+        "bo kubki smakowe dla gorzkiego są tylko z tyłu języka",
+        "bo gorzki smak wykrywa białka",
+        "bo gorzki to ten sam receptor co bólowy",
+        "bo słodki smak odbierają pręciki",
+        "bo dzieci uwielbiają gorzkie smaki"
+      ],
+      "explanation": "Najmniej wrażliwi jesteśmy na słodki, najbardziej na gorzki (wykrywamy go w ogromnym rozcieńczeniu) – to ochrona przed truciznami. Słodki sygnalizuje energię.",
+      "sourceExcerpt": "Notatki: „Najmniejsza wrażliwość: słodki, największa wrażliwość: gorzki”. Slajd 137: smak gorzki – „zły”, wiele trucizn jest gorzkich; dzięki temu możemy ich unikać.",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-25",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Pikantna potrawa „pali” w ustach, bo:"
+      ],
+      "correct": [
+        "ostre substancje pobudzają receptory bólu"
+      ],
+      "distractors": [
+        "pobudza piąty, osobny typ kubków smakowych",
+        "jest odbierana dokładnie jak smak gorzki",
+        "podnosi temperaturę śliny w jamie ustnej",
+        "blokuje działanie receptorów smaku umami",
+        "działa wyłącznie na kubki smakowe dzieci",
+        "pobudza receptory Merkela w błonie śluzowej"
+      ],
+      "explanation": "Nie ma komórek smakowych dla ostrości – kapsaicyna i podobne związki pobudzają receptory bólowe w języku.",
+      "sourceExcerpt": "Slajd 148: „Smak ostry – nie ma specyficznych komórek smakowych … substancje chemiczne zawarte w pokarmie pobudzają receptory bólowe na języku”.",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-26",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Kubki smakowe:"
+      ],
+      "correct": [
+        "odnawiają się co 7–10 dni i każdy odbiera różne smaki"
+      ],
+      "distractors": [
+        "są przypisane do jednego smaku w danym rejonie języka",
+        "nie odnawiają się przez całe życie człowieka",
+        "u dzieci występują wyłącznie na czubku języka",
+        "odbierają wyłącznie smak słodki i słony",
+        "są zbudowane z czopków i pręcików",
+        "u dorosłych są też na policzkach i nosie"
+      ],
+      "explanation": "Kubki (z pręcikowatych komórek smakowych) odnawiają się co 7–10 dni; każdy może odbierać różne smaki. U dorosłych są na języku, u dzieci także na policzkach.",
+      "sourceExcerpt": "Notatki: „Zużywają się i wymieniają co 7–10 dni. Jeden kubek może odbierać różne smaki. U dorosłych: język; u dzieci: także na policzkach, nosie”.",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-27",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Jak różne smaki wywołują depolaryzację komórek smakowych?"
+      ],
+      "correct": [
+        "słony – napływ Na⁺; kwaśny – zamknięcie kanałów K⁺"
+      ],
+      "distractors": [
+        "słony – zamknięcie kanałów K⁺; kwaśny – napływ Na⁺",
+        "oba smaki działają przez receptory bólowe języka",
+        "słony i kwaśny działają przez receptor umami",
+        "wszystkie smaki działają przez rozkład rodopsyny",
+        "słony przez hiperpolaryzację komórki smakowej",
+        "kwaśny przez napływ glukozy do komórki"
+      ],
+      "explanation": "Jony Na⁺ wchodzą do komórki i ją depolaryzują (słony); jony H⁺ zamykają kanały potasowe – K⁺ nie wypływa i błona się depolaryzuje (kwaśny).",
+      "sourceExcerpt": "Slajd 152: „Słony – receptory Na: jony Na powodują depolaryzację; Kwaśny – zamykają się kanały potasu, co powoduje depolaryzację”.",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-28",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Co według wykładu składa się na ogólne wrażenie smakowe?"
+      ],
+      "correct": [
+        "faktura, zapach, temperatura, kolor, ostrość i dźwięk"
+      ],
+      "distractors": [
+        "wyłącznie pobudzenie kubków smakowych",
+        "tylko smak i zapach, bez innych czynników",
+        "tylko temperatura i ostrość potrawy",
+        "wyłącznie kolor i wygląd potrawy",
+        "tylko liczba kubków smakowych na języku",
+        "wyłącznie sygnały z nerwu wzrokowego"
+      ],
+      "explanation": "Wrażenie smaku tworzy wiele zmysłów naraz – faktura, zapach, temperatura, kolor, ostrość, a nawet dźwięk; bez węchu wiele pokarmów trudno rozpoznać.",
+      "sourceExcerpt": "Notatki: „Na wrażenia smakowe składa się wiele czynników: faktura, zapach, temperatura, kolor, ostrość, dźwięk”.",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-29",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Jak szybko adaptuje się zmysł węchu?"
+      ],
+      "correct": [
+        "bardzo szybko"
+      ],
+      "distractors": [
+        "bardzo wolno",
+        "nie adaptuje się",
+        "po kilku godzinach",
+        "tylko podczas snu",
+        "tylko u dzieci",
+        "tylko przy smrodzie"
+      ],
+      "explanation": "Adaptacja węchowa jest bardzo szybka – częstość impulsów spada niemal natychmiast przy stałym bodźcu.",
+      "sourceExcerpt": "Notatki: „Adaptacja zmysłu powonienia – jest bardzo szybka”.",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-30",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Jaką funkcję emocjonalną pełni węch w diadzie matka–niemowlę?"
+      ],
+      "correct": [
+        "matki szybko rozpoznają własne dziecko po zapachu"
+      ],
+      "distractors": [
+        "niemowlęta rozpoznają matkę po głosie",
+        "zapach matki wywołuje u dziecka sen REM",
+        "matki nie odróżniają zapachu dzieci",
+        "węch pobudza u matki laktację",
+        "zapach dziecka obniża ciśnienie matki",
+        "węch zastępuje dziecku wzrok"
+      ],
+      "explanation": "Już po kilkudziesięciu minutach z noworodkiem większość matek odróżnia własne dziecko od innych po zapachu – węch buduje więź.",
+      "sourceExcerpt": "Notatki: „Funkcje węchu: diada matka–niemowlę – funkcja emocjonalna”. Slajd 160: matki odróżniają własne dziecko od innych niemowląt na podstawie zapachu.",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-31",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "W kajucie statku błędnik czuje kołysanie, a oczy widzą nieruchome ściany. Skąd choroba lokomocyjna?"
+      ],
+      "correct": [
+        "z niezgodności bodźców z błędnika i oczu"
+      ],
+      "distractors": [
+        "z uszkodzenia ślimaka przez hałas silnika",
+        "ze zbyt szybkiej adaptacji zmysłu węchu",
+        "z niedoboru melatoniny podczas rejsu",
+        "z przeciążenia mięśnia rzęskowego oka",
+        "z braku tlenu w zamkniętej kajucie",
+        "z nadmiaru bodźców dotykowych na skórze"
+      ],
+      "explanation": "Choroba lokomocyjna wynika z rozdźwięku między zmysłami: błędnik informuje o ruchu, wzrok o jego braku.",
+      "sourceExcerpt": "Notatki: „Choroba lokomocyjna – rozdźwięk między zmysłami → odczucie ruchu przy jego postrzeganym braku”. Slajd 166: przykład kajuty na statku.",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-32",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Dlaczego kołysanie daje poczucie bezpieczeństwa (a w chorobie sierocej dzieci same się kołyszą)?"
+      ],
+      "correct": [
+        "bo drażnienie błędnika działa uspokajająco"
+      ],
+      "distractors": [
+        "bo kołysanie obniża poziom melatoniny",
+        "bo pobudza receptory bólu",
+        "bo hamuje słuch",
+        "bo poprawia ostrość wzroku",
+        "bo zwiększa wydzielanie kortyzolu",
+        "bo męczy mięśnie szkieletowe"
+      ],
+      "explanation": "Kołysanie drażni błędnik, co daje poczucie bezpieczeństwa – dlatego dzieci z chorobą sierocą kołyszą się i obejmują same siebie.",
+      "sourceExcerpt": "Notatki: „Kołysanie – poczucie bezpieczeństwa”. Slajd 167: drażnienie błędnika daje poczucie bezpieczeństwa; u osób z chorobą sieroca objawami są kołysanie się i obejmowanie samego siebie.",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-33",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Brak bliskości i dotyku w dzieciństwie skutkuje:"
+      ],
+      "correct": [
+        "silniejszymi reakcjami na stres"
+      ],
+      "distractors": [
+        "słabszymi reakcjami na stres",
+        "szybszym wzrostem i nauką",
+        "lepszą odpornością organizmu",
+        "brakiem wpływu na rozwój",
+        "zmianą sekwencji DNA",
+        "szybszą adaptacją węchu"
+      ],
+      "explanation": "Dotyk (u zwierząt lizanie i iskanie przez matkę) zmienia ekspresję genów osi HPA; jego brak daje nadmierne reakcje stresowe.",
+      "sourceExcerpt": "Notatki: „Lizanie i iskanie przez matkę wpływa na oś HPA i jej reaktywność na stres. Brak bliskości → nieodpowiednie reakcje na stres (silniejsze) (czynnik epigenetyczny)”.",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-34",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Schemat akomodacji: w A oko patrzy w dal, w B na bliski przedmiot. Jak zmienia się soczewka w B?"
+      ],
+      "correct": [
+        "staje się bardziej wypukła"
+      ],
+      "distractors": [
+        "spłaszcza się i cienieje",
+        "przesuwa się do tyłu oka",
+        "nie zmienia kształtu w ogóle",
+        "mętnieje i rozprasza światło",
+        "przesuwa się do przodu oka",
+        "wydłuża się razem z gałką"
+      ],
+      "explanation": "Do patrzenia z bliska soczewka się uwypukla (silniej załamuje światło); przy patrzeniu w dal spłaszcza się. U ssaków tak działa akomodacja.",
+      "sourceExcerpt": "Slajdy 60–61: „Akomodacja – zmiana krzywizny soczewki oka pozwalająca widzieć ostro obiekty z dalszej i bliższej odległości”.",
+      "difficulty": 2,
+      "status": "ok",
+      "image": {
+        "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-akomodacja.webp",
+        "alt": "Dwa schematy oka: A – równoległe promienie z daleka, B – rozbieżne promienie z bliskiego punktu; w B soczewka jest grubsza"
+      }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-35",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Górny schemat: promienie skupiają się za siatkówką; dolny pokazuje korekcję. Jaka to wada i jaka soczewka?"
+      ],
+      "correct": [
+        "dalekowzroczność – soczewka wypukła"
+      ],
+      "distractors": [
+        "krótkowzroczność – soczewka wklęsła",
+        "dalekowzroczność – soczewka wklęsła",
+        "krótkowzroczność – soczewka wypukła",
+        "zaćma – usunięcie soczewki",
+        "jaskra – obniżenie ciśnienia",
+        "astygmatyzm – soczewka cylindryczna"
+      ],
+      "explanation": "Ognisko za siatkówką = dalekowzroczność; soczewka wypukła (skupiająca) przesuwa ognisko na siatkówkę.",
+      "sourceExcerpt": "Slajd 69: „Dalekowzroczność – ogniskowa soczewki wypada za siatkówką. Leczenie z wykorzystaniem soczewki wypukłej”.",
+      "difficulty": 2,
+      "status": "ok",
+      "image": {
+        "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-dalekowzrocznosc.webp",
+        "alt": "Dwa schematy oka: górny – promienie skupiają się za siatkówką, dolny – przed okiem soczewka korekcyjna"
+      }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-36",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Ucho środkowe: jaka kosteczka jest wskazana strzałką od „?”?"
+      ],
+      "correct": [
+        "strzemiączko"
+      ],
+      "distractors": [
+        "kowadełko",
+        "młoteczek",
+        "błona bębenkowa",
+        "kanał słuchowo-gardłowy",
+        "ślimak",
+        "kanał półkolisty"
+      ],
+      "explanation": "Strzemiączko – ostatnia kosteczka; jego płytka przekazuje drgania do ucha wewnętrznego (okienka owalnego).",
+      "sourceExcerpt": "Slajd 85 „Budowa ucha – ucho środkowe”: młoteczek, kowadełko, strzemiączko, błona bębenkowa, kanał słuchowo-gardłowy.",
+      "difficulty": 2,
+      "status": "ok",
+      "image": {
+        "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-ucho-srodkowe-strzemiaczko.webp",
+        "alt": "Schemat ucha środkowego z kosteczkami słuchowymi; podpisy zakryte, przy jednej strzałce znak zapytania",
+        "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-ucho-srodkowe-oryginal.webp"
+      }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-37",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Ucho środkowe: jaka kosteczka jest wskazana strzałką od „?”?"
+      ],
+      "correct": [
+        "kowadełko"
+      ],
+      "distractors": [
+        "strzemiączko",
+        "młoteczek",
+        "błona bębenkowa",
+        "kanał słuchowo-gardłowy",
+        "ślimak",
+        "kanał półkolisty"
+      ],
+      "explanation": "Kowadełko leży między młoteczkiem a strzemiączkiem.",
+      "sourceExcerpt": "Slajd 85 „Budowa ucha – ucho środkowe”: młoteczek, kowadełko, strzemiączko, błona bębenkowa, kanał słuchowo-gardłowy.",
+      "difficulty": 2,
+      "status": "ok",
+      "image": {
+        "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-ucho-srodkowe-kowadelko.webp",
+        "alt": "Schemat ucha środkowego z kosteczkami słuchowymi; podpisy zakryte, przy jednej strzałce znak zapytania",
+        "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-ucho-srodkowe-oryginal.webp"
+      }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-38",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Ucho środkowe: przewód wskazany strzałką od „?” łączy ucho z gardłem. Kiedy się otwiera?"
+      ],
+      "correct": [
+        "przy połykaniu i ziewaniu"
+      ],
+      "distractors": [
+        "przy każdym głośnym dźwięku",
+        "stale jest otwarty",
+        "tylko podczas snu",
+        "przy obrocie głowy",
+        "przy zamknięciu powiek",
+        "przy mruganiu"
+      ],
+      "explanation": "To kanał słuchowo-gardłowy (trąbka Eustachiusza): zwykle zamknięty, otwiera się przy połykaniu, ziewaniu i czyszczeniu nosa.",
+      "sourceExcerpt": "Slajd 85 „Budowa ucha – ucho środkowe”: młoteczek, kowadełko, strzemiączko, błona bębenkowa, kanał słuchowo-gardłowy. Slajd 86: otwiera się przy połykaniu, ziewaniu i przy nadciśnieniu w trakcie czyszczenia nosa.",
+      "difficulty": 2,
+      "status": "ok",
+      "image": {
+        "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-ucho-srodkowe-kanal.webp",
+        "alt": "Schemat ucha środkowego z kosteczkami słuchowymi; podpisy zakryte, przy jednej strzałce znak zapytania",
+        "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-ucho-srodkowe-oryginal.webp"
+      }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-39",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Przekrój ślimaka: jaka struktura jest wskazana strzałką od „?” (pod narządem Cortiego)?"
+      ],
+      "correct": [
+        "błona podstawna"
+      ],
+      "distractors": [
+        "błona Reissnera",
+        "schody przedsionka",
+        "schody bębenka",
+        "schody środkowe",
+        "narząd Cortiego",
+        "nerw słuchowy"
+      ],
+      "explanation": "Błona podstawna oddziela schody środkowe od schodów bębenka; na niej leży narząd Cortiego.",
+      "sourceExcerpt": "Slajdy 88–89 „Budowa ślimaka”: schody przedsionka, schody środkowe, schody bębenka, narząd Cortiego, błona Reissnera, błona podstawna.",
+      "difficulty": 2,
+      "status": "ok",
+      "image": {
+        "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-slimak-podstawna-x.webp",
+        "alt": "Przekrój kanału ślimaka; podpisy zakryte, strzałka od znaku zapytania wskazuje błonę pod narządem Cortiego",
+        "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-slimak-podstawna-oryginal.webp"
+      }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-40",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Przekrój ślimaka: jaka struktura jest wskazana strzałką od „?”?"
+      ],
+      "correct": [
+        "błona Reissnera"
+      ],
+      "distractors": [
+        "błona podstawna",
+        "schody przedsionka",
+        "schody bębenka",
+        "schody środkowe",
+        "narząd Cortiego",
+        "nerw słuchowy"
+      ],
+      "explanation": "Błona Reissnera oddziela schody przedsionka od schodów środkowych (przewodu ślimakowego).",
+      "sourceExcerpt": "Slajdy 88–89 „Budowa ślimaka”: schody przedsionka, schody środkowe, schody bębenka, narząd Cortiego, błona Reissnera, błona podstawna.",
+      "difficulty": 2,
+      "status": "ok",
+      "image": {
+        "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-slimak-reissner-x.webp",
+        "alt": "Przekrój kanału ślimaka; podpisy zakryte, strzałka od znaku zapytania wskazuje cienką błonę nad przewodem środkowym",
+        "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-slimak-reissner-oryginal.webp"
+      }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-41",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Błona podstawna (rozwinięta): na które częstotliwości reaguje jej podstawa, oznaczona „?” (wąska i sztywna część przy okienku)?"
+      ],
+      "correct": [
+        "na wysokie częstotliwości"
+      ],
+      "distractors": [
+        "na niskie częstotliwości",
+        "na wszystkie jednakowo",
+        "tylko na 440 Hz",
+        "na żadne – podstawa jest nieruchoma",
+        "tylko na dźwięki powyżej 20 000 Hz",
+        "na ruchy obrotowe głowy"
+      ],
+      "explanation": "Każde miejsce błony podstawnej drga najsilniej przy innej częstotliwości: podstawa – wysokie tony, wierzchołek – niskie. Tak ślimak rozkłada dźwięk jak klawiatura.",
+      "sourceExcerpt": "Slajd 91: błona podstawna – „base: response to high frequency (20 000 Hz)”, „apex: response to low frequency (20 Hz)”.",
+      "difficulty": 3,
+      "status": "ok",
+      "image": {
+        "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-blona-podstawna-x.webp",
+        "alt": "Schemat błony podstawnej rozwiniętej jak klawiatura; opisy jej końców zakryte, przy podstawie znak zapytania",
+        "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-blona-podstawna-oryginal.webp"
+      }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-42",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Narząd Cortiego: jakie komórki, wskazane strzałką od „?”, są receptorami słuchu?"
+      ],
+      "correct": [
+        "komórki włoskowate"
+      ],
+      "distractors": [
+        "błona pokrywowa",
+        "błona Reissnera",
+        "błona podstawna",
+        "kosteczki słuchowe",
+        "kubki smakowe",
+        "komórki zwojowe"
+      ],
+      "explanation": "Komórki włoskowate zamieniają drgania na impulsy nerwowe – ich włoski uginają się o błonę pokrywową.",
+      "sourceExcerpt": "Slajd 93 „Narząd Cortiego – budowa”: błona pokrywowa, komórki włoskowate, włoski; 2 rzędy komórek włoskowatych (wewnętrzne i zewnętrzne).",
+      "difficulty": 2,
+      "status": "ok",
+      "image": {
+        "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-narzad-cortiego-komorki-wloskowate.webp",
+        "alt": "Powiększenie narządu Cortiego; podpisy zakryte, przy jednej strzałce znak zapytania",
+        "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-narzad-cortiego-oryginal.webp"
+      }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-43",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Narząd Cortiego: jaka struktura, wskazana strzałką od „?”, leży nad włoskami komórek receptorowych?"
+      ],
+      "correct": [
+        "błona pokrywowa"
+      ],
+      "distractors": [
+        "komórki włoskowate",
+        "błona Reissnera",
+        "błona podstawna",
+        "kosteczki słuchowe",
+        "kubki smakowe",
+        "komórki zwojowe"
+      ],
+      "explanation": "Błona pokrywowa (nakrywkowa) leży nad włoskami; przy drganiach włoski uginają się o nią i komórki się pobudzają.",
+      "sourceExcerpt": "Slajd 93 „Narząd Cortiego – budowa”: błona pokrywowa, komórki włoskowate, włoski; 2 rzędy komórek włoskowatych (wewnętrzne i zewnętrzne).",
+      "difficulty": 2,
+      "status": "ok",
+      "image": {
+        "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-narzad-cortiego-blona-pokrywowa.webp",
+        "alt": "Powiększenie narządu Cortiego; podpisy zakryte, przy jednej strzałce znak zapytania",
+        "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-narzad-cortiego-oryginal.webp"
+      }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-44",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Przekrój skóry: struktura wskazana linią od „?” wydziela kwaśną wydzielinę do mieszka włosowego. To:"
+      ],
+      "correct": [
+        "gruczoł łojowy"
+      ],
+      "distractors": [
+        "gruczoł potowy",
+        "mięsień przywodziciel włosa",
+        "korzeń włosa",
+        "ciałko Paciniego",
+        "naczynie krwionośne",
+        "przewód potowy"
+      ],
+      "explanation": "Gruczoł łojowy wydziela łój do mieszka włosowego; kwaśny odczyn chroni przed bakteriami.",
+      "sourceExcerpt": "Slajd 109 „Budowa skóry”: otwór potowy, łodyga włosa, gruczoł łojowy, mięsień przywodziciel włosa, korzeń włosa, przewód potowy.",
+      "difficulty": 2,
+      "status": "ok",
+      "image": {
+        "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-skora-gruczol-lojowy.webp",
+        "alt": "Przekrój skóry z włosami i gruczołami; podpisy zakryte, przy jednej linii znak zapytania",
+        "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-skora-oryginal.webp"
+      }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-45",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Przekrój skóry: struktura wskazana linią od „?” przy włosie – jaką reakcję wywołuje jej skurcz?"
+      ],
+      "correct": [
+        "gęsią skórkę"
+      ],
+      "distractors": [
+        "pocenie się",
+        "wydzielanie łoju",
+        "odczucie dotyku",
+        "rozszerzenie naczyń",
+        "przyspieszony wzrost włosa",
+        "czucie bólu"
+      ],
+      "explanation": "To mięsień przywodziciel włosa; jego skurcz (pod wpływem układu współczulnego, np. przy strachu lub zimnie) stroszy włosy – gęsia skórka.",
+      "sourceExcerpt": "Slajd 109 „Budowa skóry”: otwór potowy, łodyga włosa, gruczoł łojowy, mięsień przywodziciel włosa, korzeń włosa, przewód potowy. Notatki: reakcje współczulne – erekcja włosów (gęsia skórka).",
+      "difficulty": 2,
+      "status": "ok",
+      "image": {
+        "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-skora-miesien-wlosa.webp",
+        "alt": "Przekrój skóry z włosami i gruczołami; podpisy zakryte, przy jednej linii znak zapytania",
+        "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-skora-oryginal.webp"
+      }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-46",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Mechanoreceptory skóry: jaki receptor (i na co reaguje) jest oznaczony „?”?"
+      ],
+      "correct": [
+        "ciałka blaszkowate Paciniego (nacisk, wibracja)"
+      ],
+      "distractors": [
+        "ciałka Meissnera (muskanie, lekki dotyk)",
+        "ciałka Ruffiniego (rozciąganie skóry)",
+        "receptory Merkela (stały nacisk)",
+        "nagie zakończenia nerwowe (ból)",
+        "kolby Krausego (zimno)",
+        "wrzecionka nerwowo-mięśniowe"
+      ],
+      "explanation": "Duże, warstwowe ciałka Paciniego leżą głęboko w tkance podskórnej – odbierają nacisk i wibracje (FA II).",
+      "sourceExcerpt": "Slajd 120 „Mechanoreceptory”: receptory Merkela (stały nacisk), ciałka Meissnera, ciałka Ruffiniego (rozciąganie, ale też temperatura), ciałka blaszkowate Paciniego (nacisk, wibracja).",
+      "difficulty": 2,
+      "status": "ok",
+      "image": {
+        "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-mechanoreceptory-pacini.webp",
+        "alt": "Przekrój skóry z czterema powiększonymi receptorami; nazwy receptorów zakryte, przy jednej znak zapytania",
+        "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-mechanoreceptory-oryginal.webp"
+      }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-47",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Mechanoreceptory skóry: jaki receptor (i na co reaguje) jest oznaczony „?”?"
+      ],
+      "correct": [
+        "ciałka Meissnera (muskanie, lekki dotyk)"
+      ],
+      "distractors": [
+        "ciałka blaszkowate Paciniego (nacisk, wibracja)",
+        "ciałka Ruffiniego (rozciąganie skóry)",
+        "receptory Merkela (stały nacisk)",
+        "nagie zakończenia nerwowe (ból)",
+        "kolby Krausego (zimno)",
+        "wrzecionka nerwowo-mięśniowe"
+      ],
+      "explanation": "Ciałka Meissnera leżą tuż pod naskórkiem, najwięcej w opuszkach palców – reagują na muskanie (FA I).",
+      "sourceExcerpt": "Slajd 120 „Mechanoreceptory”: receptory Merkela (stały nacisk), ciałka Meissnera, ciałka Ruffiniego (rozciąganie, ale też temperatura), ciałka blaszkowate Paciniego (nacisk, wibracja).",
+      "difficulty": 2,
+      "status": "ok",
+      "image": {
+        "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-mechanoreceptory-meissner.webp",
+        "alt": "Przekrój skóry z czterema powiększonymi receptorami; nazwy receptorów zakryte, przy jednej znak zapytania",
+        "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-mechanoreceptory-oryginal.webp"
+      }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-48",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Mechanoreceptory skóry: jaki receptor (i na co reaguje) jest oznaczony „?”?"
+      ],
+      "correct": [
+        "ciałka Ruffiniego (rozciąganie skóry)"
+      ],
+      "distractors": [
+        "ciałka blaszkowate Paciniego (nacisk, wibracja)",
+        "ciałka Meissnera (muskanie, lekki dotyk)",
+        "receptory Merkela (stały nacisk)",
+        "nagie zakończenia nerwowe (ból)",
+        "kolby Krausego (zimno)",
+        "wrzecionka nerwowo-mięśniowe"
+      ],
+      "explanation": "Ciałka Ruffiniego w głębokiej skórze reagują na rozciąganie skóry (SA II), a także na temperaturę.",
+      "sourceExcerpt": "Slajd 120 „Mechanoreceptory”: receptory Merkela (stały nacisk), ciałka Meissnera, ciałka Ruffiniego (rozciąganie, ale też temperatura), ciałka blaszkowate Paciniego (nacisk, wibracja).",
+      "difficulty": 2,
+      "status": "ok",
+      "image": {
+        "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-mechanoreceptory-ruffini.webp",
+        "alt": "Przekrój skóry z czterema powiększonymi receptorami; nazwy receptorów zakryte, przy jednej znak zapytania",
+        "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-mechanoreceptory-oryginal.webp"
+      }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-49",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Mechanoreceptory skóry: jaki receptor (i na co reaguje) jest oznaczony „?”?"
+      ],
+      "correct": [
+        "receptory Merkela (stały nacisk)"
+      ],
+      "distractors": [
+        "ciałka blaszkowate Paciniego (nacisk, wibracja)",
+        "ciałka Meissnera (muskanie, lekki dotyk)",
+        "ciałka Ruffiniego (rozciąganie skóry)",
+        "nagie zakończenia nerwowe (ból)",
+        "kolby Krausego (zimno)",
+        "wrzecionka nerwowo-mięśniowe"
+      ],
+      "explanation": "Receptory Merkela przy naskórku odbierają stały nacisk (SA I).",
+      "sourceExcerpt": "Slajd 120 „Mechanoreceptory”: receptory Merkela (stały nacisk), ciałka Meissnera, ciałka Ruffiniego (rozciąganie, ale też temperatura), ciałka blaszkowate Paciniego (nacisk, wibracja).",
+      "difficulty": 2,
+      "status": "ok",
+      "image": {
+        "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-mechanoreceptory-merkel.webp",
+        "alt": "Przekrój skóry z czterema powiększonymi receptorami; nazwy receptorów zakryte, przy jednej znak zapytania",
+        "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-mechanoreceptory-oryginal.webp"
+      }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-50",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Zakreskowane pola to przeczulica skóry przy chorobie narządu wewnętrznego. Ból z którego narządu promieniuje do pola wskazanego od „?” (lewa ręka i klatka)?"
+      ],
+      "correct": [
+        "z serca"
+      ],
+      "distractors": [
+        "z żołądka",
+        "z okrężnicy",
+        "z odźwiernika",
+        "z płuc",
+        "z wątroby",
+        "z nerek"
+      ],
+      "explanation": "Choroba serca daje ból promieniujący do lewego ramienia i klatki – impulsy z trzewi i skóry zbiegają się na tych samych neuronach rdzenia.",
+      "sourceExcerpt": "Slajd 129 „Interoreceptory”: pola objęte przeczulicą (promieniowaniem bólu z narządów wewnętrznych) – mięsień sercowy, żołądek, odźwiernik, okrężnica.",
+      "difficulty": 2,
+      "status": "ok",
+      "image": {
+        "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-przeczulica-serce.webp",
+        "alt": "Sylwetka człowieka z zakreskowanymi polami skóry; nazwy narządów zakryte, przy polu na klatce i lewej ręce znak zapytania",
+        "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-przeczulica-oryginal.webp"
+      }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-51",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Kubek smakowy: co wskazują strzałki od „?” (wydłużone komórki wewnątrz kubka)?"
+      ],
+      "correct": [
+        "komórki smakowe"
+      ],
+      "distractors": [
+        "otwór smakowy",
+        "mikrokosmki",
+        "włókna nerwowe",
+        "receptory bólowe",
+        "komórki węchowe",
+        "brodawki nitkowate"
+      ],
+      "explanation": "Wnętrze kubka wypełniają komórki smakowe z mikrokosmkami – to one odbierają smak.",
+      "sourceExcerpt": "Slajd 136 „Kubek smakowy – budowa”: otwór smakowy, mikrokosmki, komórki smakowe, włókna nerwowe. Slajd 135: kubek ma kształt cebuli, 50–100 komórek smakowych z mikrokosmkami.",
+      "difficulty": 1,
+      "status": "ok",
+      "image": {
+        "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-kubek-smakowy-komorki.webp",
+        "alt": "Schemat kubka smakowego w kształcie cebuli; podpisy zakryte, przy jednym znak zapytania",
+        "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-kubek-smakowy-oryginal.webp"
+      }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-52",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Kubek smakowy: jak nazywa się miejsce na szczycie kubka, wskazane strzałką od „?”?"
+      ],
+      "correct": [
+        "otwór smakowy"
+      ],
+      "distractors": [
+        "komórki smakowe",
+        "mikrokosmki",
+        "włókna nerwowe",
+        "receptory bólowe",
+        "komórki węchowe",
+        "brodawki nitkowate"
+      ],
+      "explanation": "Przez otwór smakowy na szczycie kubka wychodzą mikrokosmki komórek smakowych.",
+      "sourceExcerpt": "Slajd 136 „Kubek smakowy – budowa”: otwór smakowy, mikrokosmki, komórki smakowe, włókna nerwowe. Slajd 135: kubek ma kształt cebuli, 50–100 komórek smakowych z mikrokosmkami.",
+      "difficulty": 2,
+      "status": "ok",
+      "image": {
+        "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-kubek-smakowy-otwor.webp",
+        "alt": "Schemat kubka smakowego w kształcie cebuli; podpisy zakryte, przy jednym znak zapytania",
+        "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-kubek-smakowy-oryginal.webp"
+      }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-53",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Wykres pokazuje częstość impulsów przy stałym bodźcu węchowym. Jakie zjawisko przedstawia?"
+      ],
+      "correct": [
+        "szybką adaptację węchu"
+      ],
+      "distractors": [
+        "sumowanie czasowe bodźców",
+        "refrakcję bezwzględną",
+        "sensytyzację receptorów",
+        "zmęczenie słuchu",
+        "kod częstości rosnący z czasem",
+        "brak adaptacji – stałe pobudzenie"
+      ],
+      "explanation": "Po początkowym wyrzucie częstość impulsów szybko spada mimo trwania bodźca – węch adaptuje się bardzo szybko (przestajemy czuć zapach).",
+      "sourceExcerpt": "Slajd 143 „Adaptacja zmysłu powonienia” (wykres częstości potencjałów czynnościowych w czasie). Notatki: adaptacja węchu jest bardzo szybka.",
+      "difficulty": 1,
+      "status": "ok",
+      "image": {
+        "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-adaptacja-wechu.webp",
+        "alt": "Wykres: częstość potencjałów czynnościowych po zadziałaniu stałego bodźca węchowego – gwałtowny szczyt i szybki spadek"
+      }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-54",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Ta popularna mapa języka (osobne strefy słodkiego, słonego, kwaśnego i gorzkiego) jest:"
+      ],
+      "correct": [
+        "mitem – każdy kubek smakowy może odbierać różne smaki"
+      ],
+      "distractors": [
+        "prawdziwa – każdy smak ma swoją strefę",
+        "prawdziwa tylko u dzieci",
+        "prawdziwa tylko dla smaku gorzkiego",
+        "prawdziwa, ale strefy są odwrócone",
+        "aktualna i potwierdzona badaniami",
+        "mitem, bo smaki odbiera tylko podniebienie"
+      ],
+      "explanation": "Mapa języka to błąd z błędnej interpretacji badań sprzed ponad wieku – nie ma rejonów przypisanych do smaków; jeden kubek odbiera różne smaki.",
+      "sourceExcerpt": "Slajd 144 „Mapa języka”: powszechny w podręcznikach, błędny pogląd o specyficznych rejonach języka czułych na poszczególne smaki. Notatki: „Nie ma rejonów języka wrażliwych na konkretne smaki → to mit”.",
+      "difficulty": 1,
+      "status": "ok",
+      "image": {
+        "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-mapa-jezyka.webp",
+        "alt": "Popularna mapa języka z rejonami słodkiego, słonego, kwaśnego i gorzkiego, przekreślona znakiem zakazu"
+      }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-55",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Droga węchowa: jaka struktura mózgu, wskazana strzałką od „?”, przyjmuje sygnał z receptorów węchowych?"
+      ],
+      "correct": [
+        "opuszka węchowa"
+      ],
+      "distractors": [
+        "komórki receptorów węchowych",
+        "komórka mitralna",
+        "kłębuszek węchowy",
+        "kość sitowa",
+        "ciało migdałowate",
+        "nabłonek oddechowy"
+      ],
+      "explanation": "Receptory przekazują sygnał do opuszki węchowej; stamtąd biegnie m.in. do ciała migdałowatego, hipokampa i podwzgórza.",
+      "sourceExcerpt": "Slajd 158 „Droga przekazywania informacji węchowej”: komórki receptorów węchowych → przez kość sitową → kłębuszek węchowy → komórka mitralna → opuszka węchowa.",
+      "difficulty": 1,
+      "status": "ok",
+      "image": {
+        "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-droga-wechowa-opuszka.webp",
+        "alt": "Schemat drogi węchowej od nabłonka nosa przez kość do mózgu; podpisy zakryte, przy jednym znak zapytania",
+        "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-droga-wechowa-oryginal.webp"
+      }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-56",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Droga węchowa: co wskazuje strzałka od „?” (komórki na dole, w nabłonku nosa)?"
+      ],
+      "correct": [
+        "komórki receptorów węchowych"
+      ],
+      "distractors": [
+        "opuszka węchowa mózgu",
+        "komórki mitralne opuszki",
+        "kłębuszki węchowe opuszki",
+        "kość sitowa czaszki",
+        "ciało migdałowate",
+        "nabłonek oddechowy nosa"
+      ],
+      "explanation": "To komórki receptorów węchowych w nabłonku węchowym (górna część jamy nosowej); ich wypustki przechodzą przez kość sitową do opuszki.",
+      "sourceExcerpt": "Slajd 158 „Droga przekazywania informacji węchowej”: komórki receptorów węchowych → przez kość sitową → kłębuszek węchowy → komórka mitralna → opuszka węchowa.",
+      "difficulty": 2,
+      "status": "ok",
+      "image": {
+        "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-droga-wechowa-receptory.webp",
+        "alt": "Schemat drogi węchowej od nabłonka nosa przez kość do mózgu; podpisy zakryte, przy jednym znak zapytania",
+        "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-droga-wechowa-oryginal.webp"
+      }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-57",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Błędnik: jaka struktura (z banieczką na końcu) jest wskazana strzałką od „?”?"
+      ],
+      "correct": [
+        "kanał półkolisty"
+      ],
+      "distractors": [
+        "woreczek",
+        "ślimak",
+        "nerw przedsionkowy",
+        "strzemiączko",
+        "błona bębenkowa",
+        "trąbka Eustachiusza"
+      ],
+      "explanation": "Kanały półkoliste (w trzech płaszczyznach) zakończone bańkami odbierają ruchy obrotowe głowy.",
+      "sourceExcerpt": "Slajd 163 „Błędnik błoniasty”: kanał półkolisty zakończony banieczką, woreczek, nerw przedsionkowy.",
+      "difficulty": 1,
+      "status": "ok",
+      "image": {
+        "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-blednik-kanal.webp",
+        "alt": "Schemat błędnika błoniastego; podpisy zakryte, przy jednym znak zapytania",
+        "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-blednik-oryginal.webp"
+      }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-58",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Błędnik: jaka struktura przedsionka jest wskazana strzałką od „?”?"
+      ],
+      "correct": [
+        "woreczek"
+      ],
+      "distractors": [
+        "kanał",
+        "ślimak",
+        "nerw",
+        "strzemię",
+        "błona",
+        "bańka"
+      ],
+      "explanation": "Woreczek (z łagiewką) zawiera plamki z kamyczkami – odbiera położenie głowy i przyspieszenia liniowe.",
+      "sourceExcerpt": "Slajd 163 „Błędnik błoniasty”: kanał półkolisty zakończony banieczką, woreczek, nerw przedsionkowy.",
+      "difficulty": 2,
+      "status": "ok",
+      "image": {
+        "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-blednik-woreczek.webp",
+        "alt": "Schemat błędnika błoniastego; podpisy zakryte, przy jednym znak zapytania",
+        "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-blednik-oryginal.webp"
+      }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-59",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Przy obrocie głowy śródchłonka w kanałach półkolistych przesuwa się i wygina strukturę wskazaną od „?”. Co to daje?"
+      ],
+      "correct": [
+        "informację o obrocie głowy"
+      ],
+      "distractors": [
+        "informację o wysokości dźwięku",
+        "informację o położeniu w spoczynku",
+        "odbiór i rozpoznanie zapachu",
+        "akomodację soczewki oka",
+        "wyrównanie ciśnienia w uchu",
+        "informację o temperaturze ciała"
+      ],
+      "explanation": "Przy obrocie śródchłonka przepływa i wygina grzebień bańkowy (osklepek) – komórki zmysłowe informują o ruchu obrotowym, w każdym uchu w przeciwną stronę.",
+      "sourceExcerpt": "Slajd 165: kierunek obrotu głowy, kierunek przepływu śródchłonki, kierunek wygięcia grzebienia bańkowego.",
+      "difficulty": 3,
+      "status": "ok",
+      "image": {
+        "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-obrot-glowy-x.webp",
+        "alt": "Głowa widziana z góry przy obrocie, z kanałami półkolistymi w obu uszach; opisy zakryte, przy jednym znak zapytania",
+        "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-obrot-glowy-oryginal.webp"
+      }
+    }
+  ]
+}

@@ -21,4 +21,4 @@
 
 - Wychodzą: I – kresomózgowie, II – międzymózgowie, III, IV (i gałązka V) – śródmózgowie, **pozostałe 8 – rdzeń przedłużony**.
 - **Czuciowe: I, II, VIII** · **ruchowe: III, IV, VI, XI, XII** · **mieszane: V, VII, IX, X**.
-- **V (trójdzielny) – najgrubszy**; **X (błędny) – najdłuższy**; II ma ok. miliona włókien, I – ok. 30.
+- Funkcje: **V** – czucie skóry twarzy i ruchy żuchwy; **VII** – mięśnie twarzy; **IX** – językowo-gardłowy; **X (błędny)** – narządy wewnętrzne, najdłuższy. (O grubość nerwów prowadzący nie pyta.)

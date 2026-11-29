@@ -500,6 +500,20 @@
           "questionCount": 95,
           "imageCount": 23,
           "cheatsheet": true
+        },
+        {
+          "id": "uklad-nerwowy-cz-2",
+          "title": "Układ nerwowy (cz. 2)",
+          "questionCount": 53,
+          "imageCount": 23,
+          "cheatsheet": true
+        },
+        {
+          "id": "29-11-2026",
+          "title": "29.11.2026",
+          "questionCount": 59,
+          "imageCount": 26,
+          "cheatsheet": true
         }
       ]
     },
