@@ -25,7 +25,10 @@
       "explanation": "Emocje awersyjne (strach, lęk, agresja) – ciało migdałowate; emocje pozytywne – boczne podwzgórze, nakrywka, kora czołowa. Na slajdzie: guz ciała migdałowatego u sprawcy zabójstw, a u małp po jego usunięciu – brak reakcji obronnych i łagodność.",
       "sourceExcerpt": "Notatki: „Emocje awersyjne (strach, lęk, agresja) – ciało migdałowate. Emocje pozytywne – boczne podwzgórze, nakrywka, kora czołowa”. Slajd 3: guz ciała migdałowatego; po uszkodzeniu u małp brak reakcji obronnych, łagodność.",
       "difficulty": 1,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-02",
@@ -48,7 +51,10 @@
       "explanation": "Pozytywne emocje – boczne podwzgórze, nakrywka, kora czołowa; awersyjne – ciało migdałowate.",
       "sourceExcerpt": "Notatki: „Emocje pozytywne – boczne podwzgórze, nakrywka, kora czołowa”.",
       "difficulty": 2,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-03",
@@ -71,7 +77,10 @@
       "explanation": "Układ napędowy (limbiczny): ośrodki podwzgórza, jądro migdałowate, przegroda i ośrodki kory przedczołowej. Czuciowy – analiza bodźców, ruchowy – kora ruchowa, przedruchowa i jądra podstawne.",
       "sourceExcerpt": "Notatki: „Napędowy (limbiczny) – odpowiedzialny za emocje (ośrodki podwzgórza, jądro migdałowate, przegroda mózgu i ośrodki w korze przedczołowej)”.",
       "difficulty": 1,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-04",
@@ -94,7 +103,10 @@
       "explanation": "Droga wzrokowa: ciała czworacze górne (śródmózgowie), ciała kolankowate boczne (wzgórze), kora potyliczna i skroniowa – najwyższe piętro analizy.",
       "sourceExcerpt": "Notatki: „układ wzrokowy – ciała czworacze górne w śródmózgowiu, wzgórza – ciała kolankowe boczne, kora potyliczna i kora skroniowa (najwyższe piętro analizy bodźców wzrokowych)”.",
       "difficulty": 2,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-05",
@@ -117,7 +129,10 @@
       "explanation": "Wdrukowanie genomowe (imprinting) – ekspresja genu zależy od rodzica, od którego pochodzi. Wdrukowanie behawioralne to np. gęsi idące za matką w okienku krytycznym.",
       "sourceExcerpt": "Notatki: „Zjawisko wdrukowania – genomowy: pewne geny są wyłączane, jeśli pochodzą od ojca lub od matki; behawioralny: okienka wdrukowania”.",
       "difficulty": 2,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-06",
@@ -140,7 +155,10 @@
       "explanation": "Widzenie obuoczne ma okienko wdrukowania (do ok. 2,5 roku). Jeśli wtedy brak bodźców z jednego oka, kora wzrokowa zostaje przeznaczona na co innego i stereoskopii nie da się już wykształcić.",
       "sourceExcerpt": "Notatki: „widzenie obuoczne u dzieci do 2,5 roku – jeśli nie widziało na jedno oko do 2,5 roku życia, to przywrócenie wzroku później i tak nie da możliwości patrzenia stereoskopowego (kora już jest przeznaczona na coś innego)”.",
       "difficulty": 3,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-07",
@@ -163,7 +181,10 @@
       "explanation": "Wdrukowanie behawioralne zachodzi w krótkim okienku po wykluciu i jest nieodwracalne; podobnie u ptaków powstaje obraz przyszłych partnerów.",
       "sourceExcerpt": "Notatki: „behawioralny: okienka wdrukowania – gęsi idą za matką, którą zobaczą jako pierwszą (zaraz po wykluciu) i nie można już tego zmienić”.",
       "difficulty": 1,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-08",
@@ -186,7 +207,10 @@
       "explanation": "Starzejący się mózg traci masę i objętość, bruzdy się powiększają, a kora się wygładza; tempo zmian bardzo różni się między ludźmi.",
       "sourceExcerpt": "Notatki: „Starzenie się mózgu – utrata masy i objętości, powiększanie się bruzd, wygładzanie powierzchni kory, duża zmienność międzyosobnicza”.",
       "difficulty": 2,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-09",
@@ -209,7 +233,10 @@
       "explanation": "Następcza – brak zdolności uczenia się i zapamiętywania nowych rzeczy; wsteczna – brak pamięci zdarzeń sprzed zaburzenia.",
       "sourceExcerpt": "Notatki: „Pamięć – typy amnezji: następcza – brak zdolności uczenia się i zapamiętywania; wsteczna – brak pamięci zdarzeń, które miały miejsce przed zaburzeniem”.",
       "difficulty": 1,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-10",
@@ -232,7 +259,10 @@
       "explanation": "Wsteczna – zapomniane zdarzenia sprzed zaburzenia; następcza – brak nowego zapamiętywania.",
       "sourceExcerpt": "Notatki: „wsteczna – brak pamięci zdarzeń, które miały miejsce przed zaburzeniem”.",
       "difficulty": 1,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-11",
@@ -255,7 +285,10 @@
       "explanation": "Hipokamp – pamięć przestrzenna; ciało migdałowate – pamięć emocji; zwoje (jądra) podstawy – pamięć proceduralna; kora przedczołowa – reakcje odroczone, przypominanie faktów.",
       "sourceExcerpt": "Notatki: „ciało migdałowate – pamięć emocji; hipokamp – pamięć przestrzenna; zwoje jądra podstawy – pamięć proceduralna”.",
       "difficulty": 1,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-12",
@@ -278,7 +311,10 @@
       "explanation": "Pamięć proceduralną (jak coś robić) wiąże się ze zwojami podstawy (prążkowiem).",
       "sourceExcerpt": "Notatki: „Zwoje jądra podstawy – pamięć proceduralna”. Slajd 8: umiejętności manualne, nawyki – struktury prążkowia.",
       "difficulty": 1,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-13",
@@ -301,7 +337,10 @@
       "explanation": "Pamięć długotrwała dzieli się na opisową (fakty, zdarzenia) i nieopisową (umiejętności manualne i nawyki, warunkowanie, priming).",
       "sourceExcerpt": "Slajd 8 „Rodzaje pamięci”: STM – pamięć robocza i natychmiastowa; LTM – opisowa (fakty, zdarzenia) i nieopisowa (umiejętności manualne, nawyki, warunkowanie, priming).",
       "difficulty": 2,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-14",
@@ -324,7 +363,10 @@
       "explanation": "Glutaminian pobudza receptory AMPA i NMDA; napływ Ca²⁺ przez NMDA uruchamia kinazy, które dobudowują nowe receptory AMPA – synapsa wzmacnia się na długo.",
       "sourceExcerpt": "Slajd 9: Molekularny mechanizm długotrwałego wzmocnienia synaptycznego – LTP: glutamate, AMPA receptors, NMDA receptor, Ca²⁺, new AMPA receptor, CaM kinase II, CREB.",
       "difficulty": 3,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-15",
@@ -347,7 +389,10 @@
       "explanation": "SCN w podwzgórzu to zegar biologiczny; informację o świetle dostaje z siatkówki i steruje m.in. wydzielaniem melatoniny przez szyszynkę.",
       "sourceExcerpt": "Notatki: „jądro nadskrzyżowaniowe (SCN) – kontroler rytmu dobowego”.",
       "difficulty": 1,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-16",
@@ -370,7 +415,10 @@
       "explanation": "Melatonina usypia, kortyzol wybudza. Światło niebieskie na siatkówce hamuje wytwarzanie melatoniny, więc trudniej zasnąć.",
       "sourceExcerpt": "Notatki: „wytwarzanie melatoniny jest zaburzone, jeśli na siatkówkę oka pada światło niebieskie; melatonina – usypia, kortyzol – wybudza”.",
       "difficulty": 1,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-17",
@@ -393,7 +441,10 @@
       "explanation": "Wewnętrzny cykl trwa ok. 25 godzin; światło codziennie „przestawia” zegar do 24 godzin.",
       "sourceExcerpt": "Notatki: „cykl dobowy człowieka naturalnie jest 25-godzinny”.",
       "difficulty": 2,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-18",
@@ -416,7 +467,10 @@
       "explanation": "XII (podjęzykowy) porusza językiem; XI (dodatkowy) – ruchy głowy i barków; III, IV, VI – ruchy gałek ocznych.",
       "sourceExcerpt": "Notatki: „Ruchowe – III, IV i VI (ruch gałek ocznych), XI (nerw dodatkowy, ruch głowy, barków), XII (podjęzykowy, unerwia język)”.",
       "difficulty": 2,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-19",
@@ -439,7 +493,10 @@
       "explanation": "III (okoruchowy), IV (bloczkowy) i VI (odwodzący) poruszają gałką oczną; II przewodzi obraz.",
       "sourceExcerpt": "Notatki: „Ruchowe – III, IV i VI (ruch gałek ocznych)”.",
       "difficulty": 1,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-20",
@@ -462,7 +519,10 @@
       "explanation": "V – czucie twarzy i żucie; VII – mięśnie twarzy; IX – językowo-gardłowy (uszkodzenie – zaburzenia mowy); X – narządy wewnętrzne.",
       "sourceExcerpt": "Notatki: „Mieszane – V (czucie skóry twarzy, ruszanie żuchwą), VII (mięśnie twarzy), IX (językowo-gardłowy), X (działanie narządów wewnętrznych)”.",
       "difficulty": 2,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-21",
@@ -485,7 +545,10 @@
       "explanation": "Współczulny utrudnia opróżnianie pęcherza; ale po bardzo intensywnej reakcji współczulnej bywa gwałtowna kontrreakcja przywspółczulna – niekontrolowana defekacja czy oddanie moczu.",
       "sourceExcerpt": "Notatki: „Czasami przy intensywnych reakcjach układu sympatycznego jest silna kontrreakcja układu parasympatycznego – niekontrolowana defekacja, oddawanie moczu”.",
       "difficulty": 2,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-22",
@@ -508,7 +571,10 @@
       "explanation": "Współczulny: hamuje ślinę, rozszerza źrenice, przyspiesza tętno, podnosi ciśnienie, kieruje krew do mózgu – przygotowanie do walki lub ucieczki.",
       "sourceExcerpt": "Notatki – Reakcje Układu Współczulnego: hamowanie wydzielania śliny i suchość w ustach (przy strachu); wzrost tętna; rozszerzenie źrenic.",
       "difficulty": 1,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-23",
@@ -531,7 +597,10 @@
       "explanation": "Światło ma ogromną prędkość i (przy krótkich falach) się nie ugina – można określić kierunek i źródło. Wzrokiem odbieramy ok. 80% informacji.",
       "sourceExcerpt": "Notatki/slajd 31: „Światło – nośnik informacji. Bodźce docierają natychmiast, nie ugina się przy krótkich falach – można określać kierunek i źródło”.",
       "difficulty": 2,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-24",
@@ -554,7 +623,10 @@
       "explanation": "Trzy reakcje źrenic: na światło (zwężanie przy oświetleniu siatkówki), na zbieżność (przedmiot się zbliża), na nastawienie (zmiana patrzenia z dalekiego na bliski).",
       "sourceExcerpt": "Slajd 39: „3 reakcje źrenic: na światło – zwężanie przy oświetleniu siatkówki; na zbieżność – zwężanie przy obserwacji przedmiotu zbliżającego się; na nastawienie – zmiana akomodacyjna”.",
       "difficulty": 2,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-25",
@@ -577,7 +649,10 @@
       "explanation": "Plamka żółta (fovea) – zagęszczenie czopków, najostrzejsze widzenie; plamka ślepa – ujście nerwu wzrokowego, brak fotoreceptorów.",
       "sourceExcerpt": "Notatki: „Plamka żółta (fovea) – zagęszczenie czopków; Plamka ślepa – ujście nerwu wzrokowego, brak fotoreceptorów”.",
       "difficulty": 1,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-26",
@@ -600,7 +675,10 @@
       "explanation": "W fovei skupione są czopki (ok. 2 mln), połączone z niewieloma komórkami zwojowymi – stąd wysoka rozdzielczość.",
       "sourceExcerpt": "Slajd 46: „Plamka żółta (fovea) – zagęszczenie czopków (około 2 mln komórek)”.",
       "difficulty": 1,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-27",
@@ -623,7 +701,10 @@
       "explanation": "Koncentryczne pola (centrum–otoczka) reagują na różnice jasności, więc komórki zwojowe pozwalają zauważyć krawędzie.",
       "sourceExcerpt": "Notatki: „Komórki zwojowe – pozwalają zauważyć krawędzie”. Slajd 51: „mają koncentryczną budowę z centrum i otoczką”.",
       "difficulty": 2,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-28",
@@ -646,7 +727,10 @@
       "explanation": "Część włókien nerwów wzrokowych krzyżuje się, dzięki czemu każda półkula dostaje informację z przeciwległej połowy pola widzenia obu oczu.",
       "sourceExcerpt": "Notatki: „Skrzyżowanie wzrokowe – pozwala złożyć obraz z dwóch połówek”.",
       "difficulty": 2,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-29",
@@ -669,7 +753,10 @@
       "explanation": "Przy przejściu z widzenia dziennego (czopki) na nocne (pręciki) zmienia się, które długości fal widzimy najjaśniej – czerwień ciemnieje, zieleń jaśnieje.",
       "sourceExcerpt": "Notatki: „Zjawisko Purkiniego – trawa o zmierzchu bardziej jaskrawa … subiektywna zmiana postrzeganej jasności barw w trakcie adaptacji z widzenia fototopowego do skototopowego”.",
       "difficulty": 2,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-30",
@@ -692,7 +779,10 @@
       "explanation": "Błona naczyniowa: naczyniówka odżywia siatkówkę; ciało rzęskowe (mięśnie rzęskowe) zmienia kształt soczewki; tęczówka reguluje światło.",
       "sourceExcerpt": "Slajd 38: „Pośrednia błona naczyniowa – naczyniówka – odżywia i dostarcza tlen siatkówce; ciało rzęskowe – zbudowane z mięśni rzęskowych powodujących zmiany kształtu soczewki; tęczówka”.",
       "difficulty": 2,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-31",
@@ -720,7 +810,10 @@
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-uklad-limbiczny-amyg.webp",
         "alt": "Przekrój mózgu z zaznaczonymi strukturami układu limbicznego; podpisy wybranych struktur zakryte, przy jednym znak zapytania",
         "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-uklad-limbiczny-oryginal.webp"
-      }
+      },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-32",
@@ -749,7 +842,10 @@
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-uklad-limbiczny-hipo.webp",
         "alt": "Przekrój mózgu z zaznaczonymi strukturami układu limbicznego; podpisy wybranych struktur zakryte, przy jednym znak zapytania",
         "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-uklad-limbiczny-oryginal.webp"
-      }
+      },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-33",
@@ -778,7 +874,10 @@
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-uklad-limbiczny-podw.webp",
         "alt": "Przekrój mózgu z zaznaczonymi strukturami układu limbicznego; podpisy wybranych struktur zakryte, przy jednym znak zapytania",
         "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-uklad-limbiczny-oryginal.webp"
-      }
+      },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-34",
@@ -806,7 +905,10 @@
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-rodzaje-pamieci-opisowa.webp",
         "alt": "Drzewko rodzajów pamięci (STM i LTM z gałęziami); niektóre nazwy zakryte, w jednym miejscu znak zapytania",
         "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-rodzaje-pamieci-oryginal.webp"
-      }
+      },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-35",
@@ -834,7 +936,10 @@
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-rodzaje-pamieci-nieopisowa.webp",
         "alt": "Drzewko rodzajów pamięci (STM i LTM z gałęziami); niektóre nazwy zakryte, w jednym miejscu znak zapytania",
         "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-rodzaje-pamieci-oryginal.webp"
-      }
+      },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-36",
@@ -862,7 +967,10 @@
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-rodzaje-pamieci-prazkowie.webp",
         "alt": "Drzewko rodzajów pamięci (STM i LTM z gałęziami); niektóre nazwy zakryte, w jednym miejscu znak zapytania",
         "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-rodzaje-pamieci-oryginal.webp"
-      }
+      },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-37",
@@ -890,7 +998,10 @@
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-rytm-dobowy-scn.webp",
         "alt": "Schemat głowy: światło dociera przez oko do struktury mózgu, która steruje szyszynką i wydzielaniem melatoniny; podpisy zakryte, przy jednym znak zapytania",
         "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-rytm-dobowy-oryginal.webp"
-      }
+      },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-38",
@@ -919,7 +1030,10 @@
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-rytm-dobowy-szyszynka.webp",
         "alt": "Schemat głowy: światło dociera przez oko do struktury mózgu, która steruje szyszynką i wydzielaniem melatoniny; podpisy zakryte, przy jednym znak zapytania",
         "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-rytm-dobowy-oryginal.webp"
-      }
+      },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-39",
@@ -947,7 +1061,10 @@
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-autonomiczny-noradrenalina.webp",
         "alt": "Schemat dwóch dróg autonomicznych od OUN przez zwój do narządu docelowego; nazwy neuroprzekaźników zakryte, przy jednym znak zapytania",
         "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-autonomiczny-oryginal.webp"
-      }
+      },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-40",
@@ -975,7 +1092,10 @@
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-autonomiczny-przedzwojowe.webp",
         "alt": "Schemat dwóch dróg autonomicznych od OUN przez zwój do narządu docelowego; nazwy neuroprzekaźników zakryte, przy jednym znak zapytania",
         "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-autonomiczny-oryginal.webp"
-      }
+      },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-41",
@@ -1003,7 +1123,10 @@
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-oko-soczewka.webp",
         "alt": "Przekrój gałki ocznej z liniami wskaźników; wszystkie podpisy zakryte, przy jednej linii znak zapytania",
         "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-oko-oryginal.webp"
-      }
+      },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-42",
@@ -1031,7 +1154,10 @@
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-oko-rogowka.webp",
         "alt": "Przekrój gałki ocznej z liniami wskaźników; wszystkie podpisy zakryte, przy jednej linii znak zapytania",
         "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-oko-oryginal.webp"
-      }
+      },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-43",
@@ -1059,7 +1185,10 @@
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-oko-slepa-plamka.webp",
         "alt": "Przekrój gałki ocznej z liniami wskaźników; wszystkie podpisy zakryte, przy jednej linii znak zapytania",
         "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-oko-oryginal.webp"
-      }
+      },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-44",
@@ -1088,7 +1217,10 @@
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-oko-siatkowka.webp",
         "alt": "Przekrój gałki ocznej z liniami wskaźników; wszystkie podpisy zakryte, przy jednej linii znak zapytania",
         "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-oko-oryginal.webp"
-      }
+      },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-45",
@@ -1116,7 +1248,10 @@
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-oko-teczowka.webp",
         "alt": "Przekrój gałki ocznej z liniami wskaźników; wszystkie podpisy zakryte, przy jednej linii znak zapytania",
         "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-oko-oryginal.webp"
-      }
+      },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-46",
@@ -1144,7 +1279,10 @@
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-oko-miesien-rzeskowy.webp",
         "alt": "Przekrój gałki ocznej z liniami wskaźników; wszystkie podpisy zakryte, przy jednej linii znak zapytania",
         "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-oko-oryginal.webp"
-      }
+      },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-47",
@@ -1172,7 +1310,10 @@
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-siatkowka-zwojowa.webp",
         "alt": "Schemat trzech warstw siatkówki z komórkami; podpisy po prawej zakryte, przy jednym znak zapytania",
         "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-siatkowka-oryginal.webp"
-      }
+      },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-48",
@@ -1200,7 +1341,10 @@
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-siatkowka-dwubiegunowa.webp",
         "alt": "Schemat trzech warstw siatkówki z komórkami; podpisy po prawej zakryte, przy jednym znak zapytania",
         "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-siatkowka-oryginal.webp"
-      }
+      },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-49",
@@ -1228,7 +1372,10 @@
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-siatkowka-czopek.webp",
         "alt": "Schemat trzech warstw siatkówki z komórkami; podpisy po prawej zakryte, przy jednym znak zapytania",
         "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-siatkowka-oryginal.webp"
-      }
+      },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-50",
@@ -1256,7 +1403,10 @@
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-siatkowka-precik.webp",
         "alt": "Schemat trzech warstw siatkówki z komórkami; podpisy po prawej zakryte, przy jednym znak zapytania",
         "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-siatkowka-oryginal.webp"
-      }
+      },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-51",
@@ -1284,7 +1434,10 @@
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-drogi-wzrokowe-cialo-kolankowate.webp",
         "alt": "Przekrój mózgu z drogą wzrokową od oka do tyłu mózgu; podpisy zakryte, przy jednym znak zapytania",
         "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-drogi-wzrokowe-oryginal.webp"
-      }
+      },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-52",
@@ -1312,7 +1465,10 @@
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-drogi-wzrokowe-kora-wzrokowa.webp",
         "alt": "Przekrój mózgu z drogą wzrokową od oka do tyłu mózgu; podpisy zakryte, przy jednym znak zapytania",
         "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-drogi-wzrokowe-oryginal.webp"
-      }
+      },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-53",
@@ -1339,7 +1495,10 @@
       "image": {
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-obraz-odwrocony.webp",
         "alt": "Schemat: wieża Eiffla, jej obraz w oku i obraz odbierany przez mózg"
-      }
+      },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     }
   ]
 }

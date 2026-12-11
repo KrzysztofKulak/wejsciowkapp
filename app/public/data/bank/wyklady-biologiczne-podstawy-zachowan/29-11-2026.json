@@ -25,7 +25,10 @@
       "explanation": "Akomodacja = zmiana krzywizny soczewki (mięsień rzęskowy), dzięki której ostro widzimy obiekty bliskie i dalekie.",
       "sourceExcerpt": "Notatki: „Akomodacja oka – zmiana krzywizny soczewki oka pozwala zmieniać ostrość”.",
       "difficulty": 1,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-02",
@@ -48,7 +51,10 @@
       "explanation": "Głębię oceniamy dzięki stereoskopii (dwa obrazy w korze), konwergencji oczu i wielkości obiektu na siatkówce. Częstość krytyczna dotyczy widzenia ruchu w czasie.",
       "sourceExcerpt": "Notatki: „Metoda wykrywania głębi – stereoskopia …, konwergencja gałek ocznych …, wielkość obiektu na siatkówce”.",
       "difficulty": 2,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-03",
@@ -71,7 +77,10 @@
       "explanation": "Stereoskopia – mózg porównuje nieco różne obrazy z obu oczu i z różnic odczytuje głębię.",
       "sourceExcerpt": "Notatki: „Stereoskopia – analiza na poziomie kory mózgowej nakładających się na siebie obrazów”.",
       "difficulty": 1,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-04",
@@ -94,7 +103,10 @@
       "explanation": "Gdyby obraz stał nieruchomo, fotoreceptory by się zaadaptowały i obraz by „zniknął”; mikroruchy zapewniają stałe pobudzenie.",
       "sourceExcerpt": "Notatki: „Oczopląs fizjologiczny – … zapobiega adaptacji czopków i pręcików do działającego bodźca, zapewnia stałe pobudzenie fotoreceptorów”.",
       "difficulty": 2,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-05",
@@ -117,7 +129,10 @@
       "explanation": "Pobudzenie fotoreceptorów trwa nieco dłużej niż sam obraz, więc przy dużej częstości (u człowieka kilkadziesiąt Hz) pojedyncze wrażenia zlewają się w obraz ciągły.",
       "sourceExcerpt": "Notatki: „Częstość krytyczna – pobudzenie fotoreceptorów … trwa nieco dłużej niż samo trwanie obrazu na siatkówce (widzimy w klatkach)”. Slajd 66: pojedyncze wrażenia zlewają się we wrażenie obrazu ciągłego.",
       "difficulty": 2,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-06",
@@ -140,7 +155,10 @@
       "explanation": "Krótkowzroczność – ognisko przed siatkówką → soczewka wklęsła; dalekowzroczność – za siatkówką → soczewka wypukła.",
       "sourceExcerpt": "Notatki: „Krótkowzroczność – ogniskowa soczewki wypada przed siatkówką → soczewka wklęsła; Dalekowzroczność – za siatkówką → soczewka wypukła”.",
       "difficulty": 1,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-07",
@@ -163,7 +181,10 @@
       "explanation": "Jaskra – wysokie ciśnienie wewnątrzgałkowe niszczy nerw wzrokowy i komórki zwojowe; zaćma – zmętnienie soczewki.",
       "sourceExcerpt": "Notatki: „Jaskra – uszkodzenie nerwu wzrokowego i komórek zwojowych siatkówki powodowane nadmiernym ciśnieniem wewnątrz gałki ocznej. Zaćma – zmętnienie soczewki”.",
       "difficulty": 1,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-08",
@@ -186,7 +207,10 @@
       "explanation": "Zaćma – soczewka mętnieje i przestaje przepuszczać światło; jaskra – uszkodzenie nerwu przez ciśnienie.",
       "sourceExcerpt": "Notatki: „Zaćma (katarakta) – zmętnienie soczewki prowadzące do ślepoty”.",
       "difficulty": 1,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-09",
@@ -209,7 +233,10 @@
       "explanation": "Fala dźwiękowa to fala ciśnienia – powstaje i rozchodzi się tylko w ośrodku sprężystym (np. powietrzu); w próżni nie ma czego ściskać.",
       "sourceExcerpt": "Slajd 73: „Fala dźwiękowa – fala ciśnienia – powstaje w ośrodku sprężystym (brak dźwięku w kosmosie)”.",
       "difficulty": 1,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-10",
@@ -232,7 +259,10 @@
       "explanation": "Wrażenie głośności rośnie jak logarytm natężenia – dlatego w akustyce używa się decybeli; zakres od progu słyszenia do granicy bólu jest ogromny.",
       "sourceExcerpt": "Notatki: „Odbiór bodźców słuchowych – subiektywne doznanie rośnie proporcjonalnie do logarytmu podniety. Stąd skala logarytmiczna”.",
       "difficulty": 2,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-11",
@@ -255,7 +285,10 @@
       "explanation": "Fala dźwiękowa ma niską energię, ale niesie informację o zagrożeniu – stąd silne reakcje autonomiczne na hałas.",
       "sourceExcerpt": "Notatki: „Informacje głównie o niebezpieczeństwie – pobudzanie układu wegetatywnego”.",
       "difficulty": 2,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-12",
@@ -278,7 +311,10 @@
       "explanation": "Ucho zewnętrzne chroni błonę bębenkową przed urazami i wysychaniem; woskowina zapewnia jej wilgotność. Kształt przewodu działa jak rezonator.",
       "sourceExcerpt": "Notatki: „Woskowina zapewnia wilgotność błonie bębenkowej”. Slajd 80: ucho zewnętrzne – ochrona przed uszkodzeniem i wysychaniem błony bębenkowej.",
       "difficulty": 1,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-13",
@@ -301,7 +337,10 @@
       "explanation": "Kanał jest zwykle zamknięty; otwiera się przy połykaniu, ziewaniu i dmuchaniu nosa, wyrównując ciśnienie po obu stronach błony bębenkowej.",
       "sourceExcerpt": "Notatki: „kanał słuchowo-gardłowy – otwiera się przy połykaniu, ziewaniu, nadciśnieniu w trakcie czyszczenia nosa”.",
       "difficulty": 1,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-14",
@@ -324,7 +363,10 @@
       "explanation": "Reakcja na nagły hałas: zgięcie ramion i kolan, nachylenie tułowia, otwarcie ust z grymasem, zamknięcie powiek – postawa ochronna.",
       "sourceExcerpt": "Notatki: „Reakcja na nagły hałas – zgięcie ramion i kolan, nachylenie tułowia, otwieranie ust i grymas, zamknięcie powiek”.",
       "difficulty": 1,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-15",
@@ -347,7 +389,10 @@
       "explanation": "Bardzo głośne dźwięki zaburzają czucie bólu (audioanalgezja); przy dużym natężeniu pojawiają się też oczopląs, ból głowy, zaburzenia równowagi.",
       "sourceExcerpt": "Notatki: „zaburzenie czucia bólu: audioanalgezja”.",
       "difficulty": 2,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-16",
@@ -370,7 +415,10 @@
       "explanation": "Niskie dźwięki przechodzą przez głowę prawie bez strat, więc różnicy natężenia brak – zostaje różnica czasu. Dla wysokich (> 1 kHz) głowa robi „cień” i porównuje się natężenie.",
       "sourceExcerpt": "Notatki: „Przy tonach mniejszych niż 1 kHz – układ nerwowy mierzy czas … (bo niskie dźwięki wytracają mniej energii gdy przechodzą przez ciało); przy większych – porównanie natężenia”.",
       "difficulty": 3,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-17",
@@ -393,7 +441,10 @@
       "explanation": "Adaptacja – stopniowy spadek wrażliwości w trakcie działania bodźca; zmęczenie – czasowa utrata czułości po jego wyłączeniu (spadek wrażliwości receptorów).",
       "sourceExcerpt": "Slajdy 104–105: „Adaptacja słuchu – stopniowy spadek wrażliwości słuchu na dany bodziec w trakcie działania podniety. Zmęczenie słuchu – czasowa utrata czułości słuchu po wyłączeniu bodźca”.",
       "difficulty": 2,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-18",
@@ -416,7 +467,10 @@
       "explanation": "Łój uchodzi do mieszka włosowego; jego kwaśny odczyn chroni przed drobnoustrojami. Zatykanie i zakażenie ujść gruczołów łojowych to trądzik.",
       "sourceExcerpt": "Slajd 112–113: „Gruczoły łojowe – wydzielina ma odczyn kwaśny, stanowi ochronę przed bakteriami i drobnoustrojami. Trądzik – zatykanie i infekcja kanałów ujściowych”.",
       "difficulty": 1,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-19",
@@ -439,7 +493,10 @@
       "explanation": "Najwięcej receptorów – nos, opuszki palców, wargi; najmniej – uda, grzbiet, ramiona. Im gęściej, tym większa czułość dotyku.",
       "sourceExcerpt": "Slajd 117: „Największe zagęszczenie receptorów skóry jest na nosie, opuszkach palców, wargach. Najmniej receptorów jest na udach, grzbiecie, ramionach”.",
       "difficulty": 1,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-20",
@@ -462,7 +519,10 @@
       "explanation": "Włókna z mieliną – szybki, ostry, dobrze umiejscowiony ból; bezmielinowe typu C – wolny, piekący, rozlany ból, także z narządów wewnętrznych.",
       "sourceExcerpt": "Notatki: „bezmielinowe (włókna typu C) – ból piekący, rozlany, trudny do umiejscowienia. Tą drogą przewodzone są impulsy z organów trzewnych”.",
       "difficulty": 2,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-21",
@@ -485,7 +545,10 @@
       "explanation": "Uszkodzenie tkanki aktywuje enzymy → powstają kininy (bradykinina) → depolaryzują nocyceptory. Maksymalny ból pojawia się już przy dwukrotnie wyższej energii od progowej.",
       "sourceExcerpt": "Notatki: „W uszkodzonych tkankach → aktywacja enzymów → powstanie kinin (np. bradykinina) → powoduje depolaryzację nocyceptorów”.",
       "difficulty": 2,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-22",
@@ -508,7 +571,10 @@
       "explanation": "Pięć smaków: słodki, słony, kwaśny, gorzki i umami (białka). Ostry to nie smak, tylko pobudzenie receptorów bólu.",
       "sourceExcerpt": "Notatki: „Gorzki, Słony, Słodki, Umami – obecność białek w pokarmie, Kwaśny”.",
       "difficulty": 1,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-23",
@@ -531,7 +597,10 @@
       "explanation": "Umami – „piąty smak”; receptor reszt aminokwasowych, reaguje np. na glutaminian sodu – sygnał białka w jedzeniu.",
       "sourceExcerpt": "Slajdy 145–147: „Smak umami – informuje o obecności białek w pokarmie; receptor reszt aminokwasowych; reaguje m.in. na glutaminian sodu”.",
       "difficulty": 1,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-24",
@@ -554,7 +623,10 @@
       "explanation": "Najmniej wrażliwi jesteśmy na słodki, najbardziej na gorzki (wykrywamy go w ogromnym rozcieńczeniu) – to ochrona przed truciznami. Słodki sygnalizuje energię.",
       "sourceExcerpt": "Notatki: „Najmniejsza wrażliwość: słodki, największa wrażliwość: gorzki”. Slajd 137: smak gorzki – „zły”, wiele trucizn jest gorzkich; dzięki temu możemy ich unikać.",
       "difficulty": 2,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-25",
@@ -577,7 +649,10 @@
       "explanation": "Nie ma komórek smakowych dla ostrości – kapsaicyna i podobne związki pobudzają receptory bólowe w języku.",
       "sourceExcerpt": "Slajd 148: „Smak ostry – nie ma specyficznych komórek smakowych … substancje chemiczne zawarte w pokarmie pobudzają receptory bólowe na języku”.",
       "difficulty": 1,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-26",
@@ -600,7 +675,10 @@
       "explanation": "Kubki (z pręcikowatych komórek smakowych) odnawiają się co 7–10 dni; każdy może odbierać różne smaki. U dorosłych są na języku, u dzieci także na policzkach.",
       "sourceExcerpt": "Notatki: „Zużywają się i wymieniają co 7–10 dni. Jeden kubek może odbierać różne smaki. U dorosłych: język; u dzieci: także na policzkach, nosie”.",
       "difficulty": 2,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-27",
@@ -623,7 +701,10 @@
       "explanation": "Jony Na⁺ wchodzą do komórki i ją depolaryzują (słony); jony H⁺ zamykają kanały potasowe – K⁺ nie wypływa i błona się depolaryzuje (kwaśny).",
       "sourceExcerpt": "Slajd 152: „Słony – receptory Na: jony Na powodują depolaryzację; Kwaśny – zamykają się kanały potasu, co powoduje depolaryzację”.",
       "difficulty": 3,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-28",
@@ -646,7 +727,10 @@
       "explanation": "Wrażenie smaku tworzy wiele zmysłów naraz – faktura, zapach, temperatura, kolor, ostrość, a nawet dźwięk; bez węchu wiele pokarmów trudno rozpoznać.",
       "sourceExcerpt": "Notatki: „Na wrażenia smakowe składa się wiele czynników: faktura, zapach, temperatura, kolor, ostrość, dźwięk”.",
       "difficulty": 1,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-29",
@@ -669,7 +753,10 @@
       "explanation": "Adaptacja węchowa jest bardzo szybka – częstość impulsów spada niemal natychmiast przy stałym bodźcu.",
       "sourceExcerpt": "Notatki: „Adaptacja zmysłu powonienia – jest bardzo szybka”.",
       "difficulty": 1,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-30",
@@ -692,7 +779,10 @@
       "explanation": "Już po kilkudziesięciu minutach z noworodkiem większość matek odróżnia własne dziecko od innych po zapachu – węch buduje więź.",
       "sourceExcerpt": "Notatki: „Funkcje węchu: diada matka–niemowlę – funkcja emocjonalna”. Slajd 160: matki odróżniają własne dziecko od innych niemowląt na podstawie zapachu.",
       "difficulty": 1,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-31",
@@ -715,7 +805,10 @@
       "explanation": "Choroba lokomocyjna wynika z rozdźwięku między zmysłami: błędnik informuje o ruchu, wzrok o jego braku.",
       "sourceExcerpt": "Notatki: „Choroba lokomocyjna – rozdźwięk między zmysłami → odczucie ruchu przy jego postrzeganym braku”. Slajd 166: przykład kajuty na statku.",
       "difficulty": 1,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-32",
@@ -738,7 +831,10 @@
       "explanation": "Kołysanie drażni błędnik, co daje poczucie bezpieczeństwa – dlatego dzieci z chorobą sierocą kołyszą się i obejmują same siebie.",
       "sourceExcerpt": "Notatki: „Kołysanie – poczucie bezpieczeństwa”. Slajd 167: drażnienie błędnika daje poczucie bezpieczeństwa; u osób z chorobą sieroca objawami są kołysanie się i obejmowanie samego siebie.",
       "difficulty": 2,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-33",
@@ -761,7 +857,10 @@
       "explanation": "Dotyk (u zwierząt lizanie i iskanie przez matkę) zmienia ekspresję genów osi HPA; jego brak daje nadmierne reakcje stresowe.",
       "sourceExcerpt": "Notatki: „Lizanie i iskanie przez matkę wpływa na oś HPA i jej reaktywność na stres. Brak bliskości → nieodpowiednie reakcje na stres (silniejsze) (czynnik epigenetyczny)”.",
       "difficulty": 2,
-      "status": "ok"
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-34",
@@ -788,7 +887,10 @@
       "image": {
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-akomodacja.webp",
         "alt": "Dwa schematy oka: A – równoległe promienie z daleka, B – rozbieżne promienie z bliskiego punktu; w B soczewka jest grubsza"
-      }
+      },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-35",
@@ -815,7 +917,10 @@
       "image": {
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-dalekowzrocznosc.webp",
         "alt": "Dwa schematy oka: górny – promienie skupiają się za siatkówką, dolny – przed okiem soczewka korekcyjna"
-      }
+      },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-36",
@@ -843,7 +948,10 @@
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-ucho-srodkowe-strzemiaczko.webp",
         "alt": "Schemat ucha środkowego z kosteczkami słuchowymi; podpisy zakryte, przy jednej strzałce znak zapytania",
         "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-ucho-srodkowe-oryginal.webp"
-      }
+      },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-37",
@@ -871,7 +979,10 @@
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-ucho-srodkowe-kowadelko.webp",
         "alt": "Schemat ucha środkowego z kosteczkami słuchowymi; podpisy zakryte, przy jednej strzałce znak zapytania",
         "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-ucho-srodkowe-oryginal.webp"
-      }
+      },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-38",
@@ -899,7 +1010,10 @@
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-ucho-srodkowe-kanal.webp",
         "alt": "Schemat ucha środkowego z kosteczkami słuchowymi; podpisy zakryte, przy jednej strzałce znak zapytania",
         "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-ucho-srodkowe-oryginal.webp"
-      }
+      },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-39",
@@ -927,7 +1041,10 @@
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-slimak-podstawna-x.webp",
         "alt": "Przekrój kanału ślimaka; podpisy zakryte, strzałka od znaku zapytania wskazuje błonę pod narządem Cortiego",
         "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-slimak-podstawna-oryginal.webp"
-      }
+      },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-40",
@@ -955,7 +1072,10 @@
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-slimak-reissner-x.webp",
         "alt": "Przekrój kanału ślimaka; podpisy zakryte, strzałka od znaku zapytania wskazuje cienką błonę nad przewodem środkowym",
         "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-slimak-reissner-oryginal.webp"
-      }
+      },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-41",
@@ -983,7 +1103,10 @@
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-blona-podstawna-x.webp",
         "alt": "Schemat błony podstawnej rozwiniętej jak klawiatura; opisy jej końców zakryte, przy podstawie znak zapytania",
         "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-blona-podstawna-oryginal.webp"
-      }
+      },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-42",
@@ -1011,7 +1134,10 @@
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-narzad-cortiego-komorki-wloskowate.webp",
         "alt": "Powiększenie narządu Cortiego; podpisy zakryte, przy jednej strzałce znak zapytania",
         "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-narzad-cortiego-oryginal.webp"
-      }
+      },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-43",
@@ -1039,7 +1165,10 @@
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-narzad-cortiego-blona-pokrywowa.webp",
         "alt": "Powiększenie narządu Cortiego; podpisy zakryte, przy jednej strzałce znak zapytania",
         "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-narzad-cortiego-oryginal.webp"
-      }
+      },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-44",
@@ -1067,7 +1196,10 @@
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-skora-gruczol-lojowy.webp",
         "alt": "Przekrój skóry z włosami i gruczołami; podpisy zakryte, przy jednej linii znak zapytania",
         "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-skora-oryginal.webp"
-      }
+      },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-45",
@@ -1095,7 +1227,10 @@
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-skora-miesien-wlosa.webp",
         "alt": "Przekrój skóry z włosami i gruczołami; podpisy zakryte, przy jednej linii znak zapytania",
         "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-skora-oryginal.webp"
-      }
+      },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-46",
@@ -1123,7 +1258,10 @@
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-mechanoreceptory-pacini.webp",
         "alt": "Przekrój skóry z czterema powiększonymi receptorami; nazwy receptorów zakryte, przy jednej znak zapytania",
         "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-mechanoreceptory-oryginal.webp"
-      }
+      },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-47",
@@ -1151,7 +1289,10 @@
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-mechanoreceptory-meissner.webp",
         "alt": "Przekrój skóry z czterema powiększonymi receptorami; nazwy receptorów zakryte, przy jednej znak zapytania",
         "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-mechanoreceptory-oryginal.webp"
-      }
+      },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-48",
@@ -1179,7 +1320,10 @@
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-mechanoreceptory-ruffini.webp",
         "alt": "Przekrój skóry z czterema powiększonymi receptorami; nazwy receptorów zakryte, przy jednej znak zapytania",
         "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-mechanoreceptory-oryginal.webp"
-      }
+      },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-49",
@@ -1207,7 +1351,10 @@
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-mechanoreceptory-merkel.webp",
         "alt": "Przekrój skóry z czterema powiększonymi receptorami; nazwy receptorów zakryte, przy jednej znak zapytania",
         "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-mechanoreceptory-oryginal.webp"
-      }
+      },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-50",
@@ -1235,7 +1382,10 @@
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-przeczulica-serce.webp",
         "alt": "Sylwetka człowieka z zakreskowanymi polami skóry; nazwy narządów zakryte, przy polu na klatce i lewej ręce znak zapytania",
         "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-przeczulica-oryginal.webp"
-      }
+      },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-51",
@@ -1263,7 +1413,10 @@
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-kubek-smakowy-komorki.webp",
         "alt": "Schemat kubka smakowego w kształcie cebuli; podpisy zakryte, przy jednym znak zapytania",
         "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-kubek-smakowy-oryginal.webp"
-      }
+      },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-52",
@@ -1291,7 +1444,10 @@
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-kubek-smakowy-otwor.webp",
         "alt": "Schemat kubka smakowego w kształcie cebuli; podpisy zakryte, przy jednym znak zapytania",
         "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-kubek-smakowy-oryginal.webp"
-      }
+      },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-53",
@@ -1318,7 +1474,10 @@
       "image": {
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-adaptacja-wechu.webp",
         "alt": "Wykres: częstość potencjałów czynnościowych po zadziałaniu stałego bodźca węchowego – gwałtowny szczyt i szybki spadek"
-      }
+      },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-54",
@@ -1345,7 +1504,10 @@
       "image": {
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-mapa-jezyka.webp",
         "alt": "Popularna mapa języka z rejonami słodkiego, słonego, kwaśnego i gorzkiego, przekreślona znakiem zakazu"
-      }
+      },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-55",
@@ -1373,7 +1535,10 @@
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-droga-wechowa-opuszka.webp",
         "alt": "Schemat drogi węchowej od nabłonka nosa przez kość do mózgu; podpisy zakryte, przy jednym znak zapytania",
         "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-droga-wechowa-oryginal.webp"
-      }
+      },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-56",
@@ -1401,7 +1566,10 @@
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-droga-wechowa-receptory.webp",
         "alt": "Schemat drogi węchowej od nabłonka nosa przez kość do mózgu; podpisy zakryte, przy jednym znak zapytania",
         "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-droga-wechowa-oryginal.webp"
-      }
+      },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-57",
@@ -1429,7 +1597,10 @@
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-blednik-kanal.webp",
         "alt": "Schemat błędnika błoniastego; podpisy zakryte, przy jednym znak zapytania",
         "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-blednik-oryginal.webp"
-      }
+      },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-58",
@@ -1457,7 +1628,10 @@
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-blednik-woreczek.webp",
         "alt": "Schemat błędnika błoniastego; podpisy zakryte, przy jednym znak zapytania",
         "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-blednik-oryginal.webp"
-      }
+      },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     },
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-59",
@@ -1485,7 +1659,10 @@
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-obrot-glowy-x.webp",
         "alt": "Głowa widziana z góry przy obrocie, z kanałami półkolistymi w obu uszach; opisy zakryte, przy jednym znak zapytania",
         "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-obrot-glowy-oryginal.webp"
-      }
+      },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
     }
   ]
 }

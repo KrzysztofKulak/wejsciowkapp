@@ -1,4 +1,4 @@
-> Zakres: całe **Fiszki Profesora** (8 rozdziałów: organizacja i neuron, mięśnie i rdzeń, mózgowie, układ autonomiczny, zmysły, hormony, krążenie i oddychanie, genetyka i płeć). Pełne ściągi są przy każdym rozdziale książki – tu tylko **pary, które najłatwiej pomylić**.
+> Zakres: całe **Fiszki Profesora** (8 rozdziałów: organizacja i neuron, mięśnie i rdzeń, mózgowie, układ autonomiczny, zmysły, hormony, krążenie i oddychanie, genetyka i płeć) oraz wykłady **„Układ nerwowy (cz. 2)”** i **„29.11.2026”** (pamięć, rytm dobowy, wzrok, słuch, skóra, smak, węch, równowaga – z pytaniami z obrazkami ze slajdów). Pełne ściągi są przy każdym rozdziale – tu tylko **pary, które najłatwiej pomylić**.
 
 ## Najczęstsze pułapki
 
@@ -41,3 +41,15 @@
 | Angelman / Prader-Willi | delecja 15q11 **od matki** / **od ojca** (imprinting) |
 | XXY / X0 / XYY | **Klinefelter** / **Turner** / Jacobs |
 | korelacja pasywna / reaktywna / aktywna | geny + środowisko od rodziców / inni reagują na genotyp / sami wybieramy środowisko |
+| amnezja następcza / wsteczna | nie zapamiętujesz **nowego** / brak pamięci **sprzed** urazu |
+| pamięć opisowa / nieopisowa | fakty i zdarzenia / umiejętności, nawyki, warunkowanie, priming |
+| hipokamp / ciało migdałowate / zwoje podstawy (pamięć) | przestrzenna / emocji / proceduralna |
+| SCN / szyszynka | **zegar** rytmu dobowego / wydziela **melatoninę** |
+| plamka żółta / ślepa | najwięcej czopków, ostro / wyjście nerwu, **brak fotoreceptorów** |
+| krótkowzroczność / dalekowzroczność | ognisko **przed** siatkówką → soczewka **wklęsła** / **za** siatkówką → **wypukła** |
+| jaskra / zaćma | ciśnienie niszczy **nerw wzrokowy** / **zmętnienie soczewki** |
+| podstawa / wierzchołek błony podstawnej | tony **wysokie** / **niskie** |
+| adaptacja / zmęczenie słuchu | spadek czułości **w trakcie** bodźca / **po** jego wyłączeniu |
+| receptory Merkela / Ruffiniego | **stały nacisk** / **rozciąganie** skóry |
+| smak ostry / umami | **receptory bólu**, nie smak / **białka** (glutaminian) |
+| kanały półkoliste / woreczek i łagiewka | **obrót** głowy / **położenie** głowy |

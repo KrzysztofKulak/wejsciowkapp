@@ -553,7 +553,7 @@
       "id": "egzamin-z-biologicznych-podstaw-zachowan",
       "title": "Egzamin z Biologicznych Podstaw Zachowań",
       "tag": "Egzamin z Biologicznych Podstaw Zachowań",
-      "questionCount": 181,
+      "questionCount": 293,
       "sources": [
         {
           "bookId": "fiszki-profesora",
@@ -594,8 +594,21 @@
           "bookId": "fiszki-profesora",
           "chapterId": "zmysly",
           "questionCount": 29
+        },
+        {
+          "bookId": "wyklady-biologiczne-podstawy-zachowan",
+          "chapterId": "29-11-2026",
+          "questionCount": 59,
+          "imageCount": 26
+        },
+        {
+          "bookId": "wyklady-biologiczne-podstawy-zachowan",
+          "chapterId": "uklad-nerwowy-cz-2",
+          "questionCount": 53,
+          "imageCount": 23
         }
       ],
+      "imageCount": 49,
       "cheatsheet": true
     },
     {
