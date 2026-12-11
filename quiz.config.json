@@ -112,6 +112,68 @@
           "pages": "23-26"
         }
       ]
+    },
+    {
+      "pdf": "/Users/krzysztofk/Documents/Studia/Studia - literatura/Historia/Collis - The European Iron Age (1984).pdf",
+      "title": "The European Iron Age (J. Collis)",
+      "id": "ksiazka-collis-european-iron-age",
+      "chapters": [
+        {
+          "title": "1. Postawy wobec przeszłości (Attitudes to the Past)",
+          "pages": "10-26"
+        },
+        {
+          "title": "2. Stary porządek (The Old Order)",
+          "pages": "27-39"
+        },
+        {
+          "title": "3. Przebudzenie na Wschodzie (Reawakening in the East)",
+          "pages": "40-62"
+        },
+        {
+          "title": "4. Eksplozja handlu (The Trade Explosion)",
+          "pages": "63-103"
+        },
+        {
+          "title": "5. Odwrócenie trendu, 500–250 p.n.e. (The Tide Turns)",
+          "pages": "104-139"
+        },
+        {
+          "title": "6. Ożywienie gospodarcze (The Economic Revival)",
+          "pages": "140-158"
+        },
+        {
+          "title": "7. Imperium rzymskie i poza nim (The Roman Empire and Beyond)",
+          "pages": "159-181"
+        }
+      ]
+    },
+    {
+      "pdf": "/Users/krzysztofk/Documents/Studia/Studia - literatura/Historia/McKitterick - Charlemagne. The Formation of a European Identity (2008).pdf",
+      "title": "Charlemagne: The Formation of a European Identity (R. McKitterick)",
+      "id": "ksiazka-mckitterick-charlemagne",
+      "chapters": [
+        {
+          "title": "1. Wizerunki Karola Wielkiego (Representations of Charlemagne)",
+          "pages": "21-76"
+        },
+        {
+          "title": "2. Pipinidzi, Arnulfingowie i Agilolfingowie: powstanie dynastii",
+          "pages": "77-156"
+        },
+        {
+          "title": "3. Dwór królewski (The royal court)",
+          "pages": "157-233"
+        },
+        {
+          "title": "4. Król i królestwo: komunikacja i tożsamości",
+          "pages": "234-311"
+        },
+        {
+          "title": "5. Correctio, wiedza i władza",
+          "pages": "312-400"
+        }
+      ]
     }
   ],
   "chapterPattern": "(Rozdz(?:ia[łl])?\\.?\\s+\\d+|Wykład\\s+\\d+|str\\.\\s*\\d+(?:\\s*[–-]\\s*\\d+)?|slajdy\\s+\\d+(?:\\s*[–-]\\s*\\d+)?)",
@@ -127,7 +189,9 @@
     "prezentacja-psychoanaliza-w-wydaniu-freudowskim": "prezentacja-psychoanaliza-freudowska",
     "wyklady-biologiczne-podstawy-zachowan": "wyklady-biologiczne-podstawy-zachowan",
     "cwiczenia-biologiczne-podstawy-zachowan": "cwiczenia-biologiczne-podstawy-zachowan",
-    "prezentacja-teoria-konstruktow-osobistych-kelly-ego": "prezentacja-teoria-konstruktow-kelly"
+    "prezentacja-teoria-konstruktow-osobistych-kelly-ego": "prezentacja-teoria-konstruktow-kelly",
+    "the-european-iron-age-j-collis": "collis-european-iron-age",
+    "charlemagne-the-formation-of-a-european-identity-r-mckitterick": "mckitterick-charlemagne"
   },
   "subjects": [
     {
@@ -179,6 +243,14 @@
       "books": [
         "angielski-b2-gramatyka"
       ]
+    },
+    {
+      "id": "historia-europy",
+      "title": "Historia Europy",
+      "books": [
+        "collis-european-iron-age",
+        "mckitterick-charlemagne"
+      ]
     }
   ],
   "semesters": [
@@ -190,7 +262,8 @@
         "wprowadzenie-do-psychologii-spolecznej",
         "podstawowe-umiejetnosci-psychologiczne",
         "biologiczne-podstawy-zachowan",
-        "angielski-b2"
+        "angielski-b2",
+        "historia-europy"
       ]
     }
   ],
@@ -218,7 +291,9 @@
       "id": "historia",
       "title": "Historia",
       "icon": "🏛️",
-      "subjects": []
+      "subjects": [
+        "historia-europy"
+      ]
     }
   ]
 }

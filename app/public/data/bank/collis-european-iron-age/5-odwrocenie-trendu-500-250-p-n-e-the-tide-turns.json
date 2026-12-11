@@ -1,0 +1,676 @@
+{
+  "bookId": "collis-european-iron-age",
+  "bookTitle": "The European Iron Age (J. Collis)",
+  "chapterId": "5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns",
+  "chapterTitle": "5. Odwrócenie trendu, 500–250 p.n.e. (The Tide Turns)",
+  "sourceHash": "5903fea1cfc5e0f686ef7d41f0b318bb97fda88e",
+  "questions": [
+    {
+      "id": "collis-european-iron-age-5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns-01",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns",
+      "stems": [
+        "Jak Collis opisuje kierunek kontaktów między światem klasycznym a Europą Umiarkowaną po 500 r. p.n.e.?"
+      ],
+      "correct": [
+        "handel słabnie, a inicjatywa przechodzi na północ"
+      ],
+      "distractors": [
+        "handel osiąga szczyt dzięki ateńskiej demokracji",
+        "Grecy zakładają liczne kolonie nad Renem",
+        "Rzym podbija całą Europę Środkową",
+        "kontakty całkowicie ustają aż do czasów Rzymu",
+        "Etruskowie przejmują władzę nad Galią",
+        "Fenicjanie monopolizują handel z Celtami"
+      ],
+      "explanation": "Paradoksalnie w klasycznym V wieku handel z „barbarzyńcami” maleje; bodziec do kontaktów płynie z północy Alp, a kulminacją są wędrówki Galów.",
+      "sourceExcerpt": "„the decades after 500 BC saw trade diminishing. What contact there was seems to have been stimulated from north of the Alps, culminating in the invasions of Galli, Celtae and Galatae into Italy, Greece and Asia Minor.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns-02",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns",
+      "stems": [
+        "Jakie elementy stały się w V w. p.n.e. częścią greckiego wyobrażenia o mieście?"
+      ],
+      "correct": [
+        "teatr, gimnazjon, łaźnie, świątynie i sale zgromadzeń"
+      ],
+      "distractors": [
+        "tylko mury obronne i pałac władcy",
+        "kanały w miejsce ulic, jak w Wenecji",
+        "amfiteatry dla walk gladiatorów",
+        "cmentarze w samym centrum miasta",
+        "targ niewolników jako jedyny plac",
+        "obronne zamki rodów arystokratycznych"
+      ],
+      "explanation": "Teatr, rekreacja, sofiści, kulty państwowe i budynki polityczno-sądowe – podział na miasto i wieś zinstytucjonalizował się na trwałe.",
+      "sourceExcerpt": "„From this time onwards the theatre was part of the Greek concept of what urban life should be … Assembly halls served the developing needs of political, administrative and judiciary functions … The divide between town and country had become irrevocably institutionalised.”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns-03",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns",
+      "stems": [
+        "Gdzie i kiedy pojawiły się pierwsze monety?"
+      ],
+      "correct": [
+        "w Azji Mniejszej (Lidia) w VII w. p.n.e."
+      ],
+      "distractors": [
+        "w Atenach w V w. p.n.e., ze srebra z Laurion",
+        "w Egipcie już w II tysiącleciu p.n.e.",
+        "w Rzymie królewskim w VIII w. p.n.e.",
+        "w fenickim Tyrze w X w. p.n.e.",
+        "w Galii w okresie La Tène",
+        "w Mykenach jeszcze przed 1200 r. p.n.e."
+      ],
+      "explanation": "Pierwsze monety (ok. 650–600 r. p.n.e.) bito z elektronu (stop złota i srebra); tradycja łączy je z Lidią i Krezusem. W Grecji normą stało się srebro.",
+      "sourceExcerpt": "„the major step of producing a small ingot of precious metal of known weight and purity, and stamping it with a design to indicate its value, and who stood as surety for its value, was an innovation of the seventh century BC in Asia Minor, traditionally the kingdom of Croesus, Lydia.”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns-04",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns",
+      "stems": [
+        "Dlaczego w Atenach pod koniec V w. p.n.e. zaczęto bić monety niskich nominałów (np. obole)?"
+      ],
+      "correct": [
+        "bo państwo płaciło drobne kwoty sędziom i robotnikom"
+      ],
+      "distractors": [
+        "bo nagle zabrakło srebra w kopalniach Laurion",
+        "bo kupcy żądali monet do handlu zagranicznego",
+        "bo Persowie narzucili Atenom swój system",
+        "bo zakazano bicia monet ze złota",
+        "bo drobne monety były tańsze w produkcji",
+        "bo chciano upamiętnić zwycięstwa nad Persją"
+      ],
+      "explanation": "Tetradrachmy z sową służyły do płac żołnierzy, wioślarzy i budów; dopiero potrzeba drobnych wypłat stworzyła drobną monetę – a ta wtórnie umożliwiła handel detaliczny.",
+      "sourceExcerpt": "„By the end of the fifth century this system was found not to be sufficiently flexible. Jurors, workmen, and others engaged in part-time activities on behalf of the state required smaller payments, and so lower-value coins such as the obol appeared.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns-05",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns",
+      "stems": [
+        "Co nowego wniosła wymiana za pomocą drobnej monety?"
+      ],
+      "correct": [
+        "bezosobowy handel między obcymi – rynek detaliczny"
+      ],
+      "distractors": [
+        "wymianę darów między krewnymi i przyjaciółmi",
+        "redystrybucję dóbr przez pałac władcy",
+        "barter zboża na wino między rolnikami",
+        "trybut płacony przez sprzymierzone miasta",
+        "wymianę w świątyniach za pośrednictwem kapłanów",
+        "handel prowadzony wyłącznie z Persją"
+      ],
+      "explanation": "Wcześniejsze formy wymiany wymagały relacji osobistej; moneta przyjmowana według wartości nominalnej pozwoliła handlować obcym sobie ludziom.",
+      "sourceExcerpt": "„this form of exchange could be entirely impersonal, between two strangers who would mutually accept the coin at its face value as a medium of exchange. The retail market had been born”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns-06",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns",
+      "stems": [
+        "Jaki ślad dawnego porządku Collis widzi w poglądach Arystotelesa na ustalanie ceny?"
+      ],
+      "correct": [
+        "uwzględnianie statusu kontrahenta – ślad wymiany darów"
+      ],
+      "distractors": [
+        "wiarę, że cenę ustalają wyłącznie podaż i popyt",
+        "zakaz handlu z cudzoziemcami w polis",
+        "uznawanie wyłącznie złota za prawdziwy pieniądz",
+        "przekonanie, że ceny ustala król lub tyran",
+        "postulat zniesienia monety w państwie idealnym",
+        "wiarę w wyższość handlu barterowego"
+      ],
+      "explanation": "W IV w. nowy porządek był już przyjęty, ale pełnej gospodarki rynkowej z wahaniami cen według podaży i popytu jeszcze nie było.",
+      "sourceExcerpt": "„One of the factors which Aristotle considered important in fixing price was the status of the individual with whom one was trading, a throw-back to the concept of ‘gift exchange’ with relatives and trading partners.”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns-07",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns",
+      "stems": [
+        "Jaka zmiana gospodarcza zaszła w Atenach w V w. p.n.e.?"
+      ],
+      "correct": [
+        "Ateny zaczęły zależeć od importu zboża"
+      ],
+      "distractors": [
+        "Ateny zaczęły eksportować zboże do Egiptu",
+        "porzucono handel na rzecz rolnictwa",
+        "nadwyżkę ludności wysyłano do nowych kolonii",
+        "Ateny przestały bić własną monetę",
+        "zamknięto wyczerpane kopalnie w Laurion",
+        "zboże sprowadzano wyłącznie z Galii"
+      ],
+      "explanation": "Kolonizacja się skończyła, a ludność wchłaniał handel i rzemiosło; Ateny skapitulowały w wojnie peloponeskiej, gdy Sparta odcięła statkom ze zbożem Dardanele.",
+      "sourceExcerpt": "„No longer were all the trading cities self-sufficient in grain; increasingly they relied on the importation of grain, especially from the Greek colonies on the Black Sea.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns-08",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns",
+      "stems": [
+        "Jak Związek Delijski przekształcił się w V w. p.n.e.?"
+      ],
+      "correct": [
+        "z ligi przeciw Persji w imperium Aten"
+      ],
+      "distractors": [
+        "w demokratyczną federację równych miast",
+        "w królestwo macedońskie Filipa II",
+        "w związek miast etruskich w Italii",
+        "w ligę skierowaną przeciw Atenom",
+        "w lenną prowincję królów perskich",
+        "w luźny związek religijny bez polityki"
+      ],
+      "explanation": "Ligi powstawały przeciw wspólnemu wrogowi; proces tworzenia większych organizacji kulminował w imperium Filipa i Aleksandra.",
+      "sourceExcerpt": "„the Delian League headed by Athens to free Greek cities from Persian control, was, step by step through the fifth century, changed into a maritime empire controlled by Athens to whom the members sent tribute.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns-09",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns",
+      "stems": [
+        "W czym Etruskowie szczególnie celowali w dziedzinie infrastruktury?"
+      ],
+      "correct": [
+        "w odwadnianiu (cunicula, Cloaca Maxima) i budowie dróg"
+      ],
+      "distractors": [
+        "w budowie teatrów i świątyń monumentalnych",
+        "w budowie akweduktów na wysokich łukach",
+        "w budowie latarni morskich i falochronów",
+        "w kopaniu kanałów żeglownych między miastami",
+        "w budowie piramid grobowych dla władców",
+        "w budowie kamiennych amfiteatrów"
+      ],
+      "explanation": "Podziemne kanały polne (cunicula) kute w wapieniu, Cloaca Maxima w Rzymie (VI w.), siatka ulic w nowych fundacjach (Marzabotto); budowa dróg poprzedza rzymską.",
+      "sourceExcerpt": "„Drainage was one aspect at which the Etruscans excelled … the cunicula cut for several kilometres through solid limestone … the great sewer, the Cloaca Maxima, was built in the sixth century … Road construction … had its ancestry in Etruria.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns-10",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns",
+      "stems": [
+        "Jaki układ miał etruski Marzabotto z V w. p.n.e.?"
+      ],
+      "correct": [
+        "regularną siatkę ulic i dzielnice rzemieślnicze"
+      ],
+      "distractors": [
+        "nieregularny, organiczny, zależny od terenu",
+        "kolisty, z ulicami wokół pałacu władcy",
+        "sieć kanałów zamiast utwardzonych ulic",
+        "kilka wiosek rozrzuconych na płaskowyżu",
+        "układ obozu wojskowego bez domów",
+        "jedną długą ulicę biegnącą wzdłuż rzeki"
+      ],
+      "explanation": "Większość miast etruskich rosła organicznie z wiosek (jak Veii); nowe fundacje VI–V w. (Marzabotto, Spina) były planowane – główne ulice 15 m szerokości.",
+      "sourceExcerpt": "„it was early in the following century that the town was formally laid out. The street system was rectilinear, with major roads 15m in width, minor ones 5m wide.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns-11",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns",
+      "stems": [
+        "Co zmieniło sytuację doliny Padu na przełomie VI i V w. p.n.e.?"
+      ],
+      "correct": [
+        "otwarcie Adriatyku dla Greków i ekspansja Etrusków"
+      ],
+      "distractors": [
+        "najazd Scytów przybyłych ze stepów",
+        "założenie Marsylii u ujścia Rodanu",
+        "podbój doliny przez armię rzymską",
+        "upadek kopalni soli w Hallstatt",
+        "kolonizacja fenicka wybrzeży Adriatyku",
+        "przybycie Celtów z Wysp Brytyjskich"
+      ],
+      "explanation": "Spina u ujścia Padu była kosmopolitycznym portem (ceramika attycka czerwonofigurowa); Etruskowie kontrolowali przełęcze alpejskie, a mieszkańcy doliny Ticino pośredniczyli w handlu z Mozelą.",
+      "sourceExcerpt": "„The Po valley underwent major changes at the end of the sixth, and at the beginning of the fifth centuries. Two factors contributed towards this. Firstly there was the opening up of the Adriatic to Greek influence … The second factor was the physical expansion of Etruscan power north of the Apennines”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns-12",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns",
+      "stems": [
+        "Dlaczego sztuka sytul upadła pod koniec V w. p.n.e.?"
+      ],
+      "correct": [
+        "bo przegrała prestiżem z importami z południa"
+      ],
+      "distractors": [
+        "bo w regionie zabrakło brązu",
+        "bo zakazali jej Rzymianie po podboju",
+        "bo jej twórcy wyemigrowali do Grecji",
+        "bo zastąpiła ją ceramika geometryczna",
+        "bo zniszczyli ją Scytowie w najazdach",
+        "bo wróciła dawna moda na ciałopalenie"
+      ],
+      "explanation": "Najpóźniejsza sytula z Bolonii (grób Arnoaldi, ok. 425) jest uboższa i gorzej wykonana; jej wojownicy mają już galijskie długie tarcze.",
+      "sourceExcerpt": "„Situla Art still continued, but its gradual decline in quality and its final disappearance at the end of the fifth century are likely to be due to its loss of prestige against the imported luxury goods.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns-13",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns",
+      "stems": [
+        "Jak w V–IV w. p.n.e. wyglądał handel Marsylii z jej zapleczem?"
+      ],
+      "correct": [
+        "osłabł – importy rzadko sięgały dalej niż Vienne"
+      ],
+      "distractors": [
+        "rozkwitł i sięgał aż do wybrzeży Bałtyku",
+        "przeszedł całkowicie w ręce Etrusków",
+        "skupił się na handlu niewolnikami z Brytanią",
+        "Marsylia została zniszczona i przestała istnieć",
+        "zastąpił go handel solą z kopalń Hallstatt",
+        "pozostał taki sam jak w VI w. p.n.e."
+      ],
+      "explanation": "Ceramika czerwonofigurowa jest rzadsza niż czarnofigurowa wcześniej; przyczyny: handel czarnomorski, otwarcie Adriatyku, konflikty na zachodnim Morzu Śródziemnym.",
+      "sourceExcerpt": "„Marseilles had lost much of her trade with her hinterland. Between the end of the sixth and the start of the second century, virtually no imported goods penetrated further up the Rhône than Vienne”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns-14",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns",
+      "stems": [
+        "Co charakteryzuje religię grodów u ujścia Rodanu (Entremont, Roquepertuse)?"
+      ],
+      "correct": [
+        "kult ludzkiej głowy – czaszki na murach i w niszach"
+      ],
+      "distractors": [
+        "kult Apolla delfickiego w greckich świątyniach",
+        "kult cesarza rzymskiego i jego rodu",
+        "kult płodności bez żadnych ofiar",
+        "ofiary z koni składane w kurhanach",
+        "kult słońca wiezionego na rydwanie",
+        "kult przodków w grobowcach tholos"
+      ],
+      "explanation": "W Entremont czaszki przybijano do muru sanktuarium (jedna z grotem oszczepu), w Roquepertuse wejście ma nisze na czaszki; Tarasque z Noves trzyma łapy na ludzkich głowach.",
+      "sourceExcerpt": "„Piles of sculpted human heads are a feature of the Entremont shrine, where human skulls from the shrine had obviously been nailed to the wall. The entrance to Roquepertuse has hollowed-out niches for human skulls”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns-15",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns",
+      "stems": [
+        "Co pokazuje zróżnicowanie grodów południowej Francji (od St Blaise po Les Pennes)?"
+      ],
+      "correct": [
+        "że „uklasycznienie” nie zależało od czasu ani bliskości Marsylii"
+      ],
+      "distractors": [
+        "że wszystkie grody były w istocie koloniami greckimi",
+        "że im bliżej Marsylii, tym bardziej greckie były grody",
+        "że najpóźniej założone grody były najprymitywniejsze",
+        "że żaden z grodów nie miał kontaktu z Grekami",
+        "że wszystkie zbudowali rzymscy inżynierowie",
+        "że różnice wynikały wyłącznie z wielkości grodu"
+      ],
+      "explanation": "St Blaise z ulicami, murami z ciosu i importami jest prawie nie do odróżnienia od kolonii greckiej (choć kult jest miejscowy), a Les Pennes to wioska z wałem i rzadkimi importami.",
+      "sourceExcerpt": "„The forts show a wide spectrum of development from very sophisticated sites indistinguishable from Greek colonies to small defended native villages. This variety is neither connected with chronological development, or proximity to major sites such as Marseilles.”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns-16",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns",
+      "stems": [
+        "Co stało się z ośrodkami Hallstatt D (Heuneburg, Mont Lassois) po ok. 500 r. p.n.e.?"
+      ],
+      "correct": [
+        "zostały porzucone, a górny Dunaj się wyludnił"
+      ],
+      "distractors": [
+        "rozrosły się w wielkie oppida",
+        "stały się koloniami greckimi",
+        "przejęli je kupcy etruscy",
+        "przetrwały aż do podboju rzymskiego",
+        "zamieniły się w wielkie sanktuaria",
+        "zniszczyli je Scytowie ok. 500 r. p.n.e."
+      ],
+      "explanation": "Nie ma tam ceramiki czerwonofigurowej ani wczesnolateńskich fibul; z rejonu górnego Dunaju znikają importy, a nawet ubogie groby – możliwe wyludnienie.",
+      "sourceExcerpt": "„With the disappearance of the Heuneburg the upper Danube seems to have undergone some form of state collapse. Exotic goods disappear entirely from the area, and even poorer burials become rare, suggesting that there may have been depopulation as well.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns-17",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns",
+      "stems": [
+        "Czym różnił się handel w okresie La Tène A od handlu w Hallstatt D?"
+      ],
+      "correct": [
+        "szedł przez Alpy, w rękach celtyckich, bez wielkich ośrodków"
+      ],
+      "distractors": [
+        "szedł wyłącznie przez Marsylię i dolinę Rodanu",
+        "prowadzili go greccy kupcy do ośrodków książęcych",
+        "ograniczał się do jednego ośrodka nad Dunajem",
+        "polegał głównie na wymianie trójnogów jako darów",
+        "dotyczył wyłącznie soli z kopalń alpejskich",
+        "całkowicie ustał na ponad sto lat"
+      ],
+      "explanation": "Importy rozchodzą się szerzej niż kiedykolwiek, ale są to dzbany z dziobkiem, stamnosy i kubki czerwonofigurowe; tylko jeden kocioł trójnożny.",
+      "sourceExcerpt": "„The big centres have disappeared, trade seems to be over the Alps, and the movement of goods is probably in Celtic rather than Greek hands. Gone are the diplomatic gifts”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns-18",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns",
+      "stems": [
+        "Z czym korelują bogate groby La Tène A w regionie Hunsrück-Eifel?"
+      ],
+      "correct": [
+        "z rudami żelaza (hematytem)"
+      ],
+      "distractors": [
+        "z najżyźniejszymi glebami lessowymi",
+        "z głównymi szlakami handlowymi",
+        "z wielkimi grodziskami na wzgórzach",
+        "z bliskością wybrzeża morskiego",
+        "z kopalniami soli kamiennej",
+        "z ośrodkami kultu i sanktuariami"
+      ],
+      "explanation": "Groby nie leżą przy szlakach ani na najlepszych glebach, często na terenach marginalnych; Driehaus wykazał ich związek z łatwo wytapialnym hematytem.",
+      "sourceExcerpt": "„However, their distribution does show a marked correlation with that of iron ores, notably with haematite which is the most easily smelted. Power may thus have been based upon control of production of iron”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns-19",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns",
+      "stems": [
+        "Skąd docierały importy śródziemnomorskie do Hunsrück-Eifel w okresie La Tène A?"
+      ],
+      "correct": [
+        "z północnej Italii przez dolinę Ticino"
+      ],
+      "distractors": [
+        "z Marsylii w górę Rodanu i Saony",
+        "z kolonii greckich nad Morzem Czarnym",
+        "z Hiszpanii przez przełęcze Pirenejów",
+        "z Brytanii przez kanał La Manche",
+        "ze Skandynawii szlakiem bursztynowym",
+        "bezpośrednio z Aten drogą morską"
+      ],
+      "explanation": "Typy greckie i etruskie są tu częstsze w północnej Italii niż w południowej Francji; ceramika z Hunsrücku przypomina tę z Ticino; skarb z Erstfeld leży na szlaku przez przełęcz św. Gotarda.",
+      "sourceExcerpt": "„All the evidence points to northern Italy, and specifically the Ticino valley, as the source of these exotic imports.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns-20",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns",
+      "stems": [
+        "Jaką hipotezę wymiany przedstawia Wells dla La Tène A?"
+      ],
+      "correct": [
+        "młodzi z Mozeli zdobywali je pracą w północnej Italii"
+      ],
+      "distractors": [
+        "Celtowie płacili za importy srebrną monetą",
+        "Grecy przywozili towary w zamian za sól",
+        "importy były łupem z najazdów na Rzym",
+        "Etruskowie płacili Celtom regularny trybut",
+        "importy odziedziczono po elitach Hallstattu",
+        "towary wymieniano wyłącznie na bursztyn"
+      ],
+      "explanation": "Według Wellsa towarem wymiennym była praca; Collis wskazuje jednak, że przedmioty wędrowały też w drugą stronę (miecz lateński z Cá Morta, skarb z Erstfeld) – raczej bezpośredni handel partnerski.",
+      "sourceExcerpt": "„Wells has suggested that the exotic goods may have been needed on the Mosel for some social function such as bride purchase. Aspiring young men were accordingly forced to travel to northern Italy and work for the goods; in other words, labour was the commodity”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns-21",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns",
+      "stems": [
+        "Na czym polegała twórczość artystów wczesnej sztuki lateńskiej (Early Style)?"
+      ],
+      "correct": [
+        "przekształcili motywy roślinne w dynamiczną abstrakcję"
+      ],
+      "distractors": [
+        "wiernie kopiowali greckie fryzy roślinne",
+        "tworzyli realistyczne rzeźby, jak Grecy",
+        "malowali sceny mitologiczne na wazach",
+        "powtarzali motywy geometryczne z epoki brązu",
+        "kopiowali bez zmian sceny ze sztuki sytul",
+        "tworzyli wyłącznie portrety swoich władców"
+      ],
+      "explanation": "Palmety, lotos, motyw liry, maski i stwory przejęto ze Wschodu, ale zamiast stylizowanych fryzów czy naturalizmu powstała gra abstrakcyjnych form (np. palmeta jako „twarz z dużym nosem”). Centrum: Hunsrück-Eifel.",
+      "sourceExcerpt": "„north of the Alps a few artists of outstanding genius transformed the plant forms into a dynamic, intricate abstract art, adorned with human masks, sometimes deliberately masquerading as a floral pattern.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns-22",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns",
+      "stems": [
+        "Dlaczego Collis twierdzi, że w La Tène A „fala się odwróciła”?"
+      ],
+      "correct": [
+        "bo bodziec do handlu szedł teraz z Europy Środkowej"
+      ],
+      "distractors": [
+        "bo Grecy podbili całą Europę Środkową",
+        "bo Rzym upadł pod ciosami Galów",
+        "bo handel ustał całkowicie na sto lat",
+        "bo Celtowie przyjęli alfabet grecki",
+        "bo Etruskowie przenieśli się za Alpy",
+        "bo Marsylia przejęła cały handel z północą"
+      ],
+      "explanation": "Przepływ idei nadal szedł z południowego wschodu na północny zachód, ale inicjatywa handlowa była już środkowoeuropejska.",
+      "sourceExcerpt": "„No longer is central Europe simply a source of raw materials for the neighbouring civilisations to exploit; the stimulus for trade is now coming from central Europe rather than from the south. Briefly, the tide has turned.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns-23",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns",
+      "stems": [
+        "Dlaczego Collis odrzuca obraz Celtów jako ludu z Renu i Mozeli, który po 400 r. p.n.e. rozszedł się na wschód i zachód?"
+      ],
+      "correct": [
+        "bo dane wskazują szeroki zasięg typów i lokalną ciągłość"
+      ],
+      "distractors": [
+        "bo Celtowie przybyli w istocie z Azji Mniejszej",
+        "bo kultury lateńskiej nie było nad Renem i Mozelą",
+        "bo źródła pisane w ogóle nie wspominają Celtów",
+        "bo Celtowie byli w rzeczywistości ludem italskim",
+        "bo kultura lateńska powstała w Brytanii",
+        "bo wykopaliska potwierdziły masowe inwazje"
+      ],
+      "explanation": "Hipoteza inwazji nie zgadza się z danymi (np. południowa Anglia, zachodnie Czechy – ciągłość osadnictwa i ceramiki); związek „lud = kultura materialna” jest wątpliwy.",
+      "sourceExcerpt": "„This view can no longer be accepted. Firstly, objects such as brooches and scabbards of typical La Tène A type are found as far apart as Wales and Slovakia … Secondly, in many areas supposedly colonised during La Tène B, we can demonstrate complete continuity”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns-24",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns",
+      "stems": [
+        "Jakie wyjaśnienie wędrówek celtyckich proponuje Collis?"
+      ],
+      "correct": [
+        "upadek handlu luksusami pozbawił część ludzi utrzymania"
+      ],
+      "distractors": [
+        "wyłącznie chciwość wodzów na bogactwa Rzymu",
+        "gwałtowne ochłodzenie klimatu w Europie",
+        "najazd Scytów na Nadrenię i Szampanię",
+        "epidemia dżumy w Europie Środkowej",
+        "nakaz wyroczni delfickiej dla Celtów",
+        "wyczerpanie złóż soli w Alpach"
+      ],
+      "explanation": "Handel luksusami napędzał rozwarstwienie i specjalizację; gdy ustał, system mógł się załamać (szczególnie wrażliwa była gęsto zaludniona Szampania). Migracja to alternatywa dla urbanizacji.",
+      "sourceExcerpt": "„Trade for luxury goods encouraged social differentiation, and that encouraged increased production and greater specialisation. If the trade stopped the whole system could collapse, leading to sections of the population with no means of supporting themselves, other than to move.”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns-25",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns",
+      "stems": [
+        "Jakie wydarzenia historyczne wyznaczają ekspansję Galów w IV–III w. p.n.e.?"
+      ],
+      "correct": [
+        "złupienie Rzymu, atak na Delfy, Galaci w Anatolii"
+      ],
+      "distractors": [
+        "podbój Aten, Sparty i imperium perskiego",
+        "założenie Marsylii, Spiny i Adrii",
+        "zdobycie Kartaginy i Koryntu",
+        "bitwy pod Himerą i pod Salaminą",
+        "podbój Galii przez Juliusza Cezara",
+        "najazd na Egipt i oblężenie Memfis"
+      ],
+      "explanation": "O pochodzeniu z Europy Środkowej świadczą typy broni na pomniku w Pergamonie i uwaga św. Hieronima o podobieństwie języka Galatów do mowy Trewerów.",
+      "sourceExcerpt": "„In 390 BC Gauls, who had already overrun northern Italy and broken the power of the Etruscans, attacked and sacked the city of Rome. In 279 the Galatae attacked the Greek sanctuary at Delphi; in 270 a group of Galatae were settled around Ankara in Asia Minor.”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns-26",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns",
+      "stems": [
+        "Jak wyglądają cmentarzyska płaskie La Tène B–C?"
+      ],
+      "correct": [
+        "małe cmentarze: mężczyźni z bronią, kobiety z ozdobami"
+      ],
+      "distractors": [
+        "wielkie kurhany z komorami i wozami",
+        "groby z importami greckimi i złotem",
+        "cmentarzyska ciałopalne z urnami bez darów",
+        "grobowce tholos przeznaczone dla rodów",
+        "pochówki w jaskiniach razem z końmi",
+        "cmentarze wyłącznie dla dzieci i młodzieży"
+      ],
+      "explanation": "Wozy, importy i duże złoto znikają (poza peryferiami); cmentarze liczą 30–40 grobów; Münsingen służyło wiosce ok. 30 osób. Wyższy status = pełny zestaw broni lub ozdób.",
+      "sourceExcerpt": "„The men are buried with their weapons—usually a spear, more rarely a shield and sword. The women have their jewellery … The gravegoods suggest that this is a ‘ranked’ society”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns-27",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns",
+      "stems": [
+        "Dlaczego cmentarzysko w Münsingen jest kluczowe dla chronologii La Tène?"
+      ],
+      "correct": [
+        "bo rosło liniowo wzdłuż cypla – stratygrafia horyzontalna"
+      ],
+      "distractors": [
+        "bo zawiera monety greckie z datami bicia",
+        "bo wszystkie groby datowano radiowęglowo",
+        "bo leży w wielu warstwach jak bliskowschodni tell",
+        "bo znaleziono tam inskrypcje z datami",
+        "bo to najbogatsze cmentarzysko Europy",
+        "bo zawiera liczne importy z Egiptu"
+      ],
+      "explanation": "Najstarsze groby leżą na jednym końcu, najmłodsze na drugim (ok. 450–100 r. p.n.e.); Hodson użył komputerów do porządkowania typów fibul. Sekwencja służy jako hipoteza robocza dla innych regionów.",
+      "sourceExcerpt": "„It lies on a narrow spur of land, which meant that it could only expand in a linear direction along the spur … This ‘horizontal stratigraphy’ has made it possible to test out theories on the typological development of brooch types”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns-28",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns",
+      "stems": [
+        "Skąd czerpał inspirację styl waldalgesheimski sztuki lateńskiej (IV w. p.n.e.)?"
+      ],
+      "correct": [
+        "z motywów winorośli na italskim wiadrze z Waldalgesheim"
+      ],
+      "distractors": [
+        "z greckiej ceramiki w stylu geometrycznym",
+        "z perskich rogów do picia z głowami baranów",
+        "z egipskich fresków w grobowcach",
+        "z rzymskich mozaik podłogowych",
+        "z fenickich tkanin barwionych purpurą",
+        "ze scytyjskiej sztuki zwierzęcej"
+      ],
+      "explanation": "Wąsy, liście, pąki winorośli przekształcono w splecione, asymetryczne wzory, czasem z ukrytymi twarzami. Styl nie był dziełem jednego „Mistrza” – w grobie widać ręce trzech artystów.",
+      "sourceExcerpt": "„On the handle attachment of the Italian bucket there is a delicate design of vine tendrils, leaves, buds and flowers, all of which motifs appear in the Waldalgesheim style.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns-29",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns",
+      "stems": [
+        "Jakiej przestrogi dotyczącej interpretacji etnicznej uczy archeologia Galii Przedalpejskiej?"
+      ],
+      "correct": [
+        "że bez źródeł pisanych nie oddzielimy etniczności od kultury"
+      ],
+      "distractors": [
+        "że każdy przedmiot lateński oznacza obecność Celta",
+        "że Galowie nie zostawili w Italii żadnych śladów",
+        "że Wenetowie byli w istocie plemieniem celtyckim",
+        "że granice plemion widać dokładnie w ceramice",
+        "że Galowie chowali zmarłych tylko w kurhanach",
+        "że kultura materialna zawsze odpowiada językowi"
+      ],
+      "explanation": "Znamy nazwy plemion galijskich w Gallia Cisalpina i wiemy, gdzie przetrwali Wenetowie, ale archeologicznie podział na celtyckie i nieceltyckie jest niewyraźny.",
+      "sourceExcerpt": "„La Tène style objects turn up in native burials as much as native objects appear in Gallic burials, and is a clear warning to those who like to interpret archaeological evidence in purely ethnic terms.”",
+      "difficulty": 2,
+      "status": "ok"
+    }
+  ]
+}

@@ -1,0 +1,722 @@
+{
+  "bookId": "collis-european-iron-age",
+  "bookTitle": "The European Iron Age (J. Collis)",
+  "chapterId": "4-eksplozja-handlu-the-trade-explosion",
+  "chapterTitle": "4. Eksplozja handlu (The Trade Explosion)",
+  "sourceHash": "b68b5f5085a2ee971437587d60ea41329b6ce7f8",
+  "questions": [
+    {
+      "id": "collis-european-iron-age-4-eksplozja-handlu-the-trade-explosion-01",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "4-eksplozja-handlu-the-trade-explosion",
+      "stems": [
+        "Co według Collisa jest kluczem do zrozumienia Grecji archaicznej (VII–VI w. p.n.e.)?"
+      ],
+      "correct": [
+        "ziemia – jej niedobór i związek z obywatelstwem"
+      ],
+      "distractors": [
+        "handel dalekosiężny prowadzony przez arystokrację",
+        "kontrola kopalń srebra sprawowana przez królów",
+        "religia, wyrocznie i wielkie sanktuaria",
+        "flota wojenna budowana od samego początku",
+        "napływ niewolników kupowanych w Egipcie",
+        "monopol na produkcję malowanej ceramiki"
+      ],
+      "explanation": "Źródła mówią o głodzie ziemi (nie zawsze przeludnieniu); w Attyce elita ziemska spychała dłużników w niewolę. Obywatelstwo zależało od posiadania ziemi także w koloniach.",
+      "sourceExcerpt": "„Land in fact seems to be the key to understanding this period of Greek history. Both the historical and the archaeological record speak clearly of landshortage, though this need not always mean overpopulation.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-4-eksplozja-handlu-the-trade-explosion-02",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "4-eksplozja-handlu-the-trade-explosion",
+      "stems": [
+        "Dlaczego w Grecji archaicznej nie powstała władza tak scentralizowana jak w okresie mykeńskim?"
+      ],
+      "correct": [
+        "bo wojna wymagała hoplitów – wolnych obywateli"
+      ],
+      "distractors": [
+        "bo Grecja była podporządkowana królom Persji",
+        "bo nie istniała tam arystokracja ziemska",
+        "bo kapłani zakazali sprawowania władzy królewskiej",
+        "bo kupcy przejęli całą władzę w miastach",
+        "bo Grecy nie znali jeszcze pisma",
+        "bo władzę sprawowali najemnicy z Karii"
+      ],
+      "explanation": "Hoplici sami kupowali broń i zbroję; potrzeby wojskowe równoważyły dążenia elity. Później wioślarze floty ateńskiej naciskali na demokratyzację.",
+      "sourceExcerpt": "„But this centralising process was tempered by military needs. Effective warfare could only be conducted by a strong infantry of hoplite warriors—free citizen soldiers who supplied their own sword, spear, shield, and especially the bronze armour”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-4-eksplozja-handlu-the-trade-explosion-03",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "4-eksplozja-handlu-the-trade-explosion",
+      "stems": [
+        "Co wprowadziły prawa Solona w Atenach?"
+      ],
+      "correct": [
+        "uwolnienie dłużników, podział ziemi, szersze obywatelstwo"
+      ],
+      "distractors": [
+        "monopol arystokracji na handel morski",
+        "przymusową kolonizację wybrzeży Morza Czarnego",
+        "dziedziczną władzę króla nad Attyką",
+        "zakaz posiadania ziemi przez drobnych rolników",
+        "obowiązek urządzania wystawnych pogrzebów",
+        "przyjęcie metojków do rady i urzędów"
+      ],
+      "explanation": "Solon ograniczał władzę elity ziemskiej na rzecz szerszej bazy wojskowej; wśród jego praw było też ograniczenie wydatków na pogrzeby.",
+      "sourceExcerpt": "„In the case of Athens the quandary was resolved, temporarily at least, by the laws of Solon which released debtors, redistributed land, and extended the citizenship.”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-4-eksplozja-handlu-the-trade-explosion-04",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "4-eksplozja-handlu-the-trade-explosion",
+      "stems": [
+        "Kim byli metojkowie i jaką rolę pełnili w gospodarce greckiej?"
+      ],
+      "correct": [
+        "cudzoziemcami w polis, często zajmującymi się rzemiosłem"
+      ],
+      "distractors": [
+        "arystokratami ziemskimi kontrolującymi handel",
+        "niewolnikami pracującymi w kopalniach srebra",
+        "kapłanami zarządzającymi majątkiem świątyń",
+        "najemnymi hoplitami przybyłymi z Egiptu",
+        "urzędnikami prowadzącymi rachunki pałacu",
+        "kolonistami bez prawa powrotu do metropolii"
+      ],
+      "explanation": "Elita kontrolowała ziemię, ale produkcja rzemieślnicza pozostawała osobno, często w rękach metojków, którzy rzadko uzyskiwali obywatelstwo związane z ziemią.",
+      "sourceExcerpt": "„industrial production remained separate, indeed was disdained by the aristocracy. Often it remained in the hands of foreign residents, the ‘metics’ who rarely attained citizenship, a right which was firmly defined in terms of ownership of land.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-4-eksplozja-handlu-the-trade-explosion-05",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "4-eksplozja-handlu-the-trade-explosion",
+      "stems": [
+        "Gdzie w Grecji archaicznej „przeniosło się” ostentacyjne niszczenie bogactwa, gdy broń znikła z grobów?"
+      ],
+      "correct": [
+        "do sanktuariów – broń i kotły składano tam jako dary"
+      ],
+      "distractors": [
+        "do rzek i bagien, jak w Europie Środkowej",
+        "do skarbów zakopywanych w domach",
+        "do bogato wyposażonych grobów dzieci",
+        "do magazynów w portach handlowych",
+        "do skarbców w pałacach królewskich",
+        "do opuszczonych chodników kopalń srebra"
+      ],
+      "explanation": "Od VII w. broń prawie nie występuje w grobach, ale masowo trafia do świątyń – jako dary osób i całych państw; dary składali też obcy władcy (Krezus, Psammetych).",
+      "sourceExcerpt": "„Weapons may be unknown in burials … from the beginning of the seventh century, but they start to appear in vast quantities in the shrines.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-4-eksplozja-handlu-the-trade-explosion-06",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "4-eksplozja-handlu-the-trade-explosion",
+      "stems": [
+        "Które rozwiązanie problemu braku ziemi Collis przypisuje Sparcie?"
+      ],
+      "correct": [
+        "„kij” – podporządkowana warstwa pracuje za minimum"
+      ],
+      "distractors": [
+        "redystrybucję ziemi i intensywne rolnictwo",
+        "wymianę wyrobów rzemieślniczych na żywność",
+        "zachęty w postaci pożądanych produktów",
+        "masową kolonizację nad Morzem Czarnym",
+        "rozbudowę floty handlowej i portów",
+        "kupowanie zboża w Egipcie za srebro"
+      ],
+      "explanation": "Możliwości: intensyfikacja rolnictwa (redystrybucja lub „marchewka” – Ateny, Korynt; „kij” – Sparta), integracja gospodarki, produkcja na eksport, emigracja.",
+      "sourceExcerpt": "„or by the ‘stick’ of increased social differentiation, with a poor class either forced to work for minimal returns or totally excluded from society. The first and second were the Athenian and Corinthian solutions, the third the Spartan.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-4-eksplozja-handlu-the-trade-explosion-07",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "4-eksplozja-handlu-the-trade-explosion",
+      "stems": [
+        "Co sugeruje fakt, że wielkie państwa (Ateny, Korynt, Sparta) prawie nie zakładały kolonii?"
+      ],
+      "correct": [
+        "że kolonizacja była koniecznością, a nie imperializmem"
+      ],
+      "distractors": [
+        "że kolonie zakładali wyłącznie Fenicjanie",
+        "że Ateny surowo zakazały emigracji",
+        "że kolonizacja była zbyt kosztowna dla wszystkich",
+        "że kolonie zakładano tylko w Egipcie",
+        "że wielkie państwa nie znały jeszcze żeglugi",
+        "że wszystkie kolonie były wyłącznie wojskowe"
+      ],
+      "explanation": "Pierwszą falę prowadziły Eretria i Chalkis; Korynt założył dwie–trzy kolonie, Sparta jedną, Ateny żadnej aż do końca VI w. – sukces polityki w metropolii zmniejszał potrzebę emigracji.",
+      "sourceExcerpt": "„This may in part reflect the success of policies in the homeland, and suggests that colonisation was a matter of necessity rather than of territorial or imperial ambition.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-4-eksplozja-handlu-the-trade-explosion-08",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "4-eksplozja-handlu-the-trade-explosion",
+      "stems": [
+        "Kto i kiedy założył Marsylię (Massalię)?"
+      ],
+      "correct": [
+        "Fokejczycy wyparci przez Lidię, ok. 600 r. p.n.e."
+      ],
+      "distractors": [
+        "Eubejczycy z Chalkis ok. 750 r. p.n.e.",
+        "Ateńczycy w czasach Peryklesa ok. 450 r.",
+        "Fenicjanie z Tyru ok. 800 r. p.n.e.",
+        "Spartanie po wojnie z Messenią ok. 700 r.",
+        "Etruskowie z Caere ok. 650 r. p.n.e.",
+        "Rzymianie po podboju Italii ok. 300 r."
+      ],
+      "explanation": "Kolonizacja zachodniej części Morza Śródziemnego dotarła do Francji i Hiszpanii pod koniec VII w.; Marsylia u ujścia Rodanu miała ubogie rolnicze zaplecze, ale bogate zaplecze handlowe.",
+      "sourceExcerpt": "„colonisation into the western Mediterranean had extended to the coasts of France and Spain, led by colonists displaced by the Lydians from the town of Phocaea. The Phocaeans were responsible for the major colony in France, near the mouth of the Rhône at Marseilles, around 600 BC.”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-4-eksplozja-handlu-the-trade-explosion-09",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "4-eksplozja-handlu-the-trade-explosion",
+      "stems": [
+        "Czym była Naukratis w delcie Nilu?"
+      ],
+      "correct": [
+        "greckim portem handlowym z monopolem na handel Egiptu"
+      ],
+      "distractors": [
+        "kolonią rolniczą osiedlonych greckich hoplitów",
+        "fenicką twierdzą strzegącą ujścia Nilu",
+        "stolicą faraonów z dynastii saickiej",
+        "egipską świątynią Izydy z wyrocznią",
+        "rzymską bazą floty wojennej",
+        "greckim miastem-państwem rządzonym przez króla"
+      ],
+      "explanation": "Założona ok. 620 r. p.n.e., być może za zgodą Psammetycha I; za Amazisa dostała monopol. Przez nią i najemników Grecy poznali egipską architekturę i rzeźbę monumentalną.",
+      "sourceExcerpt": "„However, the most important new colony for the development of Greek civilisation and art was purely a trading town, in fact a classic ‘port of trade’. Naucratis in the Nile delta was founded by 620 BC”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-4-eksplozja-handlu-the-trade-explosion-10",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "4-eksplozja-handlu-the-trade-explosion",
+      "stems": [
+        "Jaki wpływ na sztukę grecką miały kontakty z Egiptem przez Naukratis i najemników?"
+      ],
+      "correct": [
+        "pokazały Grekom egipską architekturę i rzeźbę monumentalną"
+      ],
+      "distractors": [
+        "wprowadziły do Grecji ceramikę geometryczną",
+        "przyniosły Grekom pismo alfabetyczne",
+        "spowodowały porzucenie rzeźby w kamieniu",
+        "zastąpiły sztukę figuralną ornamentem roślinnym",
+        "nauczyły Greków kucia i nawęglania żelaza",
+        "przyniosły do Grecji koło garncarskie"
+      ],
+      "explanation": "Egipt był głównym bodźcem dla greckich stylów archaicznych VI w., m.in. dla posągów kurosów i kor.",
+      "sourceExcerpt": "„It was through Naucratis and the mercenaries that the Greeks were introduced to Egyptian monumental architecture and sculpture, and provided the major source of stimulus for Greek Archaic styles of the sixth century.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-4-eksplozja-handlu-the-trade-explosion-11",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "4-eksplozja-handlu-the-trade-explosion",
+      "stems": [
+        "Jaki status miał handel w społeczeństwie greckim epoki archaicznej?"
+      ],
+      "correct": [
+        "niski, choć to handel był głównym motorem zmian"
+      ],
+      "distractors": [
+        "najwyższy – kupcy rządzili większością polis",
+        "żaden – był zakazany dla wszystkich obywateli",
+        "sakralny – był zastrzeżony dla kapłanów",
+        "równy posiadaniu ziemi i urzędów",
+        "królewski – był monopolem władcy",
+        "obojętny – nie wpływał na społeczeństwo"
+      ],
+      "explanation": "Prawdziwa klasa kupiecka nie istniała i nie zagrażała ziemiaństwu; handel – jak służba najemna – był sposobem awansu, ale to on zmieniał społeczeństwa Greków i ich partnerów.",
+      "sourceExcerpt": "„Trade may not have had status in the eyes of the Greeks, but it was nonetheless the major cause of social and culture change within the Greek world and among the societies with whom they traded.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-4-eksplozja-handlu-the-trade-explosion-12",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "4-eksplozja-handlu-the-trade-explosion",
+      "stems": [
+        "Jakie dwa zjawiska wyznaczają początek cywilizacji etruskiej około 700 r. p.n.e.?"
+      ],
+      "correct": [
+        "bardzo bogate groby i orientalizujące importy"
+      ],
+      "distractors": [
+        "zmiana sieci osadniczej i przybycie nowego ludu",
+        "wprowadzenie monety i pisma klinowego",
+        "budowa kamiennych murów miejskich",
+        "założenie kolonii greckich w Toskanii",
+        "upadek Rzymu i podbój Lacjum",
+        "przejście z inhumacji na ciałopalenie"
+      ],
+      "explanation": "Przejście Villanova → Etruskowie nie zmieniło osadnictwa (ciągłość cmentarzy); zmieniły się bogactwo pochówków i import orientalizujących dóbr.",
+      "sourceExcerpt": "„The beginnings of Etruscan civilisation are defined by two phenomena, the appearance of very wealthy burials, and by the orientalising objects found in those tombs.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-4-eksplozja-handlu-the-trade-explosion-13",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "4-eksplozja-handlu-the-trade-explosion",
+      "stems": [
+        "Co sugeruje nacisk Etrusków na wystawne pochówki w porównaniu z Grecją?"
+      ],
+      "correct": [
+        "silniejszą pozycję elit niż w Grecji z jej armią obywatelską"
+      ],
+      "distractors": [
+        "że Etruskowie byli znacznie biedniejsi od Greków",
+        "że w społeczeństwie etruskim nie było elit",
+        "że Etruskowie przejęli zwyczaje od Celtów",
+        "że Grecy chowali zmarłych jeszcze bogaciej",
+        "że Etruskowie wierzyli w wędrówkę dusz",
+        "że w Etrurii nie prowadzono żadnego handlu"
+      ],
+      "explanation": "W Etrurii byli królowie (jak w Rzymie); być może elita mocniej kontrolowała handel lub surowce, a nie musiała liczyć się z armią obywatelską.",
+      "sourceExcerpt": "„Though both Greece and Etruria were moving towards state formation and urbanisation, the very fact that the Etruscans placed great emphasis on ostentatious burial implies a different social development.”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-4-eksplozja-handlu-the-trade-explosion-14",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "4-eksplozja-handlu-the-trade-explosion",
+      "stems": [
+        "Co pokazuje najstarsza inskrypcja łacińska na złotej fibuli z Praeneste (Palestriny)?"
+      ],
+      "correct": [
+        "że orientalizacja objęła też Lacjum – nie była etniczna"
+      ],
+      "distractors": [
+        "że Latynowie byli w istocie Etruskami",
+        "że alfabet przyszedł do Italii z Egiptu",
+        "że Rzym podbił Etrurię już w VII w. p.n.e.",
+        "że łacina wywodzi się bezpośrednio z greki",
+        "że fibule wytwarzali wyłącznie Grecy",
+        "że orientalizacja dotyczyła tylko Etrusków"
+      ],
+      "explanation": "Napis „Manius mnie zrobił dla Numasiusa” dowodzi, że akulturacja przekraczała granice językowe.",
+      "sourceExcerpt": "„It is written in Latin—the earliest example known—and it demonstrates that the orientalising process was not only affecting the Etruscans, but neighbouring Latium as well, including Rome. We are not looking at a process which was ethnically determined”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-4-eksplozja-handlu-the-trade-explosion-15",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "4-eksplozja-handlu-the-trade-explosion",
+      "stems": [
+        "Sztuka sytuli (Situla Art) to:"
+      ],
+      "correct": [
+        "zdobione brązowe wiadra z fryzami ze scenami z życia"
+      ],
+      "distractors": [
+        "malowana ceramika z Aten ze scenami z mitów",
+        "kamienne rzeźby stawiane na szczytach kurhanów",
+        "złote ozdoby celtyckie z okresu La Tène",
+        "freski zdobiące ściany grobowców etruskich",
+        "monety z wizerunkami miejscowych władców",
+        "tarcze z Urartu z inskrypcjami królów"
+      ],
+      "explanation": "Sytula wywodzi się z kultury pól popielnicowych; styl orientalizujący przyszedł z drugiej ręki przez Etrurię. Ośrodki: Bolonia, Este, Słowenia, aż po Hallstatt i Kuffarn; ok. 650–400 r. p.n.e.",
+      "sourceExcerpt": "„The best indicators of this process are highly decorated bronze buckets, known by the Latin term situlae, which give their name to Situla Art. It is distributed over a wide area of northern Italy, especially from Bologna, Este, and extending into Austria”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-4-eksplozja-handlu-the-trade-explosion-16",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "4-eksplozja-handlu-the-trade-explosion",
+      "stems": [
+        "Jak północna Italia (Bolonia, Este) przejęła styl orientalizujący?"
+      ],
+      "correct": [
+        "przez Etrurię, z opóźnieniem około stu lat"
+      ],
+      "distractors": [
+        "bezpośrednio od kupców fenickich",
+        "bezpośrednio z kolonii greckich nad Adriatykiem",
+        "od Scytów przybyłych ze stepów",
+        "wcześniej niż sama Etruria",
+        "od Celtów przybyłych zza Alp",
+        "przez Egipt i Kartaginę"
+      ],
+      "explanation": "Adriatyk był długo zamknięty dla Greków; idee szły przez Etrurię, a tradycja kutych naczyń z pól popielnicowych dała gotowe tło dla sztuki sytul.",
+      "sourceExcerpt": "„The orientalising process in this area was retarded by about a century and, when finally the new art styles appeared, they showed very strong native influence, mixed with oriental ideas gleaned entirely from Etruria”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-4-eksplozja-handlu-the-trade-explosion-17",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "4-eksplozja-handlu-the-trade-explosion",
+      "stems": [
+        "Jak w VII w. p.n.e. (Hallstatt C) przyjęło się żelazo w Europie Umiarkowanej?"
+      ],
+      "correct": [
+        "stało się normalne, ale głównie jako materiał prestiżowy"
+      ],
+      "distractors": [
+        "natychmiast wyparło brąz we wszystkich zastosowaniach",
+        "w ogóle nie było jeszcze znane",
+        "używano go wyłącznie do narzędzi rolniczych",
+        "przyjęło się tylko na wybrzeżu Atlantyku",
+        "zastąpiło ceramikę w naczyniach codziennych",
+        "służyło wyłącznie do bicia monet"
+      ],
+      "explanation": "Żelazo pochodzi głównie z bogatych grobów (długie miecze typu Mindelheim); w Europie Środkowej miecze brązowe i żelazne są równie częste – inaczej niż w Grecji protogeometrycznej.",
+      "sourceExcerpt": "„Firstly iron was still primarily a prestige material. The majority of finds are derived from rich burials … the most startling objects are long iron swords (over a metre in length) named after the Bavarian burial of Mindelheim.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-4-eksplozja-handlu-the-trade-explosion-18",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "4-eksplozja-handlu-the-trade-explosion",
+      "stems": [
+        "Co pokazują żelazne sierpy ze skarbu z Llyn Fawr (Walia)?"
+      ],
+      "correct": [
+        "że pierwsi kowale byli brązownikami kopiującymi formy"
+      ],
+      "distractors": [
+        "że żelazo przywożono do Walii z Grecji",
+        "że sierpy były importem z kopalń Hallstatt",
+        "że Brytania nie znała wcześniej brązu",
+        "że żelazo służyło wtedy wyłącznie do broni",
+        "że pierwsi kowale przybyli z Egiptu",
+        "że sierpy były wyłącznie przedmiotami kultu"
+      ],
+      "explanation": "Sierpy to żelazne wersje typowo brytyjskich sierpów brązowych; podobnie siekierki z tulejką (łatwe do odlania, trudne do kucia) i żebrowane miecze Mindelheim.",
+      "sourceExcerpt": "„The sword could be an import but the sickles are certainly not, as they are iron versions of the bronze sickles, themselves a type peculiar to Britain. In other words we have a blacksmith making imitations of local bronze objects.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-4-eksplozja-handlu-the-trade-explosion-19",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "4-eksplozja-handlu-the-trade-explosion",
+      "stems": [
+        "Dlaczego rozprzestrzenienie mieczy typu Gündlingen podważa tradycyjny model dyfuzjonistyczny?"
+      ],
+      "correct": [
+        "bo to typ atlantycki, a nie środkowoeuropejski"
+      ],
+      "distractors": [
+        "bo wykuto je z żelaza meteorytowego",
+        "bo znaleziono je wyłącznie w Grecji",
+        "bo nie rozeszły się poza jeden region",
+        "bo produkowali je wyłącznie Etruskowie",
+        "bo były starsze od mieczy epoki brązu",
+        "bo używano ich tylko w Skandynawii"
+      ],
+      "explanation": "Model dyfuzjonistyczny widzi Europę Środkową jako źródło wszystkich innowacji późnego Hallstattu; tymczasem Gündlingen pojawia się nawet na cmentarzysku w Hallstatt.",
+      "sourceExcerpt": "„Further the Gündlingen seems to be an Atlantic type, probably a British invention, but not uncommon in central Europe … This hardly tallies with the traditional diffusionist model which sees central Europe as the source of all major developments”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-4-eksplozja-handlu-the-trade-explosion-20",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "4-eksplozja-handlu-the-trade-explosion",
+      "stems": [
+        "Jaki związek między skarbami a darami grobowymi obserwuje się w Hallstatt C?"
+      ],
+      "correct": [
+        "skarby zanikają, a dary grobowe rosną – to alternatywy"
+      ],
+      "distractors": [
+        "obie formy rosną równocześnie i bardzo szybko",
+        "obie formy zanikają w tym samym czasie",
+        "skarby rosną, a groby wyraźnie ubożeją",
+        "skarby mają tylko żelazo, a groby tylko brąz",
+        "nie ma między nimi żadnego związku",
+        "skarby składano wyłącznie wewnątrz grobów"
+      ],
+      "explanation": "Im więcej w grobach, tym mniej w skarbach i rzekach; w Hallstatt C pojawiają się kurhany z komorą, mieczem, uprzężą i wozem – oznaka rosnącego zróżnicowania.",
+      "sourceExcerpt": "„Hoarding and the provision of gravegoods have on occasion been linked in a negative way—the more in the graves, the less in the hoards or river finds … Hallstatt C conforms with the pattern. In central Europe hoards disappear, but gravegoods rise rapidly in importance.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-4-eksplozja-handlu-the-trade-explosion-21",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "4-eksplozja-handlu-the-trade-explosion",
+      "stems": [
+        "Na czym opierało się bogactwo cmentarzyska w Hallstatt?"
+      ],
+      "correct": [
+        "na soli kamiennej, eksportowanej przez Alpy"
+      ],
+      "distractors": [
+        "na kopalniach złota w dolinie",
+        "na kontroli szlaku bursztynowego",
+        "na produkcji i eksporcie wina",
+        "na handlu niewolnikami z Grecją",
+        "na wytopie żelaza z rud z Elby",
+        "na hodowli koni dla rydwanów"
+      ],
+      "explanation": "Kopalnie otwarto ponownie pod koniec VIII w.; sól w blokach przenoszono pieszo przez Alpy. Cmentarzysko jest najbogatsze w Europie Środkowej i Zachodniej (miecze, naczynia italskie, sztuka sytuli).",
+      "sourceExcerpt": "„Heart-shaped blocks of rock salt were extracted, for export not only to central Europe but also to northern Italy, presumably transported on foot over the Alps”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-4-eksplozja-handlu-the-trade-explosion-22",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "4-eksplozja-handlu-the-trade-explosion",
+      "stems": [
+        "Dlaczego brązowe tarcze z koncentrycznym żebrowaniem i wycięciem w kształcie V/U uznaje się za przedmioty paradne?"
+      ],
+      "correct": [
+        "bo blacha pęka od ciosu miecza – były paradne"
+      ],
+      "distractors": [
+        "bo były zbyt ciężkie, by je unieść",
+        "bo nie miały żadnych uchwytów",
+        "bo wykonano je w całości ze złota",
+        "bo przedstawiały wizerunki bóstw",
+        "bo znaleziono je tylko w grobach dzieci",
+        "bo były za małe, by osłonić ciało"
+      ],
+      "explanation": "Eksperymenty pokazały, że brązowe tarcze się rozpadają; często leżą w rzekach (funkcja rytualna jak w Grecji i Urartu). Wycięcie V/U występuje od Skandynawii po Kretę – dowód kontaktów.",
+      "sourceExcerpt": "„These, as experimental work has demonstrated, were not functional, as the bronze sheeting of which they were made splits on impact from a blow from a sword; moreover leather examples are known, and were more efficacious.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-4-eksplozja-handlu-the-trade-explosion-23",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "4-eksplozja-handlu-the-trade-explosion",
+      "stems": [
+        "Które wyjaśnienie powstania hierarchii „książąt” halsztackich (Hallstatt D) w SW Niemczech i wschodniej Francji Collis uznaje za najbardziej prawdopodobne?"
+      ],
+      "correct": [
+        "kontrolę handlu z Marsylią u źródeł rzek przy szlaku"
+      ],
+      "distractors": [
+        "feudalną kontrolę ziemi na wzór średniowieczny",
+        "kontrolę złóż kluczowego surowca",
+        "najazd i podbój przez lud ze wschodu",
+        "wybór władców przez zgromadzenie ludowe",
+        "kontrolę sanktuariów i wyroczni",
+        "monopol na produkcję i kucie żelaza"
+      ],
+      "explanation": "Heuneburg (Dunaj), Asperg (Neckar), Mont Lassois (Sekwana) i Britzgyberg leżą przy szlakach od Rodanu; importy śródziemnomorskie są niemal ograniczone do tych ośrodków.",
+      "sourceExcerpt": "„The final, and most likely, suggestion is control of external trade. Three of the richest sites … all lie on headwaters of rivers leading away from the Rhône-Saône route.”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-4-eksplozja-handlu-the-trade-explosion-24",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "4-eksplozja-handlu-the-trade-explosion",
+      "stems": [
+        "Co w murze Heuneburga (faza III) świadczy o obecności Greków na północ od Alp?"
+      ],
+      "correct": [
+        "mur z suszonej cegły z bastionami"
+      ],
+      "distractors": [
+        "mur z bloków marmuru z greckimi inskrypcjami",
+        "wał ziemno-drewniany typu skrzyniowego",
+        "palisada z kłód dębowych na nasypie",
+        "fosa wypełniona wodą z Dunaju",
+        "kamienne okrągłe wieże jak w Brytanii",
+        "mur z cegły wypalanej z pieczęciami"
+      ],
+      "explanation": "Takiej konstrukcji i bastionów do ostrzału z flanki nie znano w Europie Środkowej; budowę nadzorował zapewne Grek. Eksperymentu nie powtórzono, choć mur przetrwał dłużej niż wały miejscowe.",
+      "sourceExcerpt": "„This was built of sun-dried bricks on a limestone footing; a type of construction known in the Mediterranean, but unparalleled in central Europe. It was also furnished with hollow rectangular bastions allowing crossfire against attackers”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-4-eksplozja-handlu-the-trade-explosion-25",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "4-eksplozja-handlu-the-trade-explosion",
+      "stems": [
+        "Jak Collis interpretuje krater z Vix?"
+      ],
+      "correct": [
+        "jako dar dyplomatyczny dla osoby o statusie królewskim"
+      ],
+      "distractors": [
+        "jako zwykły towar handlu „z rąk do rąk”",
+        "jako łup wojenny z Grecji",
+        "jako wyrób miejscowego warsztatu celtyckiego",
+        "jako naczynie używane na co dzień w osadzie",
+        "jako dowód podboju Burgundii przez Greków",
+        "jako ofiarę dla bóstwa rzeki"
+      ],
+      "explanation": "Krater (1,64 m) nie ma sobie równych nawet w świecie greckim; figury fryzu oznaczono greckimi literami i zmontowano na miejscu – zapewne przez greckiego rzemieślnika.",
+      "sourceExcerpt": "„The Vix crater is without equal within or outside the Greek world in terms of both size and quality of craftsmanship, and can only have been the diplomatic gift of a city such as Marseilles to an individual of royal status.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-4-eksplozja-handlu-the-trade-explosion-26",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "4-eksplozja-handlu-the-trade-explosion",
+      "stems": [
+        "Jaką paralelę etnograficzną Collis podaje dla handlu Greków z ośrodkami halsztackimi?"
+      ],
+      "correct": [
+        "handel królestw Afryki Zachodniej z kupcami europejskimi"
+      ],
+      "distractors": [
+        "potlacz Indian północno-zachodniego wybrzeża",
+        "wymianę kula na Wyspach Trobrianda",
+        "jarmarki średniowiecznej Szampanii",
+        "handel futrami w Kanadzie z kompaniami",
+        "handel karawanowy na szlaku jedwabnym",
+        "handel solą w karawanach przez Saharę"
+      ],
+      "explanation": "Władcy trzymali monopol, bo ich pozycja zależała od rozdawania prestiżowych darów; różnice: transport był w rękach greckich, a w Afryce głównym towarem była broń palna.",
+      "sourceExcerpt": "„The best parallel for this situation in the ethnographic record is in west Africa, as seen in the trade between the royal courts, such as Dahomey and Congo, and white traders on the coast. Trade was directly controlled by the native rulers”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-4-eksplozja-handlu-the-trade-explosion-27",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "4-eksplozja-handlu-the-trade-explosion",
+      "stems": [
+        "Co mogła Europa Umiarkowana dawać w zamian za luksusy śródziemnomorskie w okresie Hallstatt D?"
+      ],
+      "correct": [
+        "złoto, miedź, cynę, bursztyn, futra i niewolników"
+      ],
+      "distractors": [
+        "wino i oliwę wytwarzane na miejscu",
+        "ceramikę attycką czarnofigurową",
+        "papirus, len i tkaniny z Egiptu",
+        "srebrne monety bite w ośrodkach książęcych",
+        "surowe bryły żelaza jako główny towar",
+        "zboże sprowadzane okrężnie z Egiptu"
+      ],
+      "explanation": "Brak archeologicznych śladów eksportu; ośrodki leżały na końcach szlaków rzecznych (Sekwana, Ren, Dunaj), więc zapewne pośredniczyły w handlu surowcami z północy.",
+      "sourceExcerpt": "„Of the metals, iron was probably too bulky in raw form, but gold, copper and tin are likely possibilities. Amber, animal pelts and other products of the northern forests are further possibilities, and of course slaves”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-4-eksplozja-handlu-the-trade-explosion-28",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "4-eksplozja-handlu-the-trade-explosion",
+      "stems": [
+        "Jak rozmieszczone są bogate pochówki wokół ośrodków takich jak Asperg czy Heuneburg?"
+      ],
+      "correct": [
+        "najbogatsze blisko ośrodka, uboższe szerzej w terenie"
+      ],
+      "distractors": [
+        "wszystkie w jednym cmentarzu wewnątrz grodu",
+        "równomiernie, bez związku z ośrodkiem",
+        "wyłącznie na wybrzeżu Morza Śródziemnego",
+        "najbogatsze najdalej od ośrodka władzy",
+        "tylko wzdłuż późniejszych rzymskich dróg",
+        "wyłącznie w jaskiniach i schroniskach"
+      ],
+      "explanation": "To wzór „trybutarny” złożonego wodzostwa z rozdz. 1. Hierarchię grobów definiują importy (naczynia, ceramika grecka, jedwab) i złoto; niżej – komory z wozami, jeszcze niżej sztylety i ozdoby.",
+      "sourceExcerpt": "„Spatially in Hallstatt D2 and D3 these rich burials seems to conform to the ‘tribute’ distribution pattern … The richest burials are not all immediately around the centre, but do cluster within a few kilometres. The less rich burials are found more widely scattered”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-4-eksplozja-handlu-the-trade-explosion-29",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "4-eksplozja-handlu-the-trade-explosion",
+      "stems": [
+        "Dlaczego Collis uważa, że porównywanie posągu z Hirschlanden z rzeźbą grecką to błędne powołanie się na wpływy śródziemnomorskie?"
+      ],
+      "correct": [
+        "bo posągów nie handlowano, a tradycji miejscowej nie znamy"
+      ],
+      "distractors": [
+        "bo posąg wykonano z brązu, a nie z kamienia",
+        "bo posąg pochodzi dopiero z okresu rzymskiego",
+        "bo przedstawia bóstwo przejęte z Egiptu",
+        "bo został przywieziony gotowy z Grecji",
+        "bo w ogóle nie przedstawia człowieka",
+        "bo leżał w centralnym grobie księcia"
+      ],
+      "explanation": "Kamienny nagi mężczyzna z torkwesem, kapeluszem i sztyletem halsztackim stał zapewne na kurhanie; mechanizm przeniesienia takiej idei jest niejasny.",
+      "sourceExcerpt": "„we know little of any indigenous traditions, for instance in wood, and it is difficult to explain the mechanics of how such ideas might have travelled—unlike pottery and metalwork, statues were not being traded, and this is a case of the Mediterranean connection being wrongly invoked.”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-4-eksplozja-handlu-the-trade-explosion-30",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "4-eksplozja-handlu-the-trade-explosion",
+      "stems": [
+        "Co stało się z ośrodkami książęcymi Hallstatt D na początku V w. p.n.e.?"
+      ],
+      "correct": [
+        "upadły wraz z handlem, a peryferie przetrwały"
+      ],
+      "distractors": [
+        "przekształciły się w rzymskie miasta",
+        "zostały podbite i zajęte przez Greków",
+        "rozrosły się w wielkie oppida",
+        "przeniosły się całe do Italii",
+        "przetrwały bez zmian do czasów rzymskich",
+        "zostały zalane przez wylewy Dunaju"
+      ],
+      "explanation": "Ośrodki porzucono, bogate groby znikły; Heuneburg, łączący władzę, handel i produkcję, nie miał następcy przez 400 lat.",
+      "sourceExcerpt": "„For the first time a powerful group of individuals had become entirely dependent on the Mediterranean cities for its power … When the external trade collapsed, so did the core; the periphery survived and even prospered.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-4-eksplozja-handlu-the-trade-explosion-31",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "4-eksplozja-handlu-the-trade-explosion",
+      "stems": [
+        "Jaka zmiana uzbrojenia nastąpiła w Hallstatt D (od Brytanii po Austrię)?"
+      ],
+      "correct": [
+        "miecze zastąpiono sztyletami, główną bronią była włócznia"
+      ],
+      "distractors": [
+        "miecze z brązu zastąpiono łukami i strzałami",
+        "pojawiły się pierwsze kusze i proce",
+        "w walce zaczęto używać rydwanów bojowych",
+        "zrezygnowano z włóczni na rzecz toporów",
+        "wprowadzono kute zbroje płytowe",
+        "upowszechniły się ciężkie topory bojowe"
+      ],
+      "explanation": "Hallstatt C – miecze, Hallstatt D – sztylety (często symbole statusu, czasem z inkrustacją złota). Najbogatsze groby rzadko mają broń.",
+      "sourceExcerpt": "„One fashion which was more widespread, from Britain to Austria, was the change from swords to daggers … The major fighting weapon was still the spear, the only weapon in many ‘warrior’ graves”",
+      "difficulty": 2,
+      "status": "ok"
+    }
+  ]
+}

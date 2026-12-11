@@ -1,0 +1,561 @@
+{
+  "bookId": "collis-european-iron-age",
+  "bookTitle": "The European Iron Age (J. Collis)",
+  "chapterId": "3-przebudzenie-na-wschodzie-reawakening-in-the-east",
+  "chapterTitle": "3. Przebudzenie na Wschodzie (Reawakening in the East)",
+  "sourceHash": "fa6ce7c62dda14a9ede1d23e2b28f4faa345ff4d",
+  "questions": [
+    {
+      "id": "collis-european-iron-age-3-przebudzenie-na-wschodzie-reawakening-in-the-east-01",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "3-przebudzenie-na-wschodzie-reawakening-in-the-east",
+      "stems": [
+        "Skąd wyszedł około 900 r. p.n.e. impuls do ożywienia kontaktów we wschodniej części Morza Śródziemnego?"
+      ],
+      "correct": [
+        "z Lewantu – z fenickich miast handlowych jak Tyr i Sydon"
+      ],
+      "distractors": [
+        "z Grecji mykeńskiej odbudowującej swoje pałace",
+        "z Egiptu, który właśnie podbił wyspy Egei",
+        "z Europy Środkowej szlakami bursztynowymi",
+        "z Etrurii jako wielkiej potęgi morskiej",
+        "z Kartaginy założonej ok. 1200 r. p.n.e.",
+        "z kolonii greckich w południowej Italii"
+      ],
+      "explanation": "Fenickie miasta (Tyr, Sydon, Byblos, Al Mina) dostarczały dobra do świata asyryjskiego; sieć fenicka sięgnęła później Hiszpanii i Portugalii.",
+      "sourceExcerpt": "„The initial impulse for these changes came from the Levant, especially in the development of the trading cities of the east Mediterranean coast which were supplying goods to the established civilisations of the Mesopotamian world … Tyre and Sidon”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-3-przebudzenie-na-wschodzie-reawakening-in-the-east-02",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "3-przebudzenie-na-wschodzie-reawakening-in-the-east",
+      "stems": [
+        "Co archeologia mówi o tradycyjnych datach założenia kolonii fenickich (np. Kartagina ok. 900, Kition ok. 1200 p.n.e.)?"
+      ],
+      "correct": [
+        "że ich nie potwierdza – osadnictwo jest późniejsze"
+      ],
+      "distractors": [
+        "że są dokładnie potwierdzone wykopaliskami",
+        "że kolonie są starsze niż podaje tradycja",
+        "że Kartaginę założyli Grecy",
+        "że kolonii fenickich w ogóle nie było",
+        "że daty wyznaczono dendrochronologicznie",
+        "że Kition założono w okresie rzymskim"
+      ],
+      "explanation": "Kition nie ma śladów przed ok. 800, a Kartagina przed ok. 700 r. p.n.e. Prawda leży zapewne pomiędzy tradycją a wynikami wykopalisk.",
+      "sourceExcerpt": "„Kition in Cyprus, for instance, is supposed to have been founded around 1200 BC, but the excavations have produced no evidence for activity before about 800 BC, while Carthage … archaeologically only starts at 700 BC.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-3-przebudzenie-na-wschodzie-reawakening-in-the-east-03",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "3-przebudzenie-na-wschodzie-reawakening-in-the-east",
+      "stems": [
+        "Jakie przesłanki wskazują, że greckie osadnictwo na wschodnim wybrzeżu Egei było kolonizacją z zachodu?"
+      ],
+      "correct": [
+        "rozkład dialektów z zachodu na wschód i obronne fundacje"
+      ],
+      "distractors": [
+        "inskrypcje królów asyryjskich o osadnikach",
+        "zapisy pisma linearnego B z wybrzeża",
+        "zupełny brak ceramiki greckiej na wschodzie",
+        "urny kultury pól popielnicowych w Jonii",
+        "monety bite przez pierwszych kolonistów",
+        "pochówki w grobowcach tholos w Jonii"
+      ],
+      "explanation": "Dialekty eolskie i dorycki rozciągają się z zachodu na wschód; Stara Smyrna (umocnienia z IX w.) i Zagora na Andros wyglądają na celowe, obronne fundacje.",
+      "sourceExcerpt": "„Firstly, there is the evidence of dialects … the usual interpretation is one of colonisation from west to the east. The second set of evidence is that of defended sites, or sites which have been deliberately founded.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-3-przebudzenie-na-wschodzie-reawakening-in-the-east-04",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "3-przebudzenie-na-wschodzie-reawakening-in-the-east",
+      "stems": [
+        "Co mogą symbolizować wędzidła końskie w bogatych grobach wczesnogeometrycznych w Atenach?"
+      ],
+      "correct": [
+        "przynależność do warstwy konnych „rycerzy”"
+      ],
+      "distractors": [
+        "zawód handlarza końmi i mułami",
+        "kult bóstwa opiekującego się końmi",
+        "służbę w armii królów asyryjskich",
+        "pochówek woźnicy rydwanu wyścigowego",
+        "status niewolnika pracującego w stajni",
+        "pracę na roli przy orce końmi"
+      ],
+      "explanation": "Komplet broni i wędzidła w grobach z IX w. świadczą o narastającym różnicowaniu rangi; wędzidła mogą oznaczać klasę konnych „rycerzy”.",
+      "sourceExcerpt": "„one or two show evidence of the development of marked social differentiation, such as the one from the Agora with sword and horse bit, the latter perhaps symbolising in funerary ritual the existence of a knightly horse-riding class.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-3-przebudzenie-na-wschodzie-reawakening-in-the-east-05",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "3-przebudzenie-na-wschodzie-reawakening-in-the-east",
+      "stems": [
+        "Czym wyróżniało się Lefkandi na Eubei w X–IX w. p.n.e.?"
+      ],
+      "correct": [
+        "najbogatszymi grobami w Grecji i importami ze Wschodu"
+      ],
+      "distractors": [
+        "monumentalnym pałacem z czasów mykeńskich",
+        "najstarszą świątynią w porządku doryckim",
+        "pierwszą mennicą monet w całej Grecji",
+        "kolonią fenicką założoną na ziemi greckiej",
+        "zupełnym brakiem jakichkolwiek importów",
+        "budową pierwszego kamiennego teatru"
+      ],
+      "explanation": "Lefkandi kontrolowało cieśninę między Eubeą a Attyką; groby zawierają złoto i importy z Cypru, Fenicji i Syrii. Mogło też produkować wysokiej jakości żelazo.",
+      "sourceExcerpt": "„However, the wealthiest burials are not found on the mainland, but on the island Euboea, where recent excavations have revealed a settlement at Lefkandi … Its siting suggests that trading formed a major part of the economy”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-3-przebudzenie-na-wschodzie-reawakening-in-the-east-06",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "3-przebudzenie-na-wschodzie-reawakening-in-the-east",
+      "stems": [
+        "Które dwa miasta Eubei przodowały w greckiej ekspansji handlowej po porzuceniu Lefkandi?"
+      ],
+      "correct": [
+        "Chalkis i Eretria"
+      ],
+      "distractors": [
+        "Ateny i Korynt",
+        "Sparta i Argos",
+        "Teby i Megara",
+        "Milet i Smyrna",
+        "Tiryns i Mykeny",
+        "Samos i Rodos"
+      ],
+      "explanation": "Lefkandi porzucono w VIII w.; jego następcą było prawdopodobnie Chalkis. Źródła wspominają wojnę lelantyńską między Chalkis i Eretrią.",
+      "sourceExcerpt": "„Euboea was in the forefront of development, when the two major sites were Eretrea and Chalkis. The latter was possibly the successor of Lefkandi”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-3-przebudzenie-na-wschodzie-reawakening-in-the-east-07",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "3-przebudzenie-na-wschodzie-reawakening-in-the-east",
+      "stems": [
+        "Urartu, królestwo nad jeziorem Wan, jest ważne dla dziejów sztuki greckiej i italskiej, bo:"
+      ],
+      "correct": [
+        "bo wzory jego brązownictwa przejęły Grecja i Italia"
+      ],
+      "distractors": [
+        "bo jako pierwsze wprowadziło monety do Grecji",
+        "bo założyło własne kolonie w Italii",
+        "bo wynalazło alfabet przejęty przez Greków",
+        "bo podbiło Grecję w VIII w. p.n.e.",
+        "bo produkowało ceramikę geometryczną",
+        "bo dostarczało Grecji bałtyckiego bursztynu"
+      ],
+      "explanation": "Kotły na trójnogach z protomami (byki, gryfy), tarcze z fryzami zwierząt i lotosem – wzory te rozeszły się po Morzu Śródziemnym, a nawet do Europy Środkowej.",
+      "sourceExcerpt": "„We encounter types of vessels and display armour which were to become disseminated right through the Mediterranean area and even into central Europe, demonstrating the process of acculturation and orientalisation”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-3-przebudzenie-na-wschodzie-reawakening-in-the-east-08",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "3-przebudzenie-na-wschodzie-reawakening-in-the-east",
+      "stems": [
+        "Czym są „protomy” na kotłach trójnożnych typu urartyjskiego?"
+      ],
+      "correct": [
+        "głowami zwierząt lub stworów na ramionach kotła"
+      ],
+      "distractors": [
+        "nóżkami kotła w kształcie końskich kopyt",
+        "inskrypcjami z imionami królów fundatorów",
+        "uchwytami służącymi do przenoszenia kotła",
+        "pokrywami z brązu zdobionymi lotosem",
+        "pierścieniami do zawieszania tarcz",
+        "tłoczonymi fryzami z motywami roślinnymi"
+      ],
+      "explanation": "Kotły na trójnogach o nogach w kształcie kopyt miały na ramionach protomy: głowy byków, gryfów, rzadziej ludzi czy syren. W Grecji używano ich jako nagród i darów prestiżowych.",
+      "sourceExcerpt": "„The shoulders of these cauldrons, and the fixtures for the suspension rings are decorated with elaborate animal or mythological heads. These ‘protomes’ are commonly in the form of bulls’ heads, or gryphons”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-3-przebudzenie-na-wschodzie-reawakening-in-the-east-09",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "3-przebudzenie-na-wschodzie-reawakening-in-the-east",
+      "stems": [
+        "Co poza techniką przejęli Grecy i Italowie z bliskowschodniej metalurgii?"
+      ],
+      "correct": [
+        "idee – mityczne stwory, jak gryf, sfinks i Pegaz"
+      ],
+      "distractors": [
+        "system pisma klinowego na tabliczkach",
+        "kult zmarłych władców w mauzoleach",
+        "srebrną monetę z wizerunkiem króla",
+        "pałacową organizację gospodarki",
+        "styl ceramiki geometrycznej",
+        "ustrój demokratyczny z zgromadzeniem"
+      ],
+      "explanation": "Nie była to tylko kopia prestiżowych przedmiotów: do mitologii greckiej weszły stwory znane z wyrobów wschodnich (sfinks u Edypa, Pegaz, Chimera).",
+      "sourceExcerpt": "„But not merely was it a transfer of technological information or the simple imitation of prestige forms of metalwork, but also the adoption of ideas, such as the absorption by the Greek and Italian worlds of mythological, half human and half animal, beasts.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-3-przebudzenie-na-wschodzie-reawakening-in-the-east-10",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "3-przebudzenie-na-wschodzie-reawakening-in-the-east",
+      "stems": [
+        "O czym świadczą królewskie groby w Salaminie na Cyprze (VIII w. p.n.e.)?"
+      ],
+      "correct": [
+        "o rozległych kontaktach elity, od Egiptu po Grecję"
+      ],
+      "distractors": [
+        "o całkowitej izolacji Cypru od świata",
+        "o greckim podboju imperium asyryjskiego",
+        "o ubóstwie władców cypryjskich",
+        "o pochówkach wyłącznie ciałopalnych",
+        "o braku kontaktów z Grecją",
+        "o tym, że Cypr nie miał wtedy królów"
+      ],
+      "explanation": "Grobowce z dromosem i komorą z ciosu zawierały wozy z zabitymi zwierzętami, tron z kością słoniową (paralele w Nimrud), kotły z protomami i grecką ceramikę geometryczną.",
+      "sourceExcerpt": "„These graves show the extremely wide connections that an elite group was able to command with imports from Egypt, Assyria, the Levantine coast and the Greek world.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-3-przebudzenie-na-wschodzie-reawakening-in-the-east-11",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "3-przebudzenie-na-wschodzie-reawakening-in-the-east",
+      "stems": [
+        "Na co wskazuje położenie Pithekoussai (Ischia) i grecka obecność w Al Mina około 750 r. p.n.e.?"
+      ],
+      "correct": [
+        "że wczesna kolonizacja służyła handlowi, nie ziemi"
+      ],
+      "distractors": [
+        "że Grecy szukali przede wszystkim ziemi uprawnej",
+        "że kolonie zakładano wyłącznie z powodów religijnych",
+        "że Grecy uciekali przed Asyrią",
+        "że były to placówki wojskowe",
+        "że kolonie zakładali Fenicjanie",
+        "że chodziło o zdobycie niewolników"
+      ],
+      "explanation": "Al Mina leżała przy szlaku do Asyrii, Pithekoussai daleko na północy Italii, blisko bogactw metali Etrurii; korzystniejsze tereny rolnicze pominięto.",
+      "sourceExcerpt": "„The siting of Pithekoussai and the Greek presence at Al Mina suggest that the major interest in colonisation at this period was in trade rather than the acquisition of land.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-3-przebudzenie-na-wschodzie-reawakening-in-the-east-12",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "3-przebudzenie-na-wschodzie-reawakening-in-the-east",
+      "stems": [
+        "Jaka działalność była ważna w Pithekoussai?"
+      ],
+      "correct": [
+        "metalurgia – wytop żelaza z rud z Elby"
+      ],
+      "distractors": [
+        "uprawa winorośli na eksport do Grecji",
+        "produkcja papirusu z miejscowej trzciny",
+        "połów ślimaków do barwienia purpurą",
+        "wydobycie soli z morskich salin",
+        "bicie srebrnych monet dla Etrusków",
+        "budowa okrętów wojennych dla Chalkis"
+      ],
+      "explanation": "Rudę żelaza przywożono z Elby (ok. 200 km) do wytopu; produkowano też brązowe fibule typów północnoitalskich i greckich – fuzja wzorów.",
+      "sourceExcerpt": "„Excavation at Pithekoussai has demonstrated that metalworking was an important feature of the site, and iron ores were being imported from the island of Elba 200kms to the north”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-3-przebudzenie-na-wschodzie-reawakening-in-the-east-13",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "3-przebudzenie-na-wschodzie-reawakening-in-the-east",
+      "stems": [
+        "Jak w ceramice geometrycznej przedstawiano ludzi i zwierzęta?"
+      ],
+      "correct": [
+        "geometrycznie – trójkątne tułowie i „zapałki” zamiast kończyn"
+      ],
+      "distractors": [
+        "realistycznie, z cieniowaniem i perspektywą",
+        "jako czerwone sylwetki na czarnym tle",
+        "nie przedstawiano ich przez cały okres",
+        "jako mozaiki układane z kamyków",
+        "w stylu egipskim: głowa z profilu, tors en face",
+        "jako rzeźby przyklejane do brzuśca naczyń"
+      ],
+      "explanation": "Wielkie wazy nagrobne Mistrza Dipylonu (Kerameikos, Ateny) pokazują wystawienie zwłok, żałobników i igrzyska; postaci są geometryczne.",
+      "sourceExcerpt": "„Typical for the Geometric period, the bodies of both animals and humans are simplified into simple geometric shapes such as triangles, and the limbs are mere matchsticks.”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-3-przebudzenie-na-wschodzie-reawakening-in-the-east-14",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "3-przebudzenie-na-wschodzie-reawakening-in-the-east",
+      "stems": [
+        "Gdzie i kiedy w ceramice greckiej pojawił się styl orientalizujący?"
+      ],
+      "correct": [
+        "w Koryncie ok. 725 r. p.n.e., w Atenach ok. 700"
+      ],
+      "distractors": [
+        "w Atenach już w X w. p.n.e.",
+        "w Sparcie dopiero w VI w. p.n.e.",
+        "na Eubei w okresie submykeńskim",
+        "w Etrurii, zanim dotarł do Grecji",
+        "na Krecie jeszcze w okresie mykeńskim",
+        "w Pithekoussai po upadku Aten"
+      ],
+      "explanation": "W Koryncie pojawiły się pełniejsze sylwetki zwierząt i mitycznych stworów; styl ten prowadzi do waz figuralnych okresu archaicznego i klasycznego. W metalurgii orientalizacja nastąpiła wcześniej.",
+      "sourceExcerpt": "„In the last quarter of the eighth century, however, new innovations appear in the style of pottery painting at Corinth … from now on, starting from Corinth, and spreading to centres such as Athens by about 700 BC, the new more naturalistic orientalising style became dominant”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-3-przebudzenie-na-wschodzie-reawakening-in-the-east-15",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "3-przebudzenie-na-wschodzie-reawakening-in-the-east",
+      "stems": [
+        "Co sugerują kreteńskie tarcze z Groty Idajskiej podobne do wyrobów z Bliskiego Wschodu?"
+      ],
+      "correct": [
+        "migrację rzemieślników z Bliskiego Wschodu na Kretę"
+      ],
+      "distractors": [
+        "kreteński podbój królestwa Urartu",
+        "import tarcz z Europy Środkowej",
+        "że Kreta nie znała wcześniej metalurgii",
+        "że tarcze służyły wyłącznie do walki",
+        "że były to dobrze zachowane wyroby mykeńskie",
+        "że tarcze wykonano w Egipcie na zamówienie"
+      ],
+      "explanation": "Podobieństwo stylu i nowe techniki (np. filigran w złotnictwie) wskazują, że przemieszczali się sami rzemieślnicy – wędrowała wiedza techniczna i idee artystyczne.",
+      "sourceExcerpt": "„The stylistic similarity of some of the Cretan shields with those of the Near East suggests the migration of craftsmen from the Near East to Crete … Technical knowledge as well as artistic ideas were passing from one region to another.”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-3-przebudzenie-na-wschodzie-reawakening-in-the-east-16",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "3-przebudzenie-na-wschodzie-reawakening-in-the-east",
+      "stems": [
+        "Jak wyglądała większość greckich miejsc kultu w VIII w. p.n.e.?"
+      ],
+      "correct": [
+        "głównie sanktuaria pod gołym niebem, z ołtarzem"
+      ],
+      "distractors": [
+        "monumentalne świątynie z białego marmuru",
+        "pałace z salami tronowymi i magazynami",
+        "jaskinie przekształcone w całe miasta",
+        "kopułowe grobowce typu tholos",
+        "świątynie budowane na wzór egipski",
+        "agory otoczone kamiennymi portykami"
+      ],
+      "explanation": "Pod koniec VIII w. istniały już prawie wszystkie główne sanktuaria okresu klasycznego, ale budowli było mało (Perachora; drewniane Heraion na Samos z kolumnadą).",
+      "sourceExcerpt": "„In most cases there is at present no evidence for any building activity and most of them were open air sites, perhaps provided with an altar, but little else.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-3-przebudzenie-na-wschodzie-reawakening-in-the-east-17",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "3-przebudzenie-na-wschodzie-reawakening-in-the-east",
+      "stems": [
+        "Jak Snodgrass tłumaczy kult herosów i ponowne użycie grobów mykeńskich w VIII w. p.n.e.?"
+      ],
+      "correct": [
+        "jako sposób nowej arystokracji na uprawomocnienie władzy"
+      ],
+      "distractors": [
+        "jako powrót dynastii mykeńskich do władzy",
+        "jako przejaw rosnących wpływów asyryjskich",
+        "jako rabunek grobów w poszukiwaniu złota",
+        "jako dowód ciągłości pisma linearnego B",
+        "jako kult przodków przejęty od Fenicjan",
+        "jako ruch ludu wymierzony w arystokrację"
+      ],
+      "explanation": "Ofiary w grobach mykeńskich i genealogie wywodzące rody od herosów i bogów pomagały nowym elitom uzasadnić swoją pozycję; bogate groby dzieci wskazują na status dziedziczony.",
+      "sourceExcerpt": "„Snodgrass has seen in this the appearance of a new artistocracy and population eager to demonstrate their claims to power in the old order of things. This can also be detected in the genealogies”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-3-przebudzenie-na-wschodzie-reawakening-in-the-east-18",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "3-przebudzenie-na-wschodzie-reawakening-in-the-east",
+      "stems": [
+        "Czym różnią się najwcześniejsze inskrypcje greckie w alfabecie od zapisów mykeńskich?"
+      ],
+      "correct": [
+        "to teksty osobiste, nie rachunki biurokracji"
+      ],
+      "distractors": [
+        "są zapisane pismem klinowym na glinie",
+        "dotyczą wyłącznie spisów podatkowych",
+        "zapisano je w pałacach na tabliczkach",
+        "są całkowicie nieczytelne dla badaczy",
+        "zawierają jedynie imiona i tytuły królów",
+        "są w całości pisane po fenicku"
+      ],
+      "explanation": "Alfabet przejęto od Fenicjan; zamiast urzędowych obliczeń mamy np. żartobliwy napis o „kubku Krezusa” i Afrodycie (ok. 725 r. p.n.e.).",
+      "sourceExcerpt": "„In contrast to the bureaucratic computations of the Mycenaean scribes, the early inscription on a cup from Pithekoussai dated to around 725 BC states ‘this may not be the cup of Croesus, but whoever drinks from it will dream of fair Aphrodite’.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-3-przebudzenie-na-wschodzie-reawakening-in-the-east-19",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "3-przebudzenie-na-wschodzie-reawakening-in-the-east",
+      "stems": [
+        "Czego jeszcze brakowało w Grecji VIII w. p.n.e., mimo wielu cech świata klasycznego?"
+      ],
+      "correct": [
+        "miast – Ateny czy Korynt były skupiskami wsi"
+      ],
+      "distractors": [
+        "pisma alfabetycznego przejętego od Fenicjan",
+        "świątyń i sanktuariów pod gołym niebem",
+        "ceramiki malowanej w stylu geometrycznym",
+        "handlu z zagranicą przez kolonie",
+        "pochówków ciałopalnych w urnach",
+        "mitów i opowieści o herosach"
+      ],
+      "explanation": "Miasto mogło powstać przez zrośnięcie się osad przy wzroście ludności (Ateny) albo przez skupienie się ludzi za murami dla obrony (kolonie na wschodzie Egei).",
+      "sourceExcerpt": "„Centres such as Athens, Corinth and Sparta enjoyed an enormous increase in population, but they still were no more than an agglomeration of people, settled in small communities, and not as yet nucleated into anything that we can recognise as a town or city.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-3-przebudzenie-na-wschodzie-reawakening-in-the-east-20",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "3-przebudzenie-na-wschodzie-reawakening-in-the-east",
+      "stems": [
+        "Dlaczego Grecy nie założyli kolonii na wybrzeżu Toskanii, choć interesowały ich metale Etrurii?"
+      ],
+      "correct": [
+        "bo istniała tam organizacja zdolna stawić im czoła"
+      ],
+      "distractors": [
+        "bo Toskania była wtedy prawie bezludna",
+        "bo Etruskowie byli już potęgą morską",
+        "bo zakazali tego kupcy feniccy",
+        "bo w Toskanii nie było żadnych metali",
+        "bo klimat Toskanii był zbyt surowy",
+        "bo Rzym kontrolował całe wybrzeże"
+      ],
+      "explanation": "Pithekoussai założono na wyspie, daleko od Etrurii; w odróżnieniu od późniejszych kolonii południowej Italii nie próbowano osiedlać się na ziemiach etruskich.",
+      "sourceExcerpt": "„However, no attempt was made to establish a colony on the Tuscan mainland itself … which implies that there was already an organisation in that area sufficiently strong to meet the Greeks and the Phoenicians on equal terms.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-3-przebudzenie-na-wschodzie-reawakening-in-the-east-21",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "3-przebudzenie-na-wschodzie-reawakening-in-the-east",
+      "stems": [
+        "Jak według modelu Collisa powstawały miasta etruskie, np. Veii?"
+      ],
+      "correct": [
+        "z wiosek na płaskowyżu, które zrosły się w miasto"
+      ],
+      "distractors": [
+        "z kolonii założonych przez osadników greckich",
+        "z obozów wojskowych armii rzymskiej",
+        "z jednego pałacu wodza i jego dworu",
+        "z portów handlowych założonych przez Fenicjan",
+        "z sanktuariów pod gołym niebem na wzgórzach",
+        "z osad przeniesionych z Azji Mniejszej"
+      ],
+      "explanation": "Wokół płaskowyżów leżą skupiska cmentarzysk kultury Villanova – każde dla osobnej wioski; to „półskupienie” osadnictwa przypomina sytuację w ówczesnej Grecji.",
+      "sourceExcerpt": "„Around the plateaux on which the Etruscan towns were later to be founded are clusters of Villanovan cemeteries … On this model the villages gradually expand until they finally agglomerate into an urban complex which was fortified.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-3-przebudzenie-na-wschodzie-reawakening-in-the-east-22",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "3-przebudzenie-na-wschodzie-reawakening-in-the-east",
+      "stems": [
+        "Co zmieniło się w obrządku pogrzebowym Etrurii około 725 r. p.n.e.?"
+      ],
+      "correct": [
+        "gwałtownie wzrosło bogactwo grobów i importów"
+      ],
+      "distractors": [
+        "zarzucono pochówki, prochy wrzucano do rzek",
+        "wprowadzono mumifikację na wzór egipski",
+        "zakazano składania darów grobowych",
+        "groby stały się całkowicie jednakowe",
+        "zaczęto chować zmarłych w koloniach greckich",
+        "pojawiły się cmentarze wyłącznie dla dzieci"
+      ],
+      "explanation": "Wcześniej groby Villanova to zwykle jedna urna; od 725 r. p.n.e. rośnie bogactwo i zróżnicowanie społeczne, a wkrótce zaczyna się faza orientalizująca sztuki etruskiej.",
+      "sourceExcerpt": "„From 725 BC onwards, there was an enormous upsurge in interest in funerary rite, including the burial of extremely rich objects in the graves, evidence of an increasing social differentiation”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-3-przebudzenie-na-wschodzie-reawakening-in-the-east-23",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "3-przebudzenie-na-wschodzie-reawakening-in-the-east",
+      "stems": [
+        "Jak Collis rozstrzyga spór o pochodzenie Etrusków?"
+      ],
+      "correct": [
+        "byli ludem miejscowym, akulturowanym przez handel"
+      ],
+      "distractors": [
+        "przybyli do Italii z Lidii w Azji Mniejszej",
+        "byli potomkami kolonistów greckich",
+        "przybyli zza Alp jako jedno z plemion celtyckich",
+        "byli potomkami kupców fenickich",
+        "byli plemieniem germańskim z północy",
+        "przybyli do Italii z Egiptu"
+      ],
+      "explanation": "Akulturacja zależała od geografii, nie od pochodzenia: ludy na północ od Apeninów, kulturowo bliskie Etruskom, zostały w tyle, a Latynowie wokół Rzymu rozwijali się podobnie.",
+      "sourceExcerpt": "„The archaeological record is unequivocal about that much-debated question of the origin of the Etruscans. They were an indigenous people, who were slowly acculturalised under the influence of external trade”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-3-przebudzenie-na-wschodzie-reawakening-in-the-east-24",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "3-przebudzenie-na-wschodzie-reawakening-in-the-east",
+      "stems": [
+        "Co Collis uważa za główny czynnik akulturacji w Italii VIII w. p.n.e.?"
+      ],
+      "correct": [
+        "geografię – dostęp do szlaków handlowych"
+      ],
+      "distractors": [
+        "wspólny język z kolonistami greckimi",
+        "pochodzenie etniczne mieszkańców",
+        "religię przejętą od kupców fenickich",
+        "wczesny podbój przez Rzym",
+        "liczbę ludności w danym regionie",
+        "klimat sprzyjający uprawie zbóż"
+      ],
+      "explanation": "Bolonia (kultura Villanova) pozostała poza procesem orientalizacji przez ponad sto lat, choć była kulturowo bliska Etrurii; Latynowie przy Rzymie – przeciwnie.",
+      "sourceExcerpt": "„This process of acculturation seems not so much to be a matter of linguistic or cultural origin, as geographical determinism.”",
+      "difficulty": 3,
+      "status": "ok"
+    }
+  ]
+}

@@ -23,7 +23,9 @@
       "id": "historia",
       "title": "Historia",
       "icon": "🏛️",
-      "subjects": []
+      "subjects": [
+        "historia-europy"
+      ]
     }
   ],
   "semesters": [
@@ -35,7 +37,8 @@
         "wprowadzenie-do-psychologii-spolecznej",
         "podstawowe-umiejetnosci-psychologiczne",
         "biologiczne-podstawy-zachowan",
-        "angielski-b2"
+        "angielski-b2",
+        "historia-europy"
       ]
     }
   ],
@@ -88,6 +91,14 @@
       "title": "Angielski B2",
       "books": [
         "angielski-b2-gramatyka"
+      ]
+    },
+    {
+      "id": "historia-europy",
+      "title": "Historia Europy",
+      "books": [
+        "collis-european-iron-age",
+        "mckitterick-charlemagne"
       ]
     }
   ],
@@ -570,6 +581,90 @@
           "id": "past-tenses",
           "title": "Past tenses",
           "questionCount": 18,
+          "cheatsheet": true
+        }
+      ]
+    },
+    {
+      "id": "collis-european-iron-age",
+      "title": "The European Iron Age (J. Collis)",
+      "chapters": [
+        {
+          "id": "1-postawy-wobec-przeszlosci-attitudes-to-the-past",
+          "title": "1. Postawy wobec przeszłości (Attitudes to the Past)",
+          "questionCount": 29,
+          "cheatsheet": true
+        },
+        {
+          "id": "2-stary-porzadek-the-old-order",
+          "title": "2. Stary porządek (The Old Order)",
+          "questionCount": 24,
+          "cheatsheet": true
+        },
+        {
+          "id": "3-przebudzenie-na-wschodzie-reawakening-in-the-east",
+          "title": "3. Przebudzenie na Wschodzie (Reawakening in the East)",
+          "questionCount": 24,
+          "cheatsheet": true
+        },
+        {
+          "id": "4-eksplozja-handlu-the-trade-explosion",
+          "title": "4. Eksplozja handlu (The Trade Explosion)",
+          "questionCount": 31,
+          "cheatsheet": true
+        },
+        {
+          "id": "5-odwrocenie-trendu-500-250-p-n-e-the-tide-turns",
+          "title": "5. Odwrócenie trendu, 500–250 p.n.e. (The Tide Turns)",
+          "questionCount": 29,
+          "cheatsheet": true
+        },
+        {
+          "id": "6-ozywienie-gospodarcze-the-economic-revival",
+          "title": "6. Ożywienie gospodarcze (The Economic Revival)",
+          "questionCount": 24,
+          "cheatsheet": true
+        },
+        {
+          "id": "7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond",
+          "title": "7. Imperium rzymskie i poza nim (The Roman Empire and Beyond)",
+          "questionCount": 24,
+          "cheatsheet": true
+        }
+      ]
+    },
+    {
+      "id": "mckitterick-charlemagne",
+      "title": "Charlemagne: The Formation of a European Identity (R. McKitterick)",
+      "chapters": [
+        {
+          "id": "1-wizerunki-karola-wielkiego-representations-of-charlemagne",
+          "title": "1. Wizerunki Karola Wielkiego (Representations of Charlemagne)",
+          "questionCount": 37,
+          "cheatsheet": true
+        },
+        {
+          "id": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+          "title": "2. Pipinidzi, Arnulfingowie i Agilolfingowie: powstanie dynastii",
+          "questionCount": 49,
+          "cheatsheet": true
+        },
+        {
+          "id": "3-dwor-krolewski-the-royal-court",
+          "title": "3. Dwór królewski (The royal court)",
+          "questionCount": 36,
+          "cheatsheet": true
+        },
+        {
+          "id": "4-krol-i-krolestwo-komunikacja-i-tozsamosci",
+          "title": "4. Król i królestwo: komunikacja i tożsamości",
+          "questionCount": 41,
+          "cheatsheet": true
+        },
+        {
+          "id": "5-correctio-wiedza-i-wladza",
+          "title": "5. Correctio, wiedza i władza",
+          "questionCount": 38,
           "cheatsheet": true
         }
       ]

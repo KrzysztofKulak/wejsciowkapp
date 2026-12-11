@@ -1,0 +1,561 @@
+{
+  "bookId": "collis-european-iron-age",
+  "bookTitle": "The European Iron Age (J. Collis)",
+  "chapterId": "2-stary-porzadek-the-old-order",
+  "chapterTitle": "2. Stary porządek (The Old Order)",
+  "sourceHash": "edc2f32606a79d65e5bf24c536b2261dec9463f8",
+  "questions": [
+    {
+      "id": "collis-european-iron-age-2-stary-porzadek-the-old-order-01",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "2-stary-porzadek-the-old-order",
+      "stems": [
+        "Dlaczego wraz z metalurgią brązu narodziła się trwała zależność między Morzem Śródziemnym a Europą Umiarkowaną?"
+      ],
+      "correct": [
+        "bo cyna i miedź występują tylko w nielicznych miejscach"
+      ],
+      "distractors": [
+        "bo brąz wytapiano wyłącznie w Egipcie",
+        "bo rolnictwo nie mogło się rozwinąć bez brązu",
+        "bo żelazo było wtedy dostępne prawie wszędzie",
+        "bo Grecy zakazali produkcji brązu na północy",
+        "bo brąz był walutą w całej Europie",
+        "bo bursztyn wymieniano wyłącznie na brąz"
+      ],
+      "explanation": "Rejony takie jak Egea czy Skandynawia musiały polegać na handlu dalekosiężnym, by zdobyć cynę i miedź; niestety źródła metalu rzadko da się ustalić analizą pierwiastków śladowych.",
+      "sourceExcerpt": "„It was, however, the advent of bronze metallurgy that started the symbiotic relationship between the two areas. Copper, and more especially tin, are of localised occurrence, and areas such as the Aegean or Scandinavia were forced to rely on long-distance trade”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-2-stary-porzadek-the-old-order-02",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "2-stary-porzadek-the-old-order",
+      "stems": [
+        "Jakim towarem łatwo śledzić archeologicznie handel z Bałtyku na południe w epoce brązu?"
+      ],
+      "correct": [
+        "bursztynem, płynącym Łabą i Odrą aż do Egei"
+      ],
+      "distractors": [
+        "solą wydobywaną w kopalniach Hallstatt",
+        "cyną z kopalń Kornwalii",
+        "srebrem z kopalń Hiszpanii",
+        "jedwabiem sprowadzanym z Chin",
+        "obsydianem z wulkanów Anatolii",
+        "kością słoniową z Afryki"
+      ],
+      "explanation": "Bursztyn szedł z Bałtyku rzekami (Łaba, Odra) do Egei, a w zamian brąz z Europy Środkowej docierał do Skandynawii; sól z Halle mogła być podstawą bogactwa grobu z Leubingen.",
+      "sourceExcerpt": "„Amber from the Baltic is one of the easiest to identify archaeologically, passing down the river routes of the Elbe and Oder, and reaching the Aegean, while in return from central Europe bronze reached Scandinavia”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-2-stary-porzadek-the-old-order-03",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "2-stary-porzadek-the-old-order",
+      "stems": [
+        "Czym był system pałacowy minojskiej Krety i mykeńskiej Grecji?"
+      ],
+      "correct": [
+        "magazynem nadwyżek utrzymującym rzemieślników i urzędników"
+      ],
+      "distractors": [
+        "siecią niezależnych wiosek bez władzy centralnej",
+        "zbiorem portów handlowych rządzonych przez Fenicjan",
+        "systemem świątyń bez funkcji gospodarczych",
+        "federacją koczowniczych plemion pasterskich",
+        "siecią grodzisk obronnych jak w Europie Środkowej",
+        "rynkiem opartym na obiegu monety"
+      ],
+      "explanation": "Pałace gromadziły zboże i oliwę, utrzymywały specjalistów i mogły kontrolować produkcję; do zarządzania służyli urzędnicy zapisujący rachunki po grecku (pismo linearne B).",
+      "sourceExcerpt": "„The palaces acted as centralised stores for grain, olive oil and other agricultural surplus, and this in turn was used to support specialists of many kinds … there appeared a class of bureaucrats who inscribed their accounts on tablets of clay, in Greek.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-2-stary-porzadek-the-old-order-04",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "2-stary-porzadek-the-old-order",
+      "stems": [
+        "Jakie trzy innowacje sprawiły, że miecz z rękojeścią z kołnierzem (flange-hilted) zrewolucjonizował walkę w XIII–XII w. p.n.e.?"
+      ],
+      "correct": [
+        "długie ostrze z rękojeścią, liściowaty kształt i kołnierz"
+      ],
+      "distractors": [
+        "żelazne ostrze, krótka głownia i brązowa pochwa",
+        "krótkie ostrze do pchnięć, nity i drewniany uchwyt",
+        "zakrzywione ostrze, kolec i mała tarcza",
+        "dwa ostrza, złota rękojeść i bogate zdobienia",
+        "lekkie ostrze, jelec i ostry grot",
+        "stalowy rdzeń, kolba i hak do ściągania"
+      ],
+      "explanation": "Lepsze odlewy (z dodatkiem ołowiu) pozwoliły zrobić długie miecze; liściowate ostrze z ciężarem przy końcu umożliwiło cięcie, a kołnierz – pewny chwyt. Miecze te rozeszły się od Brytanii po Cypr.",
+      "sourceExcerpt": "„Partly these swords owe their appearance to technological developments … The second innovation was the leaf-shape of the blade which placed all the weight at the point, allowing the warrior to fight by slashing rather than fencing. The flange-hilt … was the third innovation”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-2-stary-porzadek-the-old-order-05",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "2-stary-porzadek-the-old-order",
+      "stems": [
+        "Gdzie najpewniej narodziły się miecze z rękojeścią z kołnierzem i inne innowacje metalurgiczne późnej epoki brązu?"
+      ],
+      "correct": [
+        "na Nizinie Węgierskiej"
+      ],
+      "distractors": [
+        "w Mykenach na Peloponezie",
+        "na Krecie minojskiej",
+        "w południowej Skandynawii",
+        "w Egipcie faraonów",
+        "w południowej Brytanii",
+        "w hetyckiej Anatolii"
+      ],
+      "explanation": "Typologiczni przodkowie tych mieczy występują tylko w rejonie Niziny Węgierskiej; stąd mogły pochodzić też fibula, zbroja (nagolenniki, pancerze, hełmy) i być może naczynia brązowe.",
+      "sourceExcerpt": "„The typological ancestors of these swords are only found in and around the Hungarian Plain, and this area may have been the origin of other metalworking innovations, such as the safety-pin brooch, defensive armour”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-2-stary-porzadek-the-old-order-06",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "2-stary-porzadek-the-old-order",
+      "stems": [
+        "Dlaczego obecność „północnych” mieczy w późnych grobach mykeńskich nie dowodzi, że Mykeny zniszczyli najeźdźcy z północy?"
+      ],
+      "correct": [
+        "bo leżą w zwykłych grobach – przyjęto je przed upadkiem"
+      ],
+      "distractors": [
+        "bo takich mieczy w Grecji w ogóle nie znaleziono",
+        "bo miecze te były wyłącznie greckiego wyrobu",
+        "bo najeźdźcy z północy nie używali broni",
+        "bo Mykeny upadły przed wynalezieniem tych mieczy",
+        "bo trafiły do Grecji dopiero w epoce żelaza",
+        "bo nosili je wyłącznie kapłani w obrzędach"
+      ],
+      "explanation": "Miecze z Węgier zostały przyjęte przez samych Mykeńczyków, więc ich obecność nie świadczy o inwazji.",
+      "sourceExcerpt": "„which has led some scholars to suggest that it was destroyed by invaders from the north, but they are in fact found in normal Mycenaean graves, and had clearly been adopted before the civilisation collapsed.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-2-stary-porzadek-the-old-order-07",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "2-stary-porzadek-the-old-order",
+      "stems": [
+        "Jakie są dwie główne przewagi żelaza nad brązem?"
+      ],
+      "correct": [
+        "rudy są powszechne, a kute żelazo daje twardsze ostrze"
+      ],
+      "distractors": [
+        "żelazo łatwo się odlewa i w ogóle nie rdzewieje",
+        "żelazo jest lżejsze i błyszczy jak złoto",
+        "żelazo topi się w niższej temperaturze niż miedź",
+        "żelazo nie wymaga do wytopu węgla drzewnego",
+        "żelazo można łatwo stopić z cyną",
+        "żelazo nadaje się wyłącznie na ozdoby"
+      ],
+      "explanation": "Rudy żelaza (np. hematyt, ruda darniowa) są dostępne prawie wszędzie, więc narzędzia mogły być lokalne i tańsze; kute żelazo przewyższa twardością brąz.",
+      "sourceExcerpt": "„the ubiquity of the ores meant that implements could be made more locally and so more cheaply. The second advantage of iron is that it can produce a harder, tougher and sharper cutting edge.”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-2-stary-porzadek-the-old-order-08",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "2-stary-porzadek-the-old-order",
+      "stems": [
+        "Dlaczego wytwarzanie przedmiotów z żelaza wymagało zupełnie nowych umiejętności?"
+      ],
+      "correct": [
+        "bo nie dało się go odlać – trzeba było kuć i nawęglać"
+      ],
+      "distractors": [
+        "bo rudy żelaza występowały tylko w kopalniach głębinowych",
+        "bo żelazo trzeba było stapiać z cyną",
+        "bo wymagało pisma do zapisywania receptur",
+        "bo żelazo topiło się w zbyt niskiej temperaturze",
+        "bo żelazo kuto wyłącznie na zimno bez ognia",
+        "bo żelazo trzeba było odlewać w formach dwuczęściowych"
+      ],
+      "explanation": "Złoto, miedź czy brąz topi się i odlewa; żelazo z dymarki to gąbczasta „łupka” pełna żużla. Trzeba ją kuć, a twarde ostrze daje dopiero nawęglanie (powtarzane grzanie, kucie i hartowanie).",
+      "sourceExcerpt": "„As temperatures sufficiently high to melt the iron were unattainable, casting was impossible; the iron could only be formed into a useful implement by forging … The iron needs alloying with a small amount of carbon to produce steel”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-2-stary-porzadek-the-old-order-09",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "2-stary-porzadek-the-old-order",
+      "stems": [
+        "Na czym polegała technika „pakietowania” (piling) przy wyrobie żelaznych ostrzy?"
+      ],
+      "correct": [
+        "na zgrzewaniu płytek żelaza z cienką warstwą stali"
+      ],
+      "distractors": [
+        "na odlewaniu żelaza w glinianych formach",
+        "na powlekaniu żelaznego ostrza brązem",
+        "na stapianiu żelaza z cyną w tyglu",
+        "na hartowaniu gotowego ostrza w oliwie",
+        "na zdobieniu ostrza złotą inkrustacją",
+        "na wytapianiu żelaza z rud siarczkowych"
+      ],
+      "explanation": "Prymitywne nawęglanie utwardzało tylko powierzchnię, rdzeń zostawał miękki; zgrzewanie płytek z warstwą stali dawało ostrze z naprzemiennych warstw żelaza i miękkiej stali.",
+      "sourceExcerpt": "„The earliest answer to this problem was ‘piling’ the forging of slabs of iron together, each with a ‘skin’ of steel, so forming a composite blade of alternating iron and mild steel.”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-2-stary-porzadek-the-old-order-10",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "2-stary-porzadek-the-old-order",
+      "stems": [
+        "Dlaczego początkowo żelazo przyjmowano raczej dla prestiżu niż dla użyteczności?"
+      ],
+      "correct": [
+        "bo wczesne żelazo nie było lepsze od dobrego brązu"
+      ],
+      "distractors": [
+        "bo żelazo było znacznie tańsze od brązu",
+        "bo żelazo w ogóle nie ulegało korozji",
+        "bo żelazne ostrza były zawsze najtwardsze",
+        "bo żelaza w ogóle nie dało się kuć",
+        "bo brąz zakazano przy pochówkach elit",
+        "bo żelazo z meteorytów świeciło w ciemności"
+      ],
+      "explanation": "Zanim opanowano nawęglanie, żelazne ostrza nie przewyższały brązów, więc żelazo było najpierw cennym, prestiżowym materiałem.",
+      "sourceExcerpt": "„Initially it was difficult to produce iron blades which were technically superior to contemporary bronzes, so at first it was mostly adopted more for reasons of prestige rather than usability.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-2-stary-porzadek-the-old-order-11",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "2-stary-porzadek-the-old-order",
+      "stems": [
+        "O czym świadczy wczesny żelazny sztylet z bogatego grobu w Alaça Hüyük w Anatolii?"
+      ],
+      "correct": [
+        "że żelazo było dobrem elit w kulturze o zaawansowanej metalurgii"
+      ],
+      "distractors": [
+        "że żelazo było wtedy metalem codziennego użytku",
+        "że żelazo przywieziono do Anatolii z Europy",
+        "że Hetyci i ich poprzednicy nie znali brązu",
+        "że grób należał do miejscowego kowala",
+        "że żelazo było tańsze od miedzi i cyny",
+        "że sztylet był importem z Egiptu faraonów"
+      ],
+      "explanation": "Sztylet leżał w bogatym grobie z ozdobami ze złota i figurkami inkrustowanymi srebrem – metalurgia była tam na tyle zaawansowana, że umożliwiała obróbkę żelaza.",
+      "sourceExcerpt": "„Firstly, the find is in a context of high social status … secondly, the technology of the bronze work is as high as anywhere else in the world at this time … a technology sufficiently high to permit iron working.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-2-stary-porzadek-the-old-order-12",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "2-stary-porzadek-the-old-order",
+      "stems": [
+        "Co pokazują źródła hetyckie (np. list Hattusilisa III) o żelazie w II tysiącleciu p.n.e.?"
+      ],
+      "correct": [
+        "że żelazo było dobrem królewskim pod kontrolą władcy"
+      ],
+      "distractors": [
+        "że żelazo było tanim metalem dla chłopów",
+        "że Hetyci sprowadzali żelazo z Grecji",
+        "że żelazo zakazano jako metal nieczysty",
+        "że żelazo służyło wyłącznie do bicia monet",
+        "że produkcja żelaza była wolna od kontroli",
+        "że żelaza używano tylko do ozdób kobiecych"
+      ],
+      "explanation": "Żelazo było wtedy warte więcej niż złoto, nawet ostrze sztyletu było darem godnym króla, a „dom pieczęci” sugeruje królewską kontrolę wytwarzania.",
+      "sourceExcerpt": "„Firstly, iron was a subject worthy of discussion between the most powerful rulers in the Near East and even such small items as dagger blades made worthy royal gifts. Secondly, the reference to the ‘seal-house’ … implies that there was direct royal control of iron production.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-2-stary-porzadek-the-old-order-13",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "2-stary-porzadek-the-old-order",
+      "stems": [
+        "Które z proponowanych wyjaśnień upadku cywilizacji mykeńskiej Collis uznaje za archeologicznie zdyskredytowane?"
+      ],
+      "correct": [
+        "najazd z północy (wiązany z mitycznymi Danaidami)"
+      ],
+      "distractors": [
+        "udział Greków w „Ludach Morza”",
+        "pogorszenie klimatu i susze",
+        "nadmierną eksploatację zasobów rolnych",
+        "upadek scentralizowanej gospodarki pałacowej",
+        "zerwanie dalekosiężnych szlaków handlowych",
+        "trzęsienia ziemi w niektórych ośrodkach"
+      ],
+      "explanation": "Proponowano: najazd z północy (zdyskredytowany), udział w Ludach Morza, susze, przeciążenie rolnictwa; pewne jest zniknięcie pałaców, pisma, luksusów i spadek liczby ludności.",
+      "sourceExcerpt": "„A number of causes have been postulated for this collapse: an invasion from the north, which has been tied in with the mythical Danaïds (though archaeologically this has generally been discredited); the involvement of the Greeks themselves in the so-called ‘Peoples of the Sea’ … climatic deterioration … over-exploitation”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-2-stary-porzadek-the-old-order-14",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "2-stary-porzadek-the-old-order",
+      "stems": [
+        "Co zniknęło wraz z upadkiem świata mykeńskiego?"
+      ],
+      "correct": [
+        "pałace, pismo linearne B i luksusowe rzemiosło"
+      ],
+      "distractors": [
+        "rolnictwo i hodowla zwierząt",
+        "wszystkie osady na terenie Grecji",
+        "język grecki i jego dialekty",
+        "wszelkie używanie metalu w Grecji",
+        "jakiekolwiek pochówki zmarłych",
+        "handel z Cyprem, i to na zawsze"
+      ],
+      "explanation": "Zniknęła cała nadbudowa: ceramika i metalurgia luksusowa, import kości słoniowej i złota, kamieniarka z ciosu i tabliczki rachunkowe pałaców; spadła też liczba ludności.",
+      "sourceExcerpt": "„Certainly we see the disappearance of many aspects of civilisation: the production of fine pottery and metalwork; the importation of luxury goods such as ivory, gold and faience; developed stone ashlar building techniques; and the Linear B tablets”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-2-stary-porzadek-the-old-order-15",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "2-stary-porzadek-the-old-order",
+      "stems": [
+        "Dlaczego szacunki spadku ludności po upadku Myken (np. do 1/10) należy traktować ostrożnie?"
+      ],
+      "correct": [
+        "bo opierają się na skorupach – upaść mógł sam przemysł garncarski"
+      ],
+      "distractors": [
+        "bo zachowały się dokładne pałacowe spisy ludności",
+        "bo ludność w tym okresie wyraźnie wzrosła",
+        "bo skorupy ceramiki w ogóle nie występują w Grecji",
+        "bo w Grecji nie prowadzono badań powierzchniowych",
+        "bo wszyscy mieszkańcy przenieśli się do Egiptu",
+        "bo liczbę ludności znamy z tabliczek linearnych"
+      ],
+      "explanation": "Badania powierzchniowe liczą skorupy; trudno przełożyć je na liczbę ludzi. Gdyby spadek był tak ogromny, trudno wyjaśnić np. dynamiczną Spartę VIII w.",
+      "sourceExcerpt": "„it is difficult to translate potsherds into population sizes, and we may be seeing the collapse of the pottery industry, and indeed a period when pottery was not in great use, as much as a decline in the actual population using it.”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-2-stary-porzadek-the-old-order-16",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "2-stary-porzadek-the-old-order",
+      "stems": [
+        "Co pokazuje długie trwanie Enkomi na Cyprze po ok. 1200 p.n.e.?"
+      ],
+      "correct": [
+        "że upadek nie nastąpił wszędzie naraz"
+      ],
+      "distractors": [
+        "że Cypr był pierwszym miejscem upadku",
+        "że na Cyprze nigdy nie było Mykeńczyków",
+        "że Enkomi zniszczyli najeźdźcy z północy",
+        "że Cypr zerwał kontakty z Europą Środkową",
+        "że na Cyprze nie znano wtedy żelaza",
+        "że miasto zbudowano w epoce żelaza"
+      ],
+      "explanation": "Enkomi miało kamienne budynki i brukowane ulice, importowało dobra z Egiptu i Bliskiego Wschodu i utrzymywało kontakty z Europą Środkową, aż zniszczyło je trzęsienie ziemi ok. 1050 r. p.n.e.",
+      "sourceExcerpt": "„In other words not all aspects of Mycenaean civilisation disappeared at the same time in all areas … This is especially true of Cyprus, where the town of Enkomi … continued as a flourishing settlement until as late as about 1050 BC”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-2-stary-porzadek-the-old-order-17",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "2-stary-porzadek-the-old-order",
+      "stems": [
+        "Dlaczego w okresie protogeometrycznym żelazo stało się w Grecji podstawowym materiałem na broń i narzędzia?"
+      ],
+      "correct": [
+        "najpewniej z braku brązu po zerwaniu handlu"
+      ],
+      "distractors": [
+        "bo wprowadzenie żelaza zawsze kończy produkcję brązu",
+        "bo żelazo było tańsze w imporcie z Egiptu",
+        "bo brąz zakazano z powodów religijnych",
+        "bo w Grecji odkryto nagle złoża cyny",
+        "bo żelazo było modne wśród arystokracji",
+        "bo brąz zastąpiono kamieniem"
+      ],
+      "explanation": "Grecja była niemal odcięta od źródeł miedzi i cyny; wprowadzenie żelaza zwykle nie zabija przemysłu brązowniczego, więc to raczej brak brązu wymusił żelazo (do tego mogły dojść nowe techniki kucia).",
+      "sourceExcerpt": "„It is more likely that the concentration on iron was due to the difficulty in obtaining bronze. There may also have been technological innovations in iron working which led to its adoption.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-2-stary-porzadek-the-old-order-18",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "2-stary-porzadek-the-old-order",
+      "stems": [
+        "Jakie innowacje w ceramice przyniósł koniec okresu protogeometrycznego w Grecji?"
+      ],
+      "correct": [
+        "koło garncarskie, cyrkiel i wielopędzelek"
+      ],
+      "distractors": [
+        "glazurę cynową i malowanie postaci ludzkich",
+        "ceramikę czerwonofigurową z Aten",
+        "odlewanie naczyń w kamiennych formach",
+        "ręcznie lepione naczynia bez zdobień",
+        "wypalanie w zamkniętych piecach kopułowych",
+        "malowanie rozbudowanych scen mitologicznych"
+      ],
+      "explanation": "Wraz z kołem poprawiła się jakość gliny i wypału; cyrkiel i wielopędzelek pozwoliły malować dokładne koła i równoległe linie – to początek prestiżowej ceramiki greckiej.",
+      "sourceExcerpt": "„Firstly, the potter’s wheel was introduced … Secondly, there is an innovation in the decorative techniques … we see the introduction of the compass, and also of the multiple brush”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-2-stary-porzadek-the-old-order-19",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "2-stary-porzadek-the-old-order",
+      "stems": [
+        "Jak wyglądało społeczeństwo greckie okresu protogeometrycznego?"
+      ],
+      "correct": [
+        "rolnicze, ze wsi i zagród, słabo zróżnicowane"
+      ],
+      "distractors": [
+        "scentralizowane wokół pałaców i biurokracji",
+        "miejskie, z rozbudowanymi agorami i portami",
+        "koczownicze, bez stałych osad",
+        "zdominowane przez kupców z Fenicji",
+        "oparte na wielkich majątkach ziemskich",
+        "skupione wokół akropoli ze świątyniami"
+      ],
+      "explanation": "Pałace i biurokracja zniknęły, groby są ubogie, zróżnicowanie słabe; mimo to właśnie wtedy rodzi się cywilizacja wyraźnie grecka, prowadząca do świata klasycznego.",
+      "sourceExcerpt": "„Although society was not classless, evidence of social differentiation is meagre … This was an essentially agricultural society based on small villages or single farms.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-2-stary-porzadek-the-old-order-20",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "2-stary-porzadek-the-old-order",
+      "stems": [
+        "Jak w późnej epoce brązu (1200–700 p.n.e.) zmieniło się w Europie Umiarkowanej wyrażanie statusu?"
+      ],
+      "correct": [
+        "bogate groby znikły, cenne rzeczy trafiały do skarbów i rzek"
+      ],
+      "distractors": [
+        "pojawiły się pierwsze królewskie mauzolea",
+        "bogactwo pokazywano wyłącznie w domach osad",
+        "wszystkich zmarłych chowano z pełną bronią",
+        "całkowicie zniknęła hierarchia społeczna",
+        "groby stały się bogatsze niż kiedykolwiek",
+        "status wyrażano liczbą monet w grobie"
+      ],
+      "explanation": "Pancerze, tarcze, miecze, naczynia i okucia wozów wciąż występują, ale w skarbach i jako znaleziska z rzek; społeczeństwo pozostało hierarchiczne, choć rytuał pogrzebowy tego nie pokazuje.",
+      "sourceExcerpt": "„The only obvious change is in the disappearance of exceptionally rich burials. But the rich items … are still relatively common, though now they occur in hoards or as stray finds in rivers. A hierarchical society still existed, but it was no longer clearly symbolised in the burial rite.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-2-stary-porzadek-the-old-order-21",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "2-stary-porzadek-the-old-order",
+      "stems": [
+        "Czym różnił się zasięg codziennych wyrobów z brązu od zasięgu przedmiotów prestiżowych w późnej epoce brązu?"
+      ],
+      "correct": [
+        "narzędzia zostawały lokalnie, prestiżowe czarki krążyły szeroko"
+      ],
+      "distractors": [
+        "narzędzia rozchodziły się po całej Europie, czarki nie",
+        "obie grupy wyrobów miały dokładnie ten sam zasięg",
+        "przedmioty prestiżowe wytwarzano wyłącznie w Grecji",
+        "narzędzia codzienne importowano z Egiptu",
+        "czarek używano wyłącznie w Brytanii",
+        "przedmiotów prestiżowych w ogóle nie było"
+      ],
+      "explanation": "Siekierki, dłuta i groty to lokalna produkcja masowa; czarki typu Jenišovice czy Sartrup świadczą o kontaktach elit, także przez Alpy.",
+      "sourceExcerpt": "„Only rarely did such items travel far from their place of manufacture. In contrast, there is a range of prestige items that often crossed from one zone to another. The various types of cups … extends from central Italy … into southern Scandinavia.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-2-stary-porzadek-the-old-order-22",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "2-stary-porzadek-the-old-order",
+      "stems": [
+        "Co charakteryzuje kulturę pól popielnicowych (Urnfields)?"
+      ],
+      "correct": [
+        "ciałopalenie i urny na płaskich cmentarzyskach"
+      ],
+      "distractors": [
+        "bogate pochówki szkieletowe pod wielkimi kurhanami",
+        "chowanie zmarłych w wozach i rydwanach",
+        "kamienne grobowce kopułowe typu tholos",
+        "pochówki w jaskiniach z darami",
+        "mumifikacja zmarłych na wzór egipski",
+        "zupełny brak jakichkolwiek grobów"
+      ],
+      "explanation": "Rozległe kontakty w Europie Środkowej, sięgające Italii i Katalonii, odbijają się w obrządku ciałopalnym i charakterystycznych urnach; metalu w grobach jest mało.",
+      "sourceExcerpt": "„These extensive contacts within central Europe … were echoed by two other features, firstly the burial rite of cremation, and secondly by the distinctive pottery found in the graves, especially the urn itself. Typically the graves are concentrated in flat cemeteries (Urnfields)”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-2-stary-porzadek-the-old-order-23",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "2-stary-porzadek-the-old-order",
+      "stems": [
+        "Z czym wiąże się najwcześniejsza faza kopalni w Hallstatt (ok. 1000 p.n.e.)?"
+      ],
+      "correct": [
+        "z wydobyciem soli kamiennej"
+      ],
+      "distractors": [
+        "z wydobyciem złota",
+        "z wytopem żelaza",
+        "z obróbką bursztynu",
+        "z kopaniem cyny",
+        "z wyrobem ceramiki",
+        "z budową świątyń"
+      ],
+      "explanation": "Umiejętności górnicze z kopalni miedzi w Tyrolu przeniesiono ok. 1000 r. p.n.e. na wydobycie soli w Hallstatt; ta pierwsza faza trwała ok. 200 lat.",
+      "sourceExcerpt": "„Specialist communities were already mining copper ores in elaborate underground mines in the Austrian Tyrol, and around 1000 BC, this mining skill was extended to salt extraction with the earliest phase of mining at Hallstatt.”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-2-stary-porzadek-the-old-order-24",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "2-stary-porzadek-the-old-order",
+      "stems": [
+        "Jaki obraz Europy Umiarkowanej późnej epoki brązu rysuje Collis?"
+      ],
+      "correct": [
+        "stały, ale niespektakularny wzrost, z lokalnymi kłopotami"
+      ],
+      "distractors": [
+        "gwałtowny upadek po zniszczeniu Myken",
+        "masowe migracje całych ludów na zachód",
+        "powstanie wielkich miast i pierwszych państw",
+        "całkowitą izolację od Italii i Bałkanów",
+        "dominację jednej potęgi nad całym regionem",
+        "zanik metalurgii brązu na rzecz kamienia"
+      ],
+      "explanation": "Upadek Myken nie wpłynął wyraźnie na północ; wsie i grodziska były niezależne, wojny i klęski (zalanie osad nad szwajcarskimi jeziorami) – lokalne.",
+      "sourceExcerpt": "„Temperate Europe in the late Bronze Age thus presents a picture of steady, but unspectacular growth. Local disasters there may have been … But these had little or no impact outside their immediate areas.”",
+      "difficulty": 1,
+      "status": "ok"
+    }
+  ]
+}

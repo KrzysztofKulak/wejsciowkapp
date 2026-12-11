@@ -1,0 +1,561 @@
+{
+  "bookId": "collis-european-iron-age",
+  "bookTitle": "The European Iron Age (J. Collis)",
+  "chapterId": "7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond",
+  "chapterTitle": "7. Imperium rzymskie i poza nim (The Roman Empire and Beyond)",
+  "sourceHash": "7b9c586e0ae524900511b970964b7ad023fc5892",
+  "questions": [
+    {
+      "id": "collis-european-iron-age-7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond-01",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond",
+      "stems": [
+        "Jaka granica Imperium Rzymskiego ustaliła się w Europie Środkowej do 14 r. p.n.e.?"
+      ],
+      "correct": [
+        "linia Renu i Dunaju"
+      ],
+      "distractors": [
+        "linia Łaby i Odry",
+        "grzbiet Alp i Karpat",
+        "linia Wisły i Bugu",
+        "linia Sekwany i Marny",
+        "linia Wału Hadriana",
+        "linia Padu i Adygi"
+      ],
+      "explanation": "Po śmierci króla Noricum (15 r. p.n.e.) otworzyła się droga na Panonię i południowe Niemcy; później dodano jedynie Brytanię (Klaudiusz) i Dację (Trajan).",
+      "sourceExcerpt": "„By 14 BC the Rhine-Danube frontier had been established, and, despite subsequent attempts by Drusus and then Germanicus to extend to the Elbe, this was to remain the boundary”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond-02",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond",
+      "stems": [
+        "Jak Collis interpretuje porzucenie grodzisk w południowo-wschodniej Anglii w IV–II w. p.n.e.?"
+      ],
+      "correct": [
+        "jako możliwy znak bardziej scentralizowanej władzy"
+      ],
+      "distractors": [
+        "jako bezpośredni skutek podboju rzymskiego",
+        "jako wyludnienie wywołane zarazą",
+        "jako efekt najazdu plemion germańskich",
+        "jako przeniesienie ludności na kontynent",
+        "jako skutek gwałtownej zmiany klimatu",
+        "jako zakaz budowy wałów nałożony przez druidów"
+      ],
+      "explanation": "Możliwe przejście od prostego do złożonego wodzostwa, jeśli nie państwa; IV–III w. to okres względnej izolacji Brytanii.",
+      "sourceExcerpt": "„Precisely what this signifies is still unclear, but it could be a change to a more centralised political system which could effectively limit localised warfare—a change perhaps from a simple to a complex chiefdom if not state system”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond-03",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond",
+      "stems": [
+        "Jaką rolę pełniło Hengistbury Head na przełomie II i I w. p.n.e.?"
+      ],
+      "correct": [
+        "głównego portu kontaktów z kontynentem (Bretania, wino)"
+      ],
+      "distractors": [
+        "stolicy królestwa Katuwelaunów",
+        "rzymskiej bazy legionowej na wybrzeżu",
+        "ośrodka produkcji ceramiki gallo-belgijskiej",
+        "sanktuarium plemiennego Trynowantów",
+        "kopalni cyny na półwyspie w Kornwalii",
+        "obozu Cezara podczas inwazji na wyspę"
+      ],
+      "explanation": "Najwięcej amfor Dressel Ia w Brytanii; monety Koriosolitów i ceramika z Normandii/Bretanii (port Alet w St Malo); zaplecze: Hampshire, Dorset, Kornwalia.",
+      "sourceExcerpt": "„It was at the end of the second century BC and during the first half of the first century that it rose to importance, possibly virtually controlling all the trade from the continent to the southern part of England.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond-04",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond",
+      "stems": [
+        "Dlaczego po podboju Galii przez Cezara środek ciężkości handlu z kontynentem przesunął się do wschodniej Anglii?"
+      ],
+      "correct": [
+        "bo głównym rynkiem stała się armia rzymska w Galii"
+      ],
+      "distractors": [
+        "bo Hengistbury Head zostało zniszczone przez Rzymian",
+        "bo w Kornwalii skończyła się cyna",
+        "bo Wenetowie zamknęli kanał",
+        "bo Brytowie zakazali handlu z Bretanią",
+        "bo Kolchester leżało najbliżej Italii",
+        "bo wschodnia Anglia była już prowincją rzymską"
+      ],
+      "explanation": "Zniszczenie floty Wenetów osłabiło szlak atlantycki; później koncentracja wojsk nad Renem (decyzja Augusta o podboju Germanii) skierowała handel szlakiem Rodan–Saona–Mozela.",
+      "sourceExcerpt": "„The shift in emphasis to the east reflected the changes induced by the Roman conquest of Gaul. The major market, especially for food stuffs, was now the army of occupation in Gaul”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond-05",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond",
+      "stems": [
+        "Co charakterystyczne jest dla bogatych grobów ciałopalnych elity południowo-wschodniej Anglii (np. Welwyn)?"
+      ],
+      "correct": [
+        "importy i broń wyłącznie obronna, nigdy zaczepna"
+      ],
+      "distractors": [
+        "wozy bojowe i komplet mieczy dla każdego",
+        "złote torkwesy przy braku jakichkolwiek importów",
+        "pochówki szkieletowe w komorach z koniem",
+        "wyłącznie miejscowa ceramika bez innych darów",
+        "monety rzymskie wkładane w usta zmarłych",
+        "miecze i włócznie bez żadnych naczyń"
+      ],
+      "explanation": "Obok importów są miejscowe luksusy: żelazne kozły kominkowe, wiadra okute brązem, naczynia z łupku z Kimmeridge, tarcze i kolczugi – ale nigdy broń zaczepna.",
+      "sourceExcerpt": "„Of more local origin are large iron fire-dogs, wooden buckets with decorative bronze fittings, Kimmeridge shale vessels, and occasionally defensive weapons (shields, mail corselet) but never offensive weapons.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond-06",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond",
+      "stems": [
+        "Kim był Kunobelin?"
+      ],
+      "correct": [
+        "królem Katuwelaunów, „królem Brytów” z Kolchesteru"
+      ],
+      "distractors": [
+        "wodzem Wenetów pokonanym przez Cezara",
+        "królową Ikenów walczącą z Rzymem",
+        "pierwszym rzymskim namiestnikiem Brytanii",
+        "królem alpejskiego Noricum",
+        "wodzem germańskiego plemienia Swebów",
+        "druidem z wyspy Mona"
+      ],
+      "explanation": "Ok. 20–15 r. p.n.e. powstały królestwa plemienne; władcy bili monety ze swoimi imionami i tytułem króla. Kunobelin rezydował w Camulodunum (Kolchester).",
+      "sourceExcerpt": "„In about 20–15 BC this process reached its climax, with the establishment of a number of tribal kingdoms under individuals such as Tasciovanus and his son Cunobelin, who not only produced coins inscribed with their own names, but referred to themselves as ‘kings’.”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond-07",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond",
+      "stems": [
+        "Czym różniło się brytyjskie oppidum Camulodunum (Kolchester) od miasta rzymskiego?"
+      ],
+      "correct": [
+        "ludność była rozproszona na wielkim obszarze otoczonym wałami"
+      ],
+      "distractors": [
+        "miało regularną siatkę ulic i forum w centrum",
+        "było otoczone wysokim murem z kamienia",
+        "leżało na niedostępnym, stromym wzgórzu",
+        "składało się z jednego budynku – pałacu",
+        "było mniejsze od przeciętnego fortu rzymskiego",
+        "nie miało żadnych umocnień ani wałów"
+      ],
+      "explanation": "Wały otaczały ok. 20 km²; osobno leżały sanktuarium i rezydencja w Gosbecks, ośrodek handlu i mennicy w Sheepen, kurhany w Lexden.",
+      "sourceExcerpt": "„Unlike a Roman town the population was not nucleated, and the whole was enclosed by massive linear earthworks enclosing at least 20 square kilometres.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond-08",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond",
+      "stems": [
+        "Czym była ceramika gallo-belgijska (terra nigra, terra rubra)?"
+      ],
+      "correct": [
+        "przemysłem z Nadrenii naśladującym talerze italskie"
+      ],
+      "distractors": [
+        "miejscową ceramiką ręcznie lepioną z tradycji La Tène",
+        "importem ceramiki malowanej z Aten",
+        "ceramiką grafitową wytwarzaną w Passau",
+        "ceramiką fenicką sprowadzaną z Kartaginy",
+        "ceramiką malowaną z oppidów w Czechach",
+        "ceramiką sprowadzaną statkami z Egiptu"
+      ],
+      "explanation": "Pojawiła się ok. 15 r. p.n.e. w pełni rozwinięta (nie z lokalnej tradycji lateńskiej); talerze ze stemplami garncarzy; ok. 10–20 r. n.e. warsztaty w rejonie Kolchesteru.",
+      "sourceExcerpt": "„The Gallo-Belgic pottery industry appears around 15 BC, with centres of production on the lower and middle Rhine, the Mosel and northern France. The arrival of the Roman army on the Rhine frontier at this time is certainly closely connected.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond-09",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond",
+      "stems": [
+        "Dlaczego po podboju Brytanii Londyn zastąpił Kolchester jako główny ośrodek prowincji?"
+      ],
+      "correct": [
+        "bo łączył bliskość przeprawy do Galii z dostępem w głąb lądu"
+      ],
+      "distractors": [
+        "bo Kolchester zniszczyło silne trzęsienie ziemi",
+        "bo Londyn był wcześniej stolicą Kunobelina",
+        "bo w okolicy Londynu odkryto złoża srebra",
+        "bo cesarz Klaudiusz urodził się w Londynie",
+        "bo Kolchester leżał zbyt daleko na zachodzie",
+        "bo Londyn był znacznie starszym oppidum"
+      ],
+      "explanation": "Znaczenie Hengistbury, Kolchesteru i Londynu w relacjach z Rzymem Collis tłumaczy prostą geografią (z opóźnieniem w dostosowaniu się do nowych warunków).",
+      "sourceExcerpt": "„But the new need was for an administrative centre as close as possible to the shortest Channel crossing, and so to the overland route to Rome, but sufficiently inland to maintain contact with the forward legions. Colchester was too far to the east, but London was ideally situated”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond-10",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond",
+      "stems": [
+        "Jak zmienia się rozmieszczenie bogatych grobów w królestwie Katuwelaunów w czasie?"
+      ],
+      "correct": [
+        "najpierw przy ośrodkach, później na peryferiach królestwa"
+      ],
+      "distractors": [
+        "zawsze skupione wyłącznie w samym Kolchesterze",
+        "najpierw na peryferiach, a później w centrum",
+        "rozłożone równomiernie i bez zmian w czasie",
+        "występujące wyłącznie wzdłuż wybrzeża morza",
+        "występujące tylko na ziemiach Ikenów",
+        "znikające całkowicie na długo przed podbojem"
+      ],
+      "explanation": "Wczesne groby wokół St Albans i Braughing, późniejsze od Kentu po Cambridgeshire – podobnie jak we wczesnym państwie duńskim X w.",
+      "sourceExcerpt": "„The early rich burials are clustered around St Albans and Braughing, as might be expected from the ‘tribute’ distribution found in complex chiefdoms. The later ones are more widely scattered from Kent to Cambridgeshire, and are in fact almost on the periphery of the Catuvellaunian kingdom”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond-11",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond",
+      "stems": [
+        "Jak import luksusów wpłynął na rodzimą sztukę w Brytanii, inaczej niż na kontynencie?"
+      ],
+      "correct": [
+        "nie zahamował jej – był to szczyt wyspiarskiej sztuki"
+      ],
+      "distractors": [
+        "całkowicie ją zniszczył w ciągu pokolenia",
+        "zastąpił ją importowaną sztuką grecką",
+        "ograniczył ją wyłącznie do ceramiki",
+        "wymusił kopiowanie rzymskich rzeźb",
+        "sprawił, że zanikła obróbka brązu",
+        "doprowadził do importu luster z Italii"
+      ],
+      "explanation": "Brytania potrzebowała rzeczy niedostępnych w świecie klasycznym (okucia rydwanów, torkwesy, tarcze, lustra); tarcza z Battersea, lustra z Birdlip i Holcombe.",
+      "sourceExcerpt": "„Unlike the continental wares in the late La Tène, the importation of foreign luxury goods did not cause the home industry in luxury items to collapse, rather the first century BC and first century AD see the culmination of Insular La Tène Art.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond-12",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond",
+      "stems": [
+        "Jak wyglądała mozaika społeczna Brytanii na początku I w. n.e.?"
+      ],
+      "correct": [
+        "państwa królewskie na wschodzie, wodzostwa na zachodzie"
+      ],
+      "distractors": [
+        "jednolite królestwo pod władzą Kunobelina",
+        "wyłącznie egalitarne wioski bez wodzów",
+        "wyłącznie rzymskie królestwa klienckie",
+        "miasta-państwa urządzone na wzór grecki",
+        "jedno ponadplemienne imperium druidów",
+        "państwa oparte na kontroli kopalń złota"
+      ],
+      "explanation": "U Durotrygów w Dorset każde grodzisko broniło się osobno i padało; na wschodzie handel z kontynentem mógł być podstawą władzy elity.",
+      "sourceExcerpt": "„Britain by the early first century AD thus presented a patchwork of different social structures, from the centralised state to the low-level chiefdom.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond-13",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond",
+      "stems": [
+        "Czym charakteryzowała się kultura „germańska” na Nizinie Północnoeuropejskiej w I w. p.n.e.?"
+      ],
+      "correct": [
+        "brak umocnień, miast, koła garncarskiego i monety"
+      ],
+      "distractors": [
+        "wielkie oppida z własnymi mennicami",
+        "bogate groby pełne importów greckich",
+        "miasta otoczone kamiennymi murami",
+        "masowa produkcja ceramiki malowanej",
+        "królestwa z pisaną administracją",
+        "w pełni rozwinięta sztuka lateńska"
+      ],
+      "explanation": "Gospodarka rolnicza, społeczności plemienne lub niskiego szczebla wodzostwa; od końca II w. ekspansja (Cymbrowie i Teutoni).",
+      "sourceExcerpt": "„Fortified sites were virtually unknown … Settlements above the size of villages were unknown … The potter’s wheel, for instance, was not introduced, though known in adjacent areas. Coinage was not adopted”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond-14",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond",
+      "stems": [
+        "Co stało się z oppidami w Czechach w ostatniej ćwierci I w. p.n.e.?"
+      ],
+      "correct": [
+        "porzucono je, a zastąpili je germańscy Markomanowie"
+      ],
+      "distractors": [
+        "przejęli je Rzymianie jako swoje miasta",
+        "rozrosły się w stolice nowych prowincji",
+        "przetrwały bez przerwy do średniowiecza",
+        "stały się odległymi koloniami greckimi",
+        "zniszczyli je Dakowie króla Burebisty",
+        "przekształciły się w ośrodki kultu druidów"
+      ],
+      "explanation": "Wszystkie pięć oppidów porzucono mniej więcej jednocześnie; pojawiły się otwarte wsie i cmentarze ciałopalne. Marbod został potem wygnany i dożył dni w Akwilei.",
+      "sourceExcerpt": "„All five oppida were abandoned at about the same time, in the last quarter of the first century BC … The culture of the oppida was replaced by one of ‘Germanic’ type with open villages and cremation cemeteries”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond-15",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond",
+      "stems": [
+        "Co pokazuje cmentarzysko w Gross Romstedt (Turyngia)?"
+      ],
+      "correct": [
+        "dwie odrębne hierarchie: wojskową i „domową”"
+      ],
+      "distractors": [
+        "że Germanie w ogóle nie znali hierarchii",
+        "że kobiety chowano tam razem z bronią",
+        "że wszyscy zmarli mieli identyczne dary",
+        "że importy trafiały wyłącznie do kapłanów",
+        "że chowano tam poległych żołnierzy rzymskich",
+        "że status zależał wyłącznie od wieku"
+      ],
+      "explanation": "To cmentarzysko męskie; najwyższą rangę wojskową oznacza pełny zestaw: miecz, włócznia, tarcza, ostroga. Bogaty w naczynia grób może być ubogi w broń i odwrotnie.",
+      "sourceExcerpt": "„The gravegoods seem to represent two different status hierarchies. One is military … A second system is represented by more domestic goods, including Campanian bronze vessels. Often individuals have high or low status in both systems, but they do not correspond exactly”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond-16",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond",
+      "stems": [
+        "Jak daleko posunęła się centralizacja wśród ludów germańskich poza granicą Imperium?"
+      ],
+      "correct": [
+        "do małych wodzostw; miasta dopiero w IX–X w. n.e."
+      ],
+      "distractors": [
+        "do wielkich miast handlowych już w I w. n.e.",
+        "do jednego zjednoczonego imperium germańskiego",
+        "do budowy oppidów takich jak w Galii",
+        "do państw z własną monetą od II w. p.n.e.",
+        "do miast-państw wzdłuż wybrzeży Bałtyku",
+        "do niczego – nie było tam żadnych elit"
+      ],
+      "explanation": "Granica na Dunaju pobudziła handel (naczynia z brązu, srebrne denary republiki), ale nie było grodów-ośrodków produkcji ani miast aż do wczesnego średniowiecza.",
+      "sourceExcerpt": "„But beyond this the process of centralisation did not go. Even by the end of the late Roman period, hillforts which might act as centres of production were virtually unknown, and urbanism in any form did not appear until the ninth or tenth century AD.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond-17",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond",
+      "stems": [
+        "Od czego, według Collisa, zależało, które miasta przetrwały po podboju rzymskim?"
+      ],
+      "correct": [
+        "od potrzeb administracji Rzymu, nie od lojalności"
+      ],
+      "distractors": [
+        "od lojalności mieszkańców wobec Rzymu w czasie wojen",
+        "od liczby mieszkańców przed podbojem",
+        "od obecności ważnych świątyń i sanktuariów",
+        "od decyzji zgromadzenia druidów",
+        "od bogactwa miejscowej elity",
+        "od dawności założenia osady"
+      ],
+      "explanation": "Alezja, miejsce klęski powstania w 52 r. p.n.e., stała się ważnym miastem rzymskim, a Bibrakte, stolica sprzymierzonych Eduów, została porzucona na rzecz Autun.",
+      "sourceExcerpt": "„This had no connection with previous enmity or assistance … Witness how Alesia, scene of the final defeat of the Gallic rebellion in 52 BC developed as a major Roman town, whereas Bibracte, capital of Rome’s allies the Aedui, was abandoned”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond-18",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond",
+      "stems": [
+        "Jak rzymska sieć dróg wpłynęła na miasta południowej Etrurii (np. Veii)?"
+      ],
+      "correct": [
+        "nowe drogi omijały dawne ośrodki – część z nich upadła"
+      ],
+      "distractors": [
+        "wszystkie miasta etruskie stały się węzłami dróg",
+        "drogi prowadzono wyłącznie do dawnych stolic",
+        "miasta etruskie wyraźnie zyskały na znaczeniu",
+        "Rzym zakazał budowy jakichkolwiek dróg w Etrurii",
+        "drogi nie miały wpływu na osadnictwo",
+        "Veii stało się stolicą nowej prowincji"
+      ],
+      "explanation": "Via Flaminia (220) i Via Cassia wybierały najkrótsze trasy; Veii stopniowo podupadło i zostało porzucone w IV w. n.e. W Etrurii przestawienie trwało ok. 200 lat, w Anglii kilka dekad.",
+      "sourceExcerpt": "„The new roads chose the most direct routes, and Veii for instance was completely by-passed. By AD 100 former centres such as Falerii and Narce had been abandoned as new centres developed on the main routes”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond-19",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond",
+      "stems": [
+        "Jaką zmianę systemu miejsc centralnych przyniosła rzymska sieć dróg w południowej Anglii?"
+      ],
+      "correct": [
+        "ze „słonecznego” na konkurencyjny (zasada transportowa)"
+      ],
+      "distractors": [
+        "z konkurencyjnego na „słoneczny” z monopolem",
+        "z dendrytycznego na system portów handlowych",
+        "z rynkowego na redystrybucyjny przez władcę",
+        "z miejskiego na plemienny bez ośrodków",
+        "ze złożonego wodzostwa na system pasterski",
+        "nie przyniosła żadnej istotnej zmiany"
+      ],
+      "explanation": "Niższe ośrodki wyrastały z sieci małych fortów i stacji pocztowych na skrzyżowaniach dróg (Christaller: zasada transportowa).",
+      "sourceExcerpt": "„The oppida and early towns in Tuscany, in central France and south-east England, all equate more or less to the ‘solar central system’ … With the imposition of the road pattern in southern England, this produced a competitive system based on the ‘transport principle’.”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond-20",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond",
+      "stems": [
+        "Która warstwa społeczna była kluczem do rzymskiej administracji miast w prowincjach?"
+      ],
+      "correct": [
+        "elita ziemiańska, wciągana w życie miejskie"
+      ],
+      "distractors": [
+        "kupcy i bogaci rzemieślnicy z warsztatami",
+        "kapłani druidzi i ich uczniowie",
+        "weterani legionów osiedleni w koloniach",
+        "chłopi z okolicznych wsi i przysiółków",
+        "wyzwoleńcy, dawni niewolnicy",
+        "najemnicy germańscy w służbie Rzymu"
+      ],
+      "explanation": "Elita już istniała w społeczeństwach na poziomie państwa (domy z dziedzińcem w Mont Beuvray); tam, gdzie jej brak (Walia, północna Anglia), pozostawała władza wojskowa.",
+      "sourceExcerpt": "„The landowning elite was the key to successful administration of the towns and it was encouraged to participate in urban life—a contrast with medieval towns which were run by the merchant classes.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond-21",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond",
+      "stems": [
+        "Która grupa społeczna przeszła największą zmianę po podboju rzymskim?"
+      ],
+      "correct": [
+        "kupcy i rzemieślnicy"
+      ],
+      "distractors": [
+        "elita ziemiańska",
+        "kapłani i druidzi",
+        "chłopi w gospodarstwach",
+        "niewolnicy w kopalniach",
+        "wojownicy z drużyn",
+        "królowie klienccy"
+      ],
+      "explanation": "Domy rzemieślników w Mont Beuvray i Manching są maleńkie; handel zagraniczny był przed podbojem w rękach italskich, więc lukę w społeczeństwie wypełniali przybysze.",
+      "sourceExcerpt": "„It was in the second and third classes, those of merchants and artisans, that the greatest adjustment had to be made. The artisan quarters at Mont Beuvray and Manching suggest generally that they suffered a lowly status”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond-22",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond",
+      "stems": [
+        "Dlaczego Collis uważa, że różnice w romanizacji wsi (wille nad Sommą vs zagrody we wschodnim Yorkshire) nie wynikają po prostu z oporu?"
+      ],
+      "correct": [
+        "bo zależały od struktury społecznej i praw do ziemi"
+      ],
+      "distractors": [
+        "bo Rzymianie zakazali budowy willi w Yorkshire",
+        "bo w Yorkshire nie było ziemi uprawnej",
+        "bo nad Sommą osiedlili się wyłącznie Rzymianie",
+        "bo o typie zabudowy decydował klimat",
+        "bo w Yorkshire mieszkali wtedy Germanie",
+        "bo wille budowano tylko przy obozach legionów"
+      ],
+      "explanation": "Archeolodzy rzymscy wrzucali tubylców do szerokich kategorii, nie badając różnic w istniejących wcześniej wzorcach, które dyktowały późniejszy rozwój.",
+      "sourceExcerpt": "„This difference has often been simplified into native resistance or acceptance of Romanisation, but it is more likely to be connected with the social structure and rights of land tenure of the indigenous population.”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond-23",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond",
+      "stems": [
+        "Jaką zmianę w życiu codziennym odzwierciedla zastąpienie misek i naczyń na nóżce talerzami, dzbanami i flaszami?"
+      ],
+      "correct": [
+        "przejście na kuchnię śródziemnomorską"
+      ],
+      "distractors": [
+        "zanik używania ceramiki w ogóle",
+        "powrót do prostych naczyń drewnianych",
+        "przejście wyłącznie na garnki grafitowe",
+        "zakaz picia wina na prowincji",
+        "przejęcie zwyczajów od Germanów",
+        "zmianę obrządku pogrzebowego"
+      ],
+      "explanation": "Przemysł gallo-belgijski z talerzami to rewolucja w życiu domowym; w środkowej Francji i SE Anglii podbój tylko wzmocnił trend, a sigillata przyniosła ten styl aż do Walii.",
+      "sourceExcerpt": "„Bowls and pedestal jar were replaced by plates, jugs and two-handled flasks which carry implications not only of eating habits but of cuisine as well.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond-24",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "7-imperium-rzymskie-i-poza-nim-the-roman-empire-and-beyond",
+      "stems": [
+        "Jak Collis ocenia ogólny skutek włączenia do Imperium dla mieszkańców prowincji?"
+      ],
+      "correct": [
+        "wzrost poziomu życia; ucierpieć mogło głównie chłopstwo"
+      ],
+      "distractors": [
+        "całkowite zubożenie wszystkich grup ludności",
+        "zanik rzemiosła i handlu w prowincjach",
+        "stopniowe wyludnienie wszystkich miast",
+        "upadek elit przy równoczesnym wzroście chłopstwa",
+        "zupełny brak jakichkolwiek zmian",
+        "masowe przesiedlenia ludności do Italii"
+      ],
+      "explanation": "Rozwarstwienie wzrosło, ale rzemieślnicy też zyskali status i możliwości; Collis kończy: „klęska ma swoje rekompensaty”.",
+      "sourceExcerpt": "„Almost universally, however, the imposition of Empire produced a rise in living standards … Social differentiation was encouraged and increased, but the artisan class saw a comparable rise in their status and opportunities, and in the long term, it was perhaps only the rural peasantry who suffered.”",
+      "difficulty": 2,
+      "status": "ok"
+    }
+  ]
+}

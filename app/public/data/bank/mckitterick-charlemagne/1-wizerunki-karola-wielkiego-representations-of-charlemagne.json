@@ -1,0 +1,860 @@
+{
+  "bookId": "mckitterick-charlemagne",
+  "bookTitle": "Charlemagne: The Formation of a European Identity (R. McKitterick)",
+  "chapterId": "1-wizerunki-karola-wielkiego-representations-of-charlemagne",
+  "chapterTitle": "1. Wizerunki Karola Wielkiego (Representations of Charlemagne)",
+  "sourceHash": "4c7d4c9528afc1e2e08e25d94b4c36071d64e709",
+  "questions": [
+    {
+      "id": "mckitterick-charlemagne-1-wizerunki-karola-wielkiego-representations-of-charlemagne-01",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "1-wizerunki-karola-wielkiego-representations-of-charlemagne",
+      "stems": [
+        "Które elementy składają się na utrwalony stereotyp Karola Wielkiego?"
+      ],
+      "correct": [
+        "zdobywca, krzewiciel chrześcijaństwa i patron nauki"
+      ],
+      "distractors": [
+        "pokojowy władca, który unikał wszelkich wojen",
+        "reformator, który rozdzielił Kościół i państwo",
+        "kupiec i twórca sieci miast handlowych",
+        "władca pogański walczący z papiestwem",
+        "słaby król rządzący z woli majordomów",
+        "uczony autor kronik i traktatów"
+      ],
+      "explanation": "Stereotyp: wielki wojownik rozszerzający królestwo na większość Europy Zachodniej, promotor chrześcijaństwa, edukacji i nauki, koronowany na cesarza w 800 r.; w XIX w. służył też jako punkt odniesienia tożsamości narodowej Francji, Niemiec i Belgii.",
+      "sourceExcerpt": "„According to this he was a great warrior… He promoted Christianity, education and learning.”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-1-wizerunki-karola-wielkiego-representations-of-charlemagne-02",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "1-wizerunki-karola-wielkiego-representations-of-charlemagne",
+      "stems": [
+        "Kiedy i przez kogo Karol Wielki został koronowany na cesarza?"
+      ],
+      "correct": [
+        "w Boże Narodzenie 800 r., przez papieża"
+      ],
+      "distractors": [
+        "w Wielkanoc 768 r., przez arcybiskupa",
+        "w 774 r. w Pawii, przez biskupów lombardzkich",
+        "w 813 r. w Akwizgranie, przez syna",
+        "w 754 r. w Saint-Denis, przez Stefana II",
+        "w 800 r. w Konstantynopolu, przez Irenę",
+        "w 771 r., przez zgromadzenie Franków"
+      ],
+      "explanation": "Koronacja cesarska z rąk papieża Leona III w bazylice św. Piotra w Boże Narodzenie 800 r.; dała ideologiczny wzór późniejszym ambicjom cesarskim i połączyła świat „germański” z rzymskim.",
+      "sourceExcerpt": "„He was crowned emperor by the pope on Christmas Day 800”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-1-wizerunki-karola-wielkiego-representations-of-charlemagne-03",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "1-wizerunki-karola-wielkiego-representations-of-charlemagne",
+      "stems": [
+        "W jakich latach Karol Wielki był królem Franków?"
+      ],
+      "correct": [
+        "768–814"
+      ],
+      "distractors": [
+        "741–768",
+        "751–768",
+        "771–800",
+        "800–840",
+        "814–840",
+        "754–800"
+      ],
+      "explanation": "Karol objął władzę w 768 r. (wspólnie z bratem Karlomanem, sam od 771 r.), zmarł w 814 r. Następcą był syn Ludwik Pobożny.",
+      "sourceExcerpt": "„Charlemagne, king of the Franks from 768 to 814”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-1-wizerunki-karola-wielkiego-representations-of-charlemagne-04",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "1-wizerunki-karola-wielkiego-representations-of-charlemagne",
+      "stems": [
+        "Jakim mianem określił Karola współczesny mu poeta (tzw. epos paderborński, ok. 799)?"
+      ],
+      "correct": [
+        "„ojciec Europy”"
+      ],
+      "distractors": [
+        "„apostoł Sasów”",
+        "„bicz Boży”",
+        "„nowy Konstantyn”",
+        "„król Rzymian”",
+        "„następca Chlodwiga”",
+        "„młot na pogan”"
+      ],
+      "explanation": "Już współczesny poeta nazwał Karola „ojcem Europy”; współcześnie Nagroda Karola Wielkiego (od 1950) uczyniła go symbolem jedności i integracji europejskiej.",
+      "sourceExcerpt": "„He was already hailed as the ‘father of Europe’ by a poet of his own day.”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-1-wizerunki-karola-wielkiego-representations-of-charlemagne-05",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "1-wizerunki-karola-wielkiego-representations-of-charlemagne",
+      "stems": [
+        "Czego symbolem stał się Karol Wielki w XX w., m.in. dzięki Nagrodzie Karola Wielkiego?"
+      ],
+      "correct": [
+        "jedności i integracji europejskiej"
+      ],
+      "distractors": [
+        "francuskiej monarchii absolutnej",
+        "niemieckiego nacjonalizmu i ekspansji",
+        "zwycięstwa papiestwa nad cesarstwem",
+        "niepodległości Belgii od Holandii",
+        "rozdziału Kościoła od państwa",
+        "kolonialnej potęgi Europy"
+      ],
+      "explanation": "Międzynarodowa Nagroda Karola Wielkiego, przyznawana od 1950 r. w Akwizgranie za zasługi dla pokoju i jedności Europy, uczyniła frankijskiego władcę symbolem integracji europejskiej.",
+      "sourceExcerpt": "„this Frankish ruler has also attained status as a symbol of European unity and integration”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-1-wizerunki-karola-wielkiego-representations-of-charlemagne-06",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "1-wizerunki-karola-wielkiego-representations-of-charlemagne",
+      "stems": [
+        "Który nowożytny władca uważał się za „drugiego Karola Wielkiego” w relacjach z papieżem i Kościołem?"
+      ],
+      "correct": [
+        "Napoleon"
+      ],
+      "distractors": [
+        "Ludwik XIV",
+        "Fryderyk Wielki",
+        "Karol V Habsburg",
+        "Piotr Wielki",
+        "Wilhelm II",
+        "Józef II"
+      ],
+      "explanation": "Napoleon przywłaszczył sobie sarkofag Karola do pochodu triumfalnego (1798); na portrecie Davida przekraczającego Alpy wypisano obok jego imienia imiona Hannibala i Karola Wielkiego.",
+      "sourceExcerpt": "„No less a leader than Napoleon thought of himself as a second Charlemagne in his relations with the pope and the church.”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-1-wizerunki-karola-wielkiego-representations-of-charlemagne-07",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "1-wizerunki-karola-wielkiego-representations-of-charlemagne",
+      "stems": [
+        "Jaki postulat metodologiczny stawia McKitterick wobec panowania Karola?"
+      ],
+      "correct": [
+        "oprzeć się na źródłach współczesnych i uchwycić dynamikę"
+      ],
+      "distractors": [
+        "oprzeć się głównie na legendach i eposach rycerskich",
+        "patrzeć na całe panowanie przez pryzmat roku 800",
+        "przyjąć bez zastrzeżeń obraz z Vita Karoli",
+        "badać wyłącznie wykopaliska archeologiczne",
+        "ograniczyć się do ostatnich lat panowania",
+        "porównywać Karola z cesarzami bizantyjskimi"
+      ],
+      "explanation": "Autorka chce „rozebrać” panowanie do tego, co wiadomo ze źródeł współczesnych, odrzucić statyczny obraz 46 lat widzianych przez pryzmat końca panowania i koronacji 800 r., i pokazać, jak wiele improwizowano w odpowiedzi na szybką ekspansję.",
+      "sourceExcerpt": "„The reign of Charlemagne needs to be stripped right down to what we can know or might be able to reconstruct from contemporary sources.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-1-wizerunki-karola-wielkiego-representations-of-charlemagne-08",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "1-wizerunki-karola-wielkiego-representations-of-charlemagne",
+      "stems": [
+        "Jaki wspólny wątek łączy różnorodne przykłady (Izrael, Chiny Qing, Szkocja) przywołane we wstępie?"
+      ],
+      "correct": [
+        "tożsamość polityczna kształtuje się przez użycie przeszłości"
+      ],
+      "distractors": [
+        "imperia zawsze upadają po śmierci założyciela",
+        "religia jest jedynym źródłem tożsamości",
+        "języki narodowe powstają z łaciny",
+        "władza zależy wyłącznie od siły wojskowej",
+        "historię zawsze piszą zwycięzcy",
+        "tożsamość wynika wyłącznie z pochodzenia"
+      ],
+      "explanation": "Wiedza o przeszłości i jej wykorzystanie należą do czynników tworzących tożsamość polityczną – to jeden z podstawowych tematów książki: jak Frankowie „komunikowali się” z przeszłością.",
+      "sourceExcerpt": "„among the formative elements of political identity… are a people’s knowledge and use of the past”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-1-wizerunki-karola-wielkiego-representations-of-charlemagne-09",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "1-wizerunki-karola-wielkiego-representations-of-charlemagne",
+      "stems": [
+        "Co do jakiej cechy Vita Karoli Einharda wszyscy badacze są zgodni?"
+      ],
+      "correct": [
+        "do wpływu Cycerona na jej łacinę"
+      ],
+      "distractors": [
+        "do dokładnej daty jej powstania",
+        "do tego, że jest krytyką Ludwika",
+        "do jej oparcia wyłącznie na Swetoniuszu",
+        "do tego, że to żywot świętego",
+        "do autorstwa Wersji poprawionej Roczników",
+        "do tego, że powstała za życia Karola"
+      ],
+      "explanation": "Elokwencja i cyceroniańska łacina zapewniły tekstowi sukces; De oratore Cycerona było w Fuldzie, gdy kształcił się tam Einhard.",
+      "sourceExcerpt": "„The influence of Cicero on Einhard’s Latin style is the one thing about Einhard on which all scholars are agreed.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-1-wizerunki-karola-wielkiego-representations-of-charlemagne-10",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "1-wizerunki-karola-wielkiego-representations-of-charlemagne",
+      "stems": [
+        "Jaką lekturę, według Einharda, Karol cenił najbardziej?"
+      ],
+      "correct": [
+        "„Państwo Boże” św. Augustyna"
+      ],
+      "distractors": [
+        "„Eneidę” Wergiliusza",
+        "„Regułę” św. Benedykta",
+        "„Historię Franków” Grzegorza z Tours",
+        "„Etymologie” Izydora z Sewilli",
+        "„Pocieszenie filozofii” Boecjusza",
+        "„Wojnę galijską” Cezara"
+      ],
+      "explanation": "Einhard opisuje znajomość łaciny i greki obok rodzimego frankijskiego oraz upodobanie do „Państwa Bożego”; wspomina też wygląd: wzrost, wysoki głos, zamiłowanie do pływania w gorących źródłach Akwizgranu i prostego stroju frankijskiego.",
+      "sourceExcerpt": "„his favourite reading was Augustine’s City of God”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-1-wizerunki-karola-wielkiego-representations-of-charlemagne-11",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "1-wizerunki-karola-wielkiego-representations-of-charlemagne",
+      "stems": [
+        "Kiedy według McKitterick powstała Vita Karoli?"
+      ],
+      "correct": [
+        "wcześnie za Ludwika, najpóźniej w 823 r."
+      ],
+      "distractors": [
+        "za życia Karola, około 800 r.",
+        "ok. 828–830, jako krytyka Ludwika",
+        "w drugiej połowie IX w. w Corvey",
+        "po 840 r., w czasie wojny domowej",
+        "w X w., na dworze Ottonów",
+        "w 806 r., razem z Divisio regnorum"
+      ],
+      "explanation": "Argumenty za 817 (portyk w Akwizgranie, Obodryci) okazują się nierozstrzygające; tekst powstał po styczniu 814, najpewniej przed 817 i nie później niż 823. Późne daty (828–830) wynikają z błędnego odczytania go jako krytyki Ludwika.",
+      "sourceExcerpt": "„the Vita Karoli was produced early in Louis’s reign, most likely before 817 but certainly no later than 823”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-1-wizerunki-karola-wielkiego-representations-of-charlemagne-12",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "1-wizerunki-karola-wielkiego-representations-of-charlemagne",
+      "stems": [
+        "Jaki cel polityczny miała Vita Karoli?"
+      ],
+      "correct": [
+        "uczcić Karola i potwierdzić prawowitość sukcesji Ludwika"
+      ],
+      "distractors": [
+        "skrytykować rządy Ludwika Pobożnego",
+        "uzasadnić kanonizację Karola",
+        "poprzeć roszczenia Bernarda do całego imperium",
+        "podważyć władzę papieża nad cesarzem",
+        "przygotować podział państwa w 843 r.",
+        "uzasadnić detronizację Merowingów"
+      ],
+      "explanation": "Narracja kończy się na śmierci Karola i bezpiecznej sukcesji syna; testament i lista świadków podkreślają legalność objęcia władzy przez Ludwika – tekst mógł działać jak mowa pogrzebowa i manifest ugody z lat 813–814.",
+      "sourceExcerpt": "„That purpose was to celebrate Charlemagne and, in its final paragraphs, to underscore Louis the Pious’s legitimacy, imperial rule and the regularity of the succession.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-1-wizerunki-karola-wielkiego-representations-of-charlemagne-13",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "1-wizerunki-karola-wielkiego-representations-of-charlemagne",
+      "stems": [
+        "O której koronacji Einhard pisze znacznie więcej?"
+      ],
+      "correct": [
+        "o koronacji Ludwika przez Karola w 813 r."
+      ],
+      "distractors": [
+        "o koronacji Karola w Rzymie w 800 r.",
+        "o namaszczeniu Pepina w 754 r.",
+        "o koronacji Karola w Pawii w 774 r.",
+        "o koronacji Bernarda na króla Italii",
+        "o namaszczeniu Karola Młodszego w 800 r.",
+        "o koronacji Lotara w 817 r."
+      ],
+      "explanation": "Akcent na koronację Ludwika w Akwizgranie (813) zamiast na koronację cesarską z rąk Leona III (800) zgadza się z celem tekstu – legitymizacją następcy.",
+      "sourceExcerpt": "„Einhard tells us far more about Charlemagne’s coronation of Louis in 813 than he does about Charlemagne’s coronation at the hands of Pope Leo III in 800.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-1-wizerunki-karola-wielkiego-representations-of-charlemagne-14",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "1-wizerunki-karola-wielkiego-representations-of-charlemagne",
+      "stems": [
+        "Jaki antyczny wzór Vita Karoli wskazywano tradycyjnie?"
+      ],
+      "correct": [
+        "„Żywoty cezarów” Swetoniusza, zwłaszcza Augusta"
+      ],
+      "distractors": [
+        "„Wojnę galijską” Cezara i jej opisy plemion",
+        "„Eneidę” Wergiliusza i dzieje Eneasza",
+        "„Żywoty równoległe” Plutarcha",
+        "„Dzieje Rzymu” Liwiusza od założenia",
+        "„Wyznania” św. Augustyna",
+        "„Germanię” Tacyta i jej etnografię"
+      ],
+      "explanation": "Zapożyczenia ze Swetoniusza (żywoty Augusta, Nerona, Kaliguli) dotyczą głównie wyglądu i zwyczajów oraz układu tematycznego, a nie ściśle chronologicznego.",
+      "sourceExcerpt": "„one of Einhard’s classical models has been acknowledged to be Suetonius’ De vita caesarum”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-1-wizerunki-karola-wielkiego-representations-of-charlemagne-15",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "1-wizerunki-karola-wielkiego-representations-of-charlemagne",
+      "stems": [
+        "Jaki tekst McKitterick wskazuje jako pomijany, a bardzo bliski wzór Vita Karoli?"
+      ],
+      "correct": [
+        "„Agricolę” Tacyta – biografię teścia autora"
+      ],
+      "distractors": [
+        "„Germanię” Tacyta o ludach za Renem",
+        "„Annały” Tacyta o dynastii julijsko-klaudyjskiej",
+        "żywot św. Marcina pióra Sulpicjusza Sewera",
+        "„Historię Kościoła” Euzebiusza z Cezarei",
+        "panegiryk Pliniusza Młodszego na Trajana",
+        "„Żywot Konstantyna” Euzebiusza"
+      ],
+      "explanation": "Agricola ma podobną strukturę (wstęp, rodzina, kampanie rok po roku, dygresja etnograficzna, śmierć, testament); romanizacja Brytów przypomina „frankizację” Sasów.",
+      "sourceExcerpt": "„This is the Agricola by Tacitus, son-in-law of his subject”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-1-wizerunki-karola-wielkiego-representations-of-charlemagne-16",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "1-wizerunki-karola-wielkiego-representations-of-charlemagne",
+      "stems": [
+        "Dlaczego Einhard mógł bezpośrednio znać „Agricolę” Tacyta?"
+      ],
+      "correct": [
+        "najstarszy rękopis Agricoli wiąże się z Fuldą"
+      ],
+      "distractors": [
+        "Agricolę czytano wtedy w każdej szkole katedralnej",
+        "Einhard otrzymał ją w darze od papieża Leona III",
+        "przetłumaczono ją wtedy na język frankijski",
+        "Karol kazał ją skopiować dla całego dworu",
+        "jej kopia leżała w grobowcu Karola",
+        "przywieźli ją posłowie z Bizancjum"
+      ],
+      "explanation": "Einhard kształcił się w Fuldzie; zachowany rękopis (kodeks z Jesi) spisano w Fuldzie w II ćwierci IX w., co wskazuje na szerszą znajomość tekstu w kręgach frankijskich.",
+      "sourceExcerpt": "„the earliest extant manuscript of it… [is] associated with Fulda”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-1-wizerunki-karola-wielkiego-representations-of-charlemagne-17",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "1-wizerunki-karola-wielkiego-representations-of-charlemagne",
+      "stems": [
+        "Co oznacza określenie Vita Karoli jako „biografii świeckiej”?"
+      ],
+      "correct": [
+        "wskazanie na klasyczne, a nie chrześcijańskie wzory"
+      ],
+      "distractors": [
+        "że Einhard otwarcie krytykował Kościół",
+        "że Karol nie był w niej przedstawiony jako chrześcijanin",
+        "że tekst napisano w języku frankijskim",
+        "że powstała poza dworem i klasztorami",
+        "że była przeznaczona dla kupców",
+        "że pomija wszystkie sprawy religijne"
+      ],
+      "explanation": "Etykieta „świecka” sygnalizowała klasyczne precedensy; charakter tekstu wynika raczej z tematu (świecki władca) niż z celowej reakcji na żywoty świętych. Einhard nie próbował uczynić Karola świętym.",
+      "sourceExcerpt": "„The ‘secular’ in this instance… appears to be an attempt… to signal the principally classical, rather than Christian, precedents for this kind of work.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-1-wizerunki-karola-wielkiego-representations-of-charlemagne-18",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "1-wizerunki-karola-wielkiego-representations-of-charlemagne",
+      "stems": [
+        "Na czym polega zniekształcenie, które wprowadza Vita Karoli, mimo jej wartości?"
+      ],
+      "correct": [
+        "pisana z perspektywy czasu – życie jawi się jako całość"
+      ],
+      "distractors": [
+        "Einhard nie znał Karola osobiście",
+        "opisuje wyłącznie młodość Karola",
+        "powstała dwa wieki po śmierci Karola",
+        "pominięto w niej wszystkie wojny",
+        "została spisana przez papieskiego legata",
+        "opiera się wyłącznie na pieśniach ludowych"
+      ],
+      "explanation": "Pisząc po śmierci króla, Einhard najlepiej pamiętał jego późne lata; wiele spraw przedstawia jako doprowadzone do końca, nadaje życiu porządek i ocenę – zgodnie z cyceroniańskim ideałem historii.",
+      "sourceExcerpt": "„Einhard, nevertheless, began a process of distortion simply by writing from hindsight, after the king’s death.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-1-wizerunki-karola-wielkiego-representations-of-charlemagne-19",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "1-wizerunki-karola-wielkiego-representations-of-charlemagne",
+      "stems": [
+        "Jak McKitterick tłumaczy luki i przemilczenia w Vita Karoli?"
+      ],
+      "correct": [
+        "odbiorcy uzupełniali je z własnej pamięci i dokumentów"
+      ],
+      "distractors": [
+        "Einhard celowo ukrywał niewygodne fakty",
+        "większość tekstu zaginęła w średniowieczu",
+        "Karol zakazał pisania o swoich wojnach",
+        "Einhard pisał wyłącznie z cudzych relacji",
+        "Ludwik Pobożny kazał usunąć fragmenty",
+        "tekst powstał dla czytelników z Bizancjum"
+      ],
+      "explanation": "Współcześni znali szczegóły wojen, życia dworu i administracji; tekst był wyważonym, interpretacyjnym esejem i mógł działać jako pomoc mnemoniczna dla audytorium znającego temat.",
+      "sourceExcerpt": "„Einhard’s account could have served as a mnemonic in that it addressed its immediate audience on a subject they knew”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-1-wizerunki-karola-wielkiego-representations-of-charlemagne-20",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "1-wizerunki-karola-wielkiego-representations-of-charlemagne",
+      "stems": [
+        "Jak Astronom w „Żywocie Ludwika Pobożnego” (lata 40. IX w.) przedstawia Karola?"
+      ],
+      "correct": [
+        "jako mądrego ojca szkolącego Ludwika do władzy"
+      ],
+      "distractors": [
+        "jako tyrana, od którego Ludwik się odwrócił",
+        "jako apostoła, który nawrócił Sasów",
+        "jako władcę podporządkowanego papieżowi",
+        "jako cesarza, który zaniedbał następstwo",
+        "jako pogromcę Arabów pod Poitiers",
+        "jako ascetę, który chciał zostać mnichem"
+      ],
+      "explanation": "Karol jest u Astronoma mądrym królem i ojcem, który od początku przeznacza Ludwikowi Akwitanię, wzywa go na zgromadzenia i w 813 r. koronuje; koronację z 800 r. wspomina się mimochodem.",
+      "sourceExcerpt": "„he was a wise father, schooling his son Louis in kingship”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-1-wizerunki-karola-wielkiego-representations-of-charlemagne-21",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "1-wizerunki-karola-wielkiego-representations-of-charlemagne",
+      "stems": [
+        "Jak Poeta Saxo (Corvey, ok. 888–891) przedstawił Karola Wielkiego?"
+      ],
+      "correct": [
+        "jako apostoła, który przyniósł Sasom wiarę"
+      ],
+      "distractors": [
+        "jako najeźdźcę i ciemiężcę Sasów",
+        "jako zwykłego króla bez cech świętości",
+        "jako ojca przygotowującego Ludwika",
+        "jako władcę podległego Bizancjum",
+        "jako twórcę saskiego prawa plemiennego",
+        "jako sojusznika Widukinda przeciw Frankom"
+      ],
+      "explanation": "Jak Etiopowie mieli Mateusza, a Indie Tomasza, tak Sasi mieli Karola; drugi wątek: Frankowie i Sasi stali się jednym ludem (gens).",
+      "sourceExcerpt": "„He presented Charlemagne… as an apostle bringing the Christian faith to the gentiles”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-1-wizerunki-karola-wielkiego-representations-of-charlemagne-22",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "1-wizerunki-karola-wielkiego-representations-of-charlemagne",
+      "stems": [
+        "Jaką formę ma dzieło Poety Saksońskiego?"
+      ],
+      "correct": [
+        "Roczniki królestwa Franków przełożone na heksametry"
+      ],
+      "distractors": [
+        "prozatorski żywot świętego z cudami",
+        "zbiór anegdot o Karolu dla Karola Grubego",
+        "kronika światowa od stworzenia świata",
+        "zbiór listów papieży do Karola",
+        "kapitularz z prawami dla Saksonii",
+        "pieśń w języku starosaskim"
+      ],
+      "explanation": "Podobnie jak poemat Alkuina o Yorku (wierszowana Historia Bedy), Poeta Saxo przełożył Annales regni francorum na wiersz epicki, rok po roku, z akcentem na chrystianizację Sasów; inspiracją mogła być też Eneida.",
+      "sourceExcerpt": "„the Poeta Saxo’s work rendered the Annales regni francorum into verse, with an emphasis on the Christianization of the Saxons”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-1-wizerunki-karola-wielkiego-representations-of-charlemagne-23",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "1-wizerunki-karola-wielkiego-representations-of-charlemagne",
+      "stems": [
+        "Jak Poeta Saxo potraktował rzeź Sasów pod Verden (782)?"
+      ],
+      "correct": [
+        "zbył ją krótko – liczy się nawrócenie, nie podbój"
+      ],
+      "distractors": [
+        "opisał ją szczegółowo jako zbrodnię Franków",
+        "całkowicie zaprzeczył, że do niej doszło",
+        "przypisał ją wyłącznie Widukindowi",
+        "uczynił z niej główny temat poematu",
+        "opisał ją jako cud zesłany przez Boga",
+        "obwinił o nią papieża Hadriana"
+      ],
+      "explanation": "Poeta zaznacza jedynie, że po wymierzeniu kary „największy z królów” wrócił do Thionville; zabijanie i niszczenie są tylko środkiem pozyskania ludu dla nowej wiary.",
+      "sourceExcerpt": "„he used his sources to enable him to stress the conversion of the Saxons rather than their conquest”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-1-wizerunki-karola-wielkiego-representations-of-charlemagne-24",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "1-wizerunki-karola-wielkiego-representations-of-charlemagne",
+      "stems": [
+        "Czym ogólnie Wersja poprawiona (E) Roczników różni się od oryginału?"
+      ],
+      "correct": [
+        "skupia się bardziej na królu, mniej na Frankach"
+      ],
+      "distractors": [
+        "skupia się na papieżu zamiast na królu",
+        "pomija wszystkie wojny i bunty",
+        "jest napisana w języku frankijskim",
+        "obejmuje tylko lata po koronacji 800",
+        "jest krytyczna wobec Karola i jego okrucieństwa",
+        "przenosi akcent na Bizancjum"
+      ],
+      "explanation": "Rewizor (lata 741–801) używa klasyczniejszej łaciny (Liwiusz, Tacyt, Cezar), dodaje imiona i szczegóły, nadaje tekstowi ton moralny; Karol staje się głównym aktorem, Frankowie tylko wykonują polecenia.",
+      "sourceExcerpt": "„The focus is far more on the king himself and less on the triumphal role of the Franks as essential to the king’s success.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-1-wizerunki-karola-wielkiego-representations-of-charlemagne-25",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "1-wizerunki-karola-wielkiego-representations-of-charlemagne",
+      "stems": [
+        "Jakie epizody dodaje Wersja poprawiona, przemilczane w pierwotnych Rocznikach?"
+      ],
+      "correct": [
+        "bunty Hardrada (785) i Pepina Garbatego (792)"
+      ],
+      "distractors": [
+        "koronację cesarską Karola w 800 r.",
+        "podbój królestwa Longobardów w 774 r.",
+        "przybycie słonia od kalifa Harun ar-Raszida",
+        "zjazd w Paderborn i przyjęcie papieża",
+        "śmierć królowej Fastrady w 794 r.",
+        "zawarcie pokoju z Bizancjum w 812 r."
+      ],
+      "explanation": "Rewizor wspomina też roszczenia Gryfona do współrządów z Pepinem III i Karlomanem oraz kampanie w Benewencie – sprawy niewygodne, pominięte przez pierwotnego annalistę.",
+      "sourceExcerpt": "„the Reviser chose to mention episodes excluded from the original version… the rebellion of Hardrad in 785 and the rebellion of Pippin the Hunchback in 792”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-1-wizerunki-karola-wielkiego-representations-of-charlemagne-26",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "1-wizerunki-karola-wielkiego-representations-of-charlemagne",
+      "stems": [
+        "Jaki okres obejmują Annales regni francorum?"
+      ],
+      "correct": [
+        "741–829, od śmierci Karola Młota"
+      ],
+      "distractors": [
+        "768–814, panowanie Karola Wielkiego",
+        "481–751, epokę Merowingów",
+        "751–800, od Pepina do koronacji",
+        "800–843, od koronacji do Verdun",
+        "714–768, od Pepina II do Pepina III",
+        "814–877, panowanie następców Karola"
+      ],
+      "explanation": "Roczniki zaczynają się od śmierci dziadka Karola, Karola Młota (741); to najbliższe „oficjalnej historii” źródło wczesnokarolińskie, pisane z perspektywy dworu.",
+      "sourceExcerpt": "„The Annales regni francorum run from 741 to 829… starting with the death of Charlemagne’s grandfather Charles Martel.”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-1-wizerunki-karola-wielkiego-representations-of-charlemagne-27",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "1-wizerunki-karola-wielkiego-representations-of-charlemagne",
+      "stems": [
+        "Jak powstawały Annales regni francorum?"
+      ],
+      "correct": [
+        "partiami, spisywane przez kilku anonimowych autorów"
+      ],
+      "distractors": [
+        "rok po roku przez jednego kapelana",
+        "przez Einharda w ciągu jednego roku",
+        "jako przekład kroniki bizantyjskiej",
+        "przez papieską kancelarię w Rzymie",
+        "z ustnych relacji spisanych w X w.",
+        "przez Karola osobiście, jako pamiętnik"
+      ],
+      "explanation": "Badacze zgadzają się, że tekst jest złożony: pisany partiami (spory dotyczą granic: 741–88, 789–94, 795–801, 802–5, 806/7–29), a nie rok po roku. Anonimowość dodawała mu autorytetu obiektywności.",
+      "sourceExcerpt": "„they were written in batches by a few anonymous individuals; they were not compiled on a year-by-year basis”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-1-wizerunki-karola-wielkiego-representations-of-charlemagne-28",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "1-wizerunki-karola-wielkiego-representations-of-charlemagne",
+      "stems": [
+        "Jaki stały element zamyka zwykle wpisy roczne Annales regni francorum?"
+      ],
+      "correct": [
+        "gdzie król spędził Boże Narodzenie i Wielkanoc"
+      ],
+      "distractors": [
+        "lista poległych w kampaniach danego roku",
+        "spis darów złożonych królewskim opactwom",
+        "ceny zboża i wina na jarmarkach",
+        "imiona nowo mianowanych biskupów",
+        "wykaz posłów przybyłych z Bizancjum",
+        "opis pogody w czasie żniw i zbiorów"
+      ],
+      "explanation": "Do tego formuła „Et inmutavit se numerus annorum in…” przed nową datą (do 808 r.). Zmiany tych konwencji pomagają wyróżniać kolejnych autorów.",
+      "sourceExcerpt": "„its apparently habitual recording of where the king spent Christmas and Easter and the formula Et inmutavit se numerus annorum”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-1-wizerunki-karola-wielkiego-representations-of-charlemagne-29",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "1-wizerunki-karola-wielkiego-representations-of-charlemagne",
+      "stems": [
+        "Co nowego pojawia się w Annales regni francorum od ok. 798 r.?"
+      ],
+      "correct": [
+        "obserwacje astronomiczne i poselstwa z darami"
+      ],
+      "distractors": [
+        "opisy cudów przy grobach świętych",
+        "pierwsze wzmianki o wojnach z Sasami",
+        "listy papieży wpisane w całości",
+        "spisy majątków opactw królewskich",
+        "wiersze na cześć królowej",
+        "opisy budowy nowych miast"
+      ],
+      "explanation": "Od 798 r.: zjawiska astronomiczne i pogodowe (zaćmienia), wiadomości z zagranicy, liczne poselstwa z podarkami; od 797 r. annalista pisze o „naszych” (nos, nostri), utożsamiając się z Frankami.",
+      "sourceExcerpt": "„Observations about astronomical or meteorological phenomena are introduced from 798 onwards.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-1-wizerunki-karola-wielkiego-representations-of-charlemagne-30",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "1-wizerunki-karola-wielkiego-representations-of-charlemagne",
+      "stems": [
+        "Czym jest Codex epistolaris carolinus (791)?"
+      ],
+      "correct": [
+        "zbiorem listów papieży do Karola i jego przodków"
+      ],
+      "distractors": [
+        "zbiorem praw wydanych przez Karola",
+        "kroniką wojen z Sasami i Awarami",
+        "spisem dóbr królewskich i podatków",
+        "żywotem Karola spisanym przez Alkuina",
+        "zbiorem kazań dla duchowieństwa",
+        "listami Karola do cesarzy Bizancjum"
+      ],
+      "explanation": "Zebrany na rozkaz Karola zbiór korespondencji papieży z Karolem, Pepinem i Karolem Młotem – świadectwo sprawności archiwum pałacowego i części tego samego wysiłku zachowania historii co Roczniki.",
+      "sourceExcerpt": "„Compiled on Charlemagne’s orders in order to preserve the papal correspondence to the king himself as well as to his father and grandfather”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-1-wizerunki-karola-wielkiego-representations-of-charlemagne-31",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "1-wizerunki-karola-wielkiego-representations-of-charlemagne",
+      "stems": [
+        "Z jakim ośrodkiem McKitterick hipotetycznie wiąże powstanie wczesnych partii Roczników?"
+      ],
+      "correct": [
+        "z opactwem Saint-Denis i dawnymi kapelanami"
+      ],
+      "distractors": [
+        "z klasztorem w Corvey w Saksonii",
+        "z papieską kancelarią na Lateranie",
+        "z opactwem Monte Cassino w Italii",
+        "z dworem Tassila w Ratyzbonie",
+        "z katedrą w Yorku i szkołą Alkuina",
+        "z klasztorem Lorsch nad Renem"
+      ],
+      "explanation": "Opaci Saint-Denis (Fulrad, Maginarius, Fardulf) byli kapelanami i notariuszami, znali sprawy dworu i archiwum; zbiór listów z Saint-Denis wygląda jak teczka materiałów do pisania historii. To hipoteza, nie pewnik.",
+      "sourceExcerpt": "„it may be to St Denis and the former capellani, then abbots, that we need to look as potential compilers of the earlier sections”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-1-wizerunki-karola-wielkiego-representations-of-charlemagne-32",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "1-wizerunki-karola-wielkiego-representations-of-charlemagne",
+      "stems": [
+        "Jaką nietypową, świadomie spekulatywną hipotezę o Rocznikach rozważa McKitterick?"
+      ],
+      "correct": [
+        "że ich powstanie nadzorowały królowe"
+      ],
+      "distractors": [
+        "że napisał je sam Karol Wielki",
+        "że powstały w Bizancjum na zamówienie Ireny",
+        "że są późnym, XI-wiecznym fałszerstwem",
+        "że były przekładem z języka arabskiego",
+        "że spisał je papież Leon III",
+        "że pierwotnie miały formę wiersza"
+      ],
+      "explanation": "Fastrada (zm. 794), potem Liutgarda (zm. 800); kobiety często przechowywały pamięć rodu. Sympatia dla Fastrady w Rocznikach mogłaby to wspierać, ale dowodów brak – tak jak dla innych hipotez.",
+      "sourceExcerpt": "„that of the queen being responsible for the production of the royal annals or overseeing their production”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-1-wizerunki-karola-wielkiego-representations-of-charlemagne-33",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "1-wizerunki-karola-wielkiego-representations-of-charlemagne",
+      "stems": [
+        "Co symbolizował przyjazd papieża Leona III do Karola w Paderborn (799)?"
+      ],
+      "correct": [
+        "pełne włączenie Saksonii do państwa Franków"
+      ],
+      "distractors": [
+        "kapitulację Karola wobec żądań papieża",
+        "początek wojny Franków z Bizancjum",
+        "przeniesienie stolicy papieskiej do Saksonii",
+        "zerwanie sojuszu Franków z papiestwem",
+        "przyjęcie chrztu przez Widukinda",
+        "podział państwa między synów Karola"
+      ],
+      "explanation": "Papież, zaatakowany w Rzymie, przybył do Paderborn – głównego pałacu w Saksonii; to zapowiedź podróży Karola do Rzymu i koronacji. Od tego czasu Roczniki nazywają go imperator.",
+      "sourceExcerpt": "„This is a dramatic symbol of the new status of Saxony as a fully integrated part of the Frankish empire with Paderborn as its principal palace.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-1-wizerunki-karola-wielkiego-representations-of-charlemagne-34",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "1-wizerunki-karola-wielkiego-representations-of-charlemagne",
+      "stems": [
+        "Jak zmienia się akcent narracji Roczników w latach 799–814?"
+      ],
+      "correct": [
+        "pałac jako centrum, poselstwa i zdarzenia na obrzeżach"
+      ],
+      "distractors": [
+        "coraz więcej opisów kampanii prowadzonych przez Karola",
+        "skupienie na sprawach rodzinnych i synach",
+        "szczegółowe relacje z synodów i sporów teologicznych",
+        "opisy budowy nowych miast i dróg",
+        "kronika klęsk głodu i zarazy",
+        "wyłączne skupienie na sprawach Italii"
+      ],
+      "explanation": "Mniej kampanii; więcej poselstw z darami i wieści z peryferii (Hiszpania, Dania, Bizancjum, Irlandia), kontrastujących z pokojem i stabilnością wnętrza państwa – styl jawnie cesarskiej władzy.",
+      "sourceExcerpt": "„the emphasis has shifted away from Charlemagne himself and is placed more on a style of explicitly imperial rulership with the palace as the centre of affairs”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-1-wizerunki-karola-wielkiego-representations-of-charlemagne-35",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "1-wizerunki-karola-wielkiego-representations-of-charlemagne",
+      "stems": [
+        "Jak Roczniki traktują Karola Młodszego, najstarszego syna Karola?"
+      ],
+      "correct": [
+        "marginalizują go – pomijają nawet jego namaszczenie"
+      ],
+      "distractors": [
+        "czynią go głównym bohaterem ostatnich lat",
+        "opisują szczegółowo jego śmierć i żałobę ojca",
+        "przedstawiają go jako buntownika",
+        "nazywają go prawowitym cesarzem",
+        "opisują jego koronację w Akwizgranie",
+        "przypisują mu podbój Saksonii"
+      ],
+      "explanation": "Nie wspominają o namaszczeniu przez Leona III w 800 r. ani o tym, że w Divisio z 806 r. dostał najważniejsze ziemie; jego śmierć w 811 r. to sucha notka. Inne źródła (Annales mettenses priores) traktują go życzliwiej.",
+      "sourceExcerpt": "„An even more crucial indication of Charles’s status, that he had been anointed by Pope Leo as king… is not mentioned in the Annales regni francorum entry for 801 at all.”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-1-wizerunki-karola-wielkiego-representations-of-charlemagne-36",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "1-wizerunki-karola-wielkiego-representations-of-charlemagne",
+      "stems": [
+        "Jak McKitterick interpretuje relację Roczników o latach 799–814?"
+      ],
+      "correct": [
+        "jako uwerturę do panowania Ludwika Pobożnego"
+      ],
+      "distractors": [
+        "jako krytykę cesarskich ambicji Karola",
+        "jako tekst spisany na bieżąco przez Karola",
+        "jako apologię Karola Młodszego",
+        "jako propagandę papieża Leona III",
+        "jako kronikę upadku imperium",
+        "jako przekład kroniki bizantyjskiej"
+      ],
+      "explanation": "Ludwik stopniowo wyłania się jako jedyny godny dziedzic (koronacja 813, „za zgodą wszystkich Franków” w 814); tematy jego panowania (Akwizgran, papiestwo, Bernard, Bretania, Duńczycy) są tu zapowiedziane. Ta partia powstała zapewne ok. 817.",
+      "sourceExcerpt": "„can be interpreted as a clearly articulated and controlled overture to the reign of Louis within the narrative”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-1-wizerunki-karola-wielkiego-representations-of-charlemagne-37",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "1-wizerunki-karola-wielkiego-representations-of-charlemagne",
+      "stems": [
+        "Jakie uznanie przynieśli Karolowi pod koniec panowania posłowie bizantyjscy?"
+      ],
+      "correct": [
+        "aklamowali go jako cesarza (basileus)"
+      ],
+      "distractors": [
+        "ofiarowali mu rękę cesarzowej Ireny",
+        "przekazali mu klucze do Konstantynopola",
+        "uznali go za zwierzchnika patriarchy",
+        "przyznali mu tytuł egzarchy Rawenny",
+        "ogłosili go cesarzem Wschodu i Zachodu",
+        "przekazali mu relikwie Krzyża"
+      ],
+      "explanation": "Najbardziej spektakularne z poselstw: Grecy uznali Karola za cesarza. Wcześniej, w 799–800 r., mnich z Jerozolimy przyniósł relikwie oraz klucze Grobu Pańskiego i Kalwarii.",
+      "sourceExcerpt": "„It is the legates from the last named who bring Charlemagne the Byzantine recognition in the form of acclamation and calling him emperor and basileus.”",
+      "difficulty": 2,
+      "status": "ok"
+    }
+  ]
+}

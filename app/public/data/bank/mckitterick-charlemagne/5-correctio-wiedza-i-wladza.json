@@ -1,0 +1,883 @@
+{
+  "bookId": "mckitterick-charlemagne",
+  "bookTitle": "Charlemagne: The Formation of a European Identity (R. McKitterick)",
+  "chapterId": "5-correctio-wiedza-i-wladza",
+  "chapterTitle": "5. Correctio, wiedza i władza",
+  "sourceHash": "d376bdc231e168efa382792ee3801e21db73dc20",
+  "questions": [
+    {
+      "id": "mckitterick-charlemagne-5-correctio-wiedza-i-wladza-01",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "5-correctio-wiedza-i-wladza",
+      "stems": [
+        "Co oznacza pojęcie correctio w polityce Karola Wielkiego?"
+      ],
+      "correct": [
+        "poprawę wiary i języka jako narzędzie władzy"
+      ],
+      "distractors": [
+        "karę dla zbuntowanych hrabiów",
+        "reformę monety z lat 793–794",
+        "podział państwa między synów króla",
+        "nowy podatek na rzecz Kościoła",
+        "przegląd armii przed wyprawą",
+        "spis ludności w okręgach missi"
+      ],
+      "explanation": "Wiedza i władza były ze sobą sprzężone: promowanie poprawnego myślenia i poprawnej łaciny było częścią strategii kontroli i budowania wspólnej, chrześcijańskiej tożsamości kulturowej.",
+      "sourceExcerpt": "„the concept of correctio, the acquisition of knowledge and the exercise of power were yoked together”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-5-correctio-wiedza-i-wladza-02",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "5-correctio-wiedza-i-wladza",
+      "stems": [
+        "Jakie znaczenie miało namaszczenie Pepina przez papieża Stefana w Saint-Denis (754)?"
+      ],
+      "correct": [
+        "uprawomocniło dynastię i zbliżyło ją do papieży"
+      ],
+      "distractors": [
+        "uczyniło Pepina cesarzem rzymskim",
+        "podporządkowało papieża królowi Franków",
+        "przeniosło stolicę królestwa do Saint-Denis",
+        "zakończyło długie wojny z Sasami",
+        "oddało Italię pod władzę Bizancjum",
+        "zniosło urząd majordoma na zawsze"
+      ],
+      "explanation": "Namaszczono też synów Pepina – Karola i Karlomana; źródłem władzy był Bóg. Powstały szczególne więzi z papieżem, apostołami Piotrem i Pawłem oraz św. Dionizym – i zobowiązania z nich wynikające.",
+      "sourceExcerpt": "„The papal anointing in 754, its role in the legitimation of the Carolingian dynasty and its contribution to the ideology of Carolingian kingship”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-5-correctio-wiedza-i-wladza-03",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "5-correctio-wiedza-i-wladza",
+      "stems": [
+        "Co głoszą arengi dokumentów Karola o wspieraniu Kościoła?"
+      ],
+      "correct": [
+        "że to królewski zwyczaj i obowiązek, nagradzany przez Boga"
+      ],
+      "distractors": [
+        "że Kościół musi płacić królowi trybut",
+        "że król jest zwierzchnikiem papieża",
+        "że nadania są tymczasowe i odwołalne",
+        "że wspieranie Kościoła jest dobrowolne",
+        "że klasztory mają utrzymywać wojsko",
+        "że nadania służą wyłącznie gospodarce"
+      ],
+      "explanation": "Np. 769: „jeśli we wszystkim spełnimy prośby duchowieństwa, Pan nas wynagrodzi”; mnisi w zamian mieli modlić się za króla, jego żonę, dzieci i kraj. Moc modlitwy stała obok ziemskiej siły.",
+      "sourceExcerpt": "„the support of the church is both a royal custom and a royal obligation”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-5-correctio-wiedza-i-wladza-04",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "5-correctio-wiedza-i-wladza",
+      "stems": [
+        "Jak Karol budował sieć „klasztorów królewskich”?"
+      ],
+      "correct": [
+        "przejmując patronat nad istniejącymi fundacjami"
+      ],
+      "distractors": [
+        "zakładając dziesiątki nowych klasztorów",
+        "konfiskując klasztory biskupom",
+        "sprowadzając mnichów z Bizancjum",
+        "przekształcając pałace w opactwa",
+        "oddając klasztory papieżowi",
+        "kasując klasztory w Saksonii"
+      ],
+      "explanation": "Nie zachował się żaden autentyczny akt fundacyjny Karola. Dawał ziemie, immunitet, wolny wybór opata i opiekę królewską; obsadzał opactwa lojalnymi ludźmi. Opaci stali się ważnym elementem rządów (missi, doradcy, świadkowie testamentu 811).",
+      "sourceExcerpt": "„it is striking that no new monastery was actually founded by Charlemagne himself”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-5-correctio-wiedza-i-wladza-05",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "5-correctio-wiedza-i-wladza",
+      "stems": [
+        "Jak McKitterick charakteryzuje biskupów Karola?"
+      ],
+      "correct": [
+        "jako ludzi nowego reżimu, znających tylko Karolingów"
+      ],
+      "distractors": [
+        "jako dawnych stronników Merowingów",
+        "jako nominatów papieża bez udziału króla",
+        "jako Bizantyjczyków przysłanych przez cesarza",
+        "jako wyłącznie Anglosasów",
+        "jako ludzi wrogich reformom",
+        "jako świeckich możnych bez święceń"
+      ],
+      "explanation": "Wielu objęło stolice w 768/769 – nowi królowie wysłali nowych biskupów na synod rzymski 769. Uczeni z kręgu dworu otrzymywali biskupstwa (Teodulf w Orleanie 788, Leidrad w Lyonie 797).",
+      "sourceExcerpt": "„They were essentially men of the new regime.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-5-correctio-wiedza-i-wladza-06",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "5-correctio-wiedza-i-wladza",
+      "stems": [
+        "Co rozstrzygał synod rzymski w 769 r. z udziałem biskupów frankijskich?"
+      ],
+      "correct": [
+        "potępił antypapieża i wykluczył świeckich z papiestwa"
+      ],
+      "distractors": [
+        "koronował Karola na cesarza Zachodu",
+        "potępił dodatek filioque do Credo",
+        "nakazał przymusowy chrzest Sasów",
+        "przeniósł siedzibę papieży do Rawenny",
+        "uznał wyższość patriarchy Konstantynopola",
+        "zatwierdził Regułę Benedykta dla Franków"
+      ],
+      "explanation": "Uznano też kult obrazów wbrew ikonoklastom bizantyjskim (Hieria 754). Udział Franków (m.in. Wilichar z Sens) potwierdzał pozycję Kościoła frankijskiego po reformach Bonifacego i Chrodeganga.",
+      "sourceExcerpt": "„no layman should ever presume to be promoted to the papacy”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-5-correctio-wiedza-i-wladza-07",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "5-correctio-wiedza-i-wladza",
+      "stems": [
+        "Na jakiej podstawie Karol porządkował prowincje kościelne i metropolie?"
+      ],
+      "correct": [
+        "na podstawie kanonów wczesnych soborów"
+      ],
+      "distractors": [
+        "na podstawie prawa salickiego",
+        "według granic dawnych plemion",
+        "według wskazań cesarza Bizancjum",
+        "według podziału majątków królewskich",
+        "na podstawie losowania",
+        "według życzeń hrabiów"
+      ],
+      "explanation": "Herstal (779): sufragani podlegają metropolitom wg kanonów; Admonitio generalis cytuje sobór w Antiochii (341). Za Karola raczej doprecyzowano status metropolitów i granice prowincji, niż je tworzono od nowa (Patzold).",
+      "sourceExcerpt": "„all invoke the need to organize the church according to the canons of the early Christian church councils”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-5-correctio-wiedza-i-wladza-08",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "5-correctio-wiedza-i-wladza",
+      "stems": [
+        "Czym była „święta topografia” państwa Franków?"
+      ],
+      "correct": [
+        "nakładanie się biskupstw, klasztorów i hrabstw"
+      ],
+      "distractors": [
+        "mapa miejsc objawień Matki Bożej",
+        "spis kościołów zbudowanych przez Karola",
+        "plan pielgrzymek do Jerozolimy",
+        "podział państwa według patronów",
+        "sieć dróg łączących wszystkie klasztory",
+        "katalog relikwii w Akwizgranie"
+      ],
+      "explanation": "Klasztory łączyły sieci nauczycieli, uczniów i uczonych oraz bractwa modlitewne (Libri memoriales). Wszystkie te instytucje i ich sieci komunikacji tworzyły ramy, w których działały reformy.",
+      "sourceExcerpt": "„The overlapping territories of the bishoprics, monasteries, missatica and counties… combined to create a sacred topography”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-5-correctio-wiedza-i-wladza-09",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "5-correctio-wiedza-i-wladza",
+      "stems": [
+        "Kto zapoczątkował reformy kościelne kontynuowane przez Karola?"
+      ],
+      "correct": [
+        "Bonifacy z Karlomanem, potem Pepin III"
+      ],
+      "distractors": [
+        "papież Leon III i Alkuin z Yorku",
+        "Merowingowie Dagobert i Chlodwig",
+        "cesarzowa Irena i patriarcha Tarazjusz",
+        "Teodulf i Einhard na dworze",
+        "Benedykt z Aniane i Ludwik Pobożny",
+        "biskupi wizygoccy z Toledo"
+      ],
+      "explanation": "Ich ideały (dyscyplina, prawowierność, praktyka religijna) przejęły kapitularze Karola: kapitularz akwitański, Herstal (779), Admonitio generalis (789) – aż po sobory reformatorskie 813 r.",
+      "sourceExcerpt": "„the partnership between the zealous English missionary, Boniface, bishop of Mainz, and Pippin III’s brother Carloman”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-5-correctio-wiedza-i-wladza-10",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "5-correctio-wiedza-i-wladza",
+      "stems": [
+        "Co sobory reformatorskie z 813 r. wymieniły jako teksty, których ma się uczyć duchowieństwo?"
+      ],
+      "correct": [
+        "Ewangelie, kanony i Regułę Benedykta"
+      ],
+      "distractors": [
+        "dzieła Wergiliusza i Owidiusza",
+        "kroniki Grzegorza z Tours",
+        "całe prawo rzymskie Justyniana",
+        "listy Alkuina i Einharda",
+        "Koran w przekładzie łacińskim",
+        "poematy dworskie Teodulfa"
+      ],
+      "explanation": "Wymieniano: Ewangelie, Dzieje, Listy, księgi liturgiczne, Ojców, Regułę Benedykta dla mnichów, Cura pastoralis Grzegorza Wielkiego dla biskupów, prawo kanoniczne i świeckie; Credo i Ojcze nasz dla wszystkich wiernych.",
+      "sourceExcerpt": "„the Rule of Benedict for monks, the Cura pastoralis of Gregory the Great for bishops and priests, canon law, and civil laws for lay officials”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-5-correctio-wiedza-i-wladza-11",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "5-correctio-wiedza-i-wladza",
+      "stems": [
+        "Jaki był ostateczny cel polityki religijnej Karola od początku panowania?"
+      ],
+      "correct": [
+        "przemienić cały lud Franków w lud chrześcijański"
+      ],
+      "distractors": [
+        "zreformować wyłącznie klasztory",
+        "podporządkować Kościół Bizancjum",
+        "oddzielić sprawy Kościoła od państwa",
+        "nawrócić wszystkich sąsiadów",
+        "stworzyć nową religię państwową",
+        "ograniczyć władzę biskupów"
+      ],
+      "explanation": "Sfery kościelna i świecka miały tworzyć jedną ecclesia, w której ustanowiony jest cultus divinus. Środki (posty, traktaty o chrzcie, komentarze do Credo) rozwijano stopniowo od lat 80. VIII w.",
+      "sourceExcerpt": "„directed towards the transformation of the entire people of the Frankish realm into a Christian people”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-5-correctio-wiedza-i-wladza-12",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "5-correctio-wiedza-i-wladza",
+      "stems": [
+        "O co Karol zapytał metropolitów w 812 r.?"
+      ],
+      "correct": [
+        "jak uczą księży i lud o chrzcie"
+      ],
+      "distractors": [
+        "ile pobierają dziesięciny",
+        "ilu mają rycerzy w drużynie",
+        "jak przebiega budowa katedr",
+        "czy uznają filioque",
+        "kogo wybrać na nowego papieża",
+        "jak przyjmować posłów obcych"
+      ],
+      "explanation": "Odpowiedzi (m.in. Magnusa z Sens i Teodulfa z Orleanu) weszły do wielu podręczników duchownych o chrzcie – świadectwo zarówno skutecznej komunikacji, jak i różnorodnych interpretacji reform.",
+      "sourceExcerpt": "„he wrote to his metropolitan bishops to ask how they were teaching the priests and people about baptism”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-5-correctio-wiedza-i-wladza-13",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "5-correctio-wiedza-i-wladza",
+      "stems": [
+        "Co sobór we Frankfurcie (794) postanowił w sprawach wiary?"
+      ],
+      "correct": [
+        "poparł filioque, potępił adopcjanizm"
+      ],
+      "distractors": [
+        "odrzucił filioque, przyjmując zdanie Greków",
+        "uznał adopcjanizm za naukę prawowierną",
+        "zatwierdził decyzje II soboru nicejskiego",
+        "usunął Credo z liturgii mszy",
+        "uznał prymat Konstantynopola",
+        "potępił Regułę Benedykta"
+      ],
+      "explanation": "Najbardziej wyraziste deklaracje prawowierności Franków były reakcjami na wydarzenia gdzie indziej. Dekrety podkreślały też władzę i odpowiedzialność Karola za prawowierność.",
+      "sourceExcerpt": "„supported the double procession of the Holy Spirit… but condemned Adoptionism and the Greek views on images”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-5-correctio-wiedza-i-wladza-14",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "5-correctio-wiedza-i-wladza",
+      "stems": [
+        "Czego dotyczył adopcjanizm (tzw. „herezja hiszpańska”)?"
+      ],
+      "correct": [
+        "Chrystusa jako przybranego Syna Bożego"
+      ],
+      "distractors": [
+        "pochodzenia Ducha Świętego od Syna",
+        "kultu obrazów i relikwii",
+        "daty obchodzenia Wielkanocy",
+        "celibatu duchownych",
+        "chrztu dzieci",
+        "władzy papieża nad soborami"
+      ],
+      "explanation": "Głosili go Feliks z Urgel i Elipand z Toledo. Feliks odwołał w Ratyzbonie (792), potępiono go we Frankfurcie (794), Akwilei (796) i Rzymie (798); po debacie z Alkuinem w Akwizgranie (799) zesłano go do Lyonu.",
+      "sourceExcerpt": "„The view that Christ was adopted into the Trinity and was the adopted Son of God”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-5-correctio-wiedza-i-wladza-15",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "5-correctio-wiedza-i-wladza",
+      "stems": [
+        "Czym są Libri carolini (Opus Karoli regis)?"
+      ],
+      "correct": [
+        "traktatem Teodulfa przeciw kultowi obrazów"
+      ],
+      "distractors": [
+        "zbiorem kapitularzy Karola Wielkiego",
+        "biografią Karola pióra Einharda",
+        "psałterzem podarowanym papieżowi",
+        "kodeksem prawa saskiego z 802 r.",
+        "kalendarzem świąt całego cesarstwa",
+        "zbiorem poezji dworskiej Alkuina"
+      ],
+      "explanation": "Powstały 790–793 w odpowiedzi na łaciński przekład kanonów II soboru nicejskiego (787); uwagi na marginesach przypisuje się Karolowi. Obrazy są tylko przypomnieniem; pismo i teksty górują nad obrazami jako środek nauczania wiary.",
+      "sourceExcerpt": "„It particularly emphasized the superiority of writing and texts to images as a means of teaching about the faith.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-5-correctio-wiedza-i-wladza-16",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "5-correctio-wiedza-i-wladza",
+      "stems": [
+        "Czym jest filioque?"
+      ],
+      "correct": [
+        "dodatkiem do Credo: Duch od Ojca i Syna"
+      ],
+      "distractors": [
+        "modlitwą za zmarłych królów Franków",
+        "formułą przysięgi wierności z 802 r.",
+        "pieśnią śpiewaną na Boże Narodzenie",
+        "nazwą karolińskiej reformy pisma",
+        "zbiorem kazań Pawła Diakona",
+        "formułą datacyjną dokumentów króla"
+      ],
+      "explanation": "Frankowie śpiewali je w kaplicy w Akwizgranie; w 810 r. posłowie Karola (Bernhar z Wormacji, Adalhard) przekonywali Leona III do wpisania go do Credo – papież odmówił, ale stanowisko Franków ostatecznie zwyciężyło. Przyczyniło się do schizmy Wschodu i Zachodu.",
+      "sourceExcerpt": "„the double procession of the Holy Spirit from the Father and the Son, rather than from the Father through the Son as the Greeks maintained”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-5-correctio-wiedza-i-wladza-17",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "5-correctio-wiedza-i-wladza",
+      "stems": [
+        "Co głosi De litteris colendis (ok. 784)?"
+      ],
+      "correct": [
+        "potrzebę nauki, bo błąd słowa rodzi błąd myśli"
+      ],
+      "distractors": [
+        "zakaz pisania po łacinie w klasztorach",
+        "obowiązek nauki greki przez biskupów",
+        "nakaz niszczenia ksiąg pogańskich",
+        "zasady pobierania dziesięciny",
+        "obowiązek służby wojskowej mnichów",
+        "zakaz kopiowania Biblii bez zgody papieża"
+      ],
+      "explanation": "List do biskupstw i klasztorów (zachowała się kopia z Fuldy): pisma do króla miały dobre treści, ale „nieokrzesany” język. Kto chce podobać się Bogu dobrym życiem, niech podoba Mu się też poprawną mową.",
+      "sourceExcerpt": "„although verbal errors are dangerous, errors of understanding are more so”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-5-correctio-wiedza-i-wladza-18",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "5-correctio-wiedza-i-wladza",
+      "stems": [
+        "Co Admonitio generalis (789) nakazywało w sprawie szkół?"
+      ],
+      "correct": [
+        "zakładać szkoły dla synów wolnych i niewolnych"
+      ],
+      "distractors": [
+        "zamknąć szkoły przy klasztorach",
+        "uczyć tylko synów możnych",
+        "nauczać wyłącznie w języku frankijskim",
+        "przenieść wszystkie szkoły do Akwizgranu",
+        "uczyć tylko przyszłych mnichów",
+        "pobierać opłaty od uczniów"
+      ],
+      "explanation": "Miano też poprawiać psałterze, śpiew, kalendarz, gramatyki i księgi katolickie, bo „modlą się źle z powodu błędnych ksiąg”.",
+      "sourceExcerpt": "„Let the clergy join and associate to themselves not only children of servile condition but also the sons of free men.”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-5-correctio-wiedza-i-wladza-19",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "5-correctio-wiedza-i-wladza",
+      "stems": [
+        "Co nakazał sobór w Tours (813) w sprawie kazań?"
+      ],
+      "correct": [
+        "tłumaczyć je na język romański lub niemiecki"
+      ],
+      "distractors": [
+        "głosić je wyłącznie po grecku",
+        "zakazać kazań w dni powszednie",
+        "czytać je tylko z ksiąg papieskich",
+        "głosić je wyłącznie po łacinie",
+        "powierzyć je świeckim hrabiom",
+        "zastąpić je obrazami w kościołach"
+      ],
+      "explanation": "In rusticam romanam linguam aut theotiscam – język romański (przyszły starofrancuski) i theotisca (niemiecki). Teksty staro-wysoko-niemieckie (Ojcze nasz, Credo, katechizmy) służyły nawracaniu jako „klucz” do łacińskiej kultury.",
+      "sourceExcerpt": "„translate sermons to the people in rusticam romanam linguam aut theotiscam”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-5-correctio-wiedza-i-wladza-20",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "5-correctio-wiedza-i-wladza",
+      "stems": [
+        "Jaki był skutek karolińskiej reformy łaciny?"
+      ],
+      "correct": [
+        "pisana łacina wróciła do norm klasycznych"
+      ],
+      "distractors": [
+        "łacinę zastąpiono językiem frankijskim",
+        "łacinę zapisywano alfabetem runicznym",
+        "powstał od razu język francuski",
+        "łacinę używano tylko w liturgii",
+        "łacina zniknęła z dokumentów",
+        "zakazano nauki gramatyki"
+      ],
+      "explanation": "Uczeni (Piotr z Pizy, Paulin z Akwilei, Alkuin – De orthographia) ujednolicali pisownię i wymowę. Dzięki temu pisana łacina „zboczyła” z drogi ku starofrancuskiemu; władza wspierała łacinę, nie dialekty germańskie.",
+      "sourceExcerpt": "„written Latin began to be made to conform… to old classical and Ciceronian standards”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-5-correctio-wiedza-i-wladza-21",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "5-correctio-wiedza-i-wladza",
+      "stems": [
+        "Jaką rolę pełniła umiejętność pisania i czytania (literacy) w państwie Karola?"
+      ],
+      "correct": [
+        "była wymagana, nagradzana i dawała przynależność"
+      ],
+      "distractors": [
+        "była zakazana dla wszystkich świeckich",
+        "dotyczyła tylko kobiet w klasztorach",
+        "nie miała w państwie żadnego znaczenia",
+        "była przywilejem wyłącznie króla",
+        "służyła wyłącznie kupcom w miastach",
+        "była karana jako uprawianie czarów"
+      ],
+      "explanation": "Słowo pisane stało się podstawą administracji, prawa, edukacji i religii. Łacina pozwoliła Frankom włączyć przeszłość rzymską jako własną.",
+      "sourceExcerpt": "„Literacy was both required and rewarded… badges of belonging to Charlemagne’s greatly expanded Frankish world.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-5-correctio-wiedza-i-wladza-22",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "5-correctio-wiedza-i-wladza",
+      "stems": [
+        "Czym był „święty itinerarz” Karola?"
+      ],
+      "correct": [
+        "obchodzeniem świąt i nawiedzaniem grobów świętych"
+      ],
+      "distractors": [
+        "planem podboju świętych miejsc w Palestynie",
+        "trasą zbierania podatków kościelnych",
+        "listą klasztorów do zamknięcia",
+        "objazdem wszystkich biskupstw co rok",
+        "kalendarzem wypraw wojennych",
+        "spisem dróg rzymskich"
+      ],
+      "explanation": "Boże Narodzenie i Wielkanoc w pałacach i miastach z odpowiednimi budynkami; wizyty u grobów (Lambert w Liège, Nazariusz w Lorsch, Bonifacy w Fuldzie, Kilian w Würzburgu, Marcin w Tours, Piotr i Paweł w Rzymie). Pobożność była częścią rządów.",
+      "sourceExcerpt": "„A sacred itinerary was thus at the core of Charlemagne’s journeying from a time even before he became king.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-5-correctio-wiedza-i-wladza-23",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "5-correctio-wiedza-i-wladza",
+      "stems": [
+        "Jaki jest główny wniosek McKitterick o pierwotnej funkcji Akwizgranu?"
+      ],
+      "correct": [
+        "był najpierw miejscem świętym z kaplicą"
+      ],
+      "distractors": [
+        "był od początku stolicą administracyjną",
+        "był głównie twierdzą przeciw Sasom",
+        "był ośrodkiem handlu z Bizancjum",
+        "był przede wszystkim mennicą króla",
+        "był stałą siedzibą papieża",
+        "był obozem wojskowym dla armii"
+      ],
+      "explanation": "Einhard z Akwizgranu wymienia tylko wspaniały kościół, a pałace – w Ingelheim i Nijmegen. Kaplica NMP z relikwiami Marii, ukończona pod koniec lat 90., podniosła rangę Akwizgranu w świętym itinerarzu.",
+      "sourceExcerpt": "„the principal building work at Aachen was devoted to the chapel and that it was initially created as a sacred site”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-5-correctio-wiedza-i-wladza-24",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "5-correctio-wiedza-i-wladza",
+      "stems": [
+        "Jakie zasady obowiązywały w sprawie kultu świętych za Karola?"
+      ],
+      "correct": [
+        "bez nowych świętych; święta wspólne i lokalne"
+      ],
+      "distractors": [
+        "czcić wyłącznie świętych frankijskich",
+        "kanonizować co roku nowych świętych",
+        "zakazać wszystkich świąt lokalnych",
+        "czcić tylko świętych z Bizancjum",
+        "zastąpić świętych kultem króla",
+        "znieść wszystkie święta maryjne"
+      ],
+      "explanation": "Czcić tylko świętych uznanych na podstawie ich pasji lub żywotów – uznanie autorytetu tekstów. W 813 r. ustalono wspólny zestaw świąt, a księża mogli dodawać lokalnych świętych.",
+      "sourceExcerpt": "„decreeing that no new saints were to be venerated, but only those already chosen ‘on the basis of their passions or lives’”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-5-correctio-wiedza-i-wladza-25",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "5-correctio-wiedza-i-wladza",
+      "stems": [
+        "Które święto prawdopodobnie upowszechniono z pałacu Karola?"
+      ],
+      "correct": [
+        "Wszystkich Świętych"
+      ],
+      "distractors": [
+        "Bożego Ciała",
+        "Niepokalanego Poczęcia",
+        "Trzech Króli",
+        "Dzień Zaduszny",
+        "Podwyższenia Krzyża",
+        "Chrystusa Króla"
+      ],
+      "explanation": "Kalendarz w Ewangelistarzu Godescalca wymienia świętych rzymskich, włoskich, galijsko-rzymskich i merowińskich (Marcin, Remigiusz, Dionizy, Genowefa) oraz Petronelę, szczególną dla Karolingów.",
+      "sourceExcerpt": "„It also appears to have been from Charlemagne’s palace that the observance of All Saints on 1 November was first introduced.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-5-correctio-wiedza-i-wladza-26",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "5-correctio-wiedza-i-wladza",
+      "stems": [
+        "Jaką rolę polityczną pełniły relikwie przekazywane przez Karola (np. do Saksonii)?"
+      ],
+      "correct": [
+        "wiązały nowe ziemie z frankijską przeszłością"
+      ],
+      "distractors": [
+        "służyły jako zastaw za długi króla",
+        "sprzedawano je dla zysku skarbu",
+        "miały odstraszać kupców arabskich",
+        "zastępowały monety w handlu",
+        "służyły wyłącznie do leczenia chorych",
+        "nie miały żadnego znaczenia politycznego"
+      ],
+      "explanation": "Relikwie świętych galijsko-rzymskich, frankijskich i rzymskich (Paderborn, Minden, Osnabrück) stawały się ogniskiem lokalnych lojalności – „klejem” kulturowym imperium, łączącym przeszłość z przyszłością.",
+      "sourceExcerpt": "„Relic translations and collections… played an important political role as part of the cultural ‘glue’ within the new Frankish empire”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-5-correctio-wiedza-i-wladza-27",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "5-correctio-wiedza-i-wladza",
+      "stems": [
+        "Czym jest Ewangelistarz Godescalca (781–783)?"
+      ],
+      "correct": [
+        "luksusową księgą czytań na święta roku"
+      ],
+      "distractors": [
+        "pełną Biblią w przekładzie Alkuina",
+        "kroniką panowania Karola Wielkiego",
+        "zbiorem kapitularzy dla missi",
+        "podręcznikiem gramatyki łacińskiej",
+        "księgą przysiąg wierności z 802 r.",
+        "katalogiem biblioteki króla"
+      ],
+      "explanation": "Zamówiony przez Karola i Hildegardę z okazji wizyty w Rzymie (781); złoto i srebro na purpurze, sześć miniatur (ewangeliści, Chrystus w majestacie, Źródło Życia). 208 czytań w porządku kalendarza – pierwsza księga grupy Hofschule.",
+      "sourceExcerpt": "„offers a new type of compilation of pericopes accompanied by the full passage from the Gospels to be read”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-5-correctio-wiedza-i-wladza-28",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "5-correctio-wiedza-i-wladza",
+      "stems": [
+        "Co szczególnego zawiera Psałterz Dagulfa?"
+      ],
+      "correct": [
+        "Psałterz galijski z Credo – wyraz ortodoksji"
+      ],
+      "distractors": [
+        "psałterz rzymski bez żadnych dodatków",
+        "tekst grecki z przekładem łacińskim",
+        "wyłącznie hymny ambrozjańskie",
+        "kalendarz świąt Kościoła bizantyjskiego",
+        "kroniki papieży od Piotra",
+        "listy Alkuina do Karola Wielkiego"
+      ],
+      "explanation": "Pisany złotem, z wierszem dedykacyjnym dla Hadriana I. Wybrano wersję galijską Hieronima (z Septuaginty); dodano Credo i komentarze, a Quicunque vult popierało filioque. Zestaw kantyków stał się standardem.",
+      "sourceExcerpt": "„it has rightly been interpreted as a statement of orthodoxy”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-5-correctio-wiedza-i-wladza-29",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "5-correctio-wiedza-i-wladza",
+      "stems": [
+        "Skąd, według Admonitio generalis, Karol wywodził promowanie śpiewu rzymskiego?"
+      ],
+      "correct": [
+        "z dzieła ojca, Pepina III"
+      ],
+      "distractors": [
+        "z polecenia cesarza Bizancjum",
+        "z tradycji mnichów irlandzkich",
+        "z własnego pomysłu z 800 r.",
+        "z wzoru śpiewu w Toledo",
+        "z życzenia biografa Einharda",
+        "z praktyki nawróconych Sasów"
+      ],
+      "explanation": "Dla jedności ze Stolicą Apostolską. Ośrodkami nauczania były Metz i kaplica pałacowa; śpiewu nie dało się jeszcze zapisywać – szerzyli go żywi kantorzy (np. kantor z Metzu wysłany do Lyonu).",
+      "sourceExcerpt": "„in conformity with what our father of blessed memory, King Pippin, strove to bring to pass when he abolished the Gallican chant”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-5-correctio-wiedza-i-wladza-30",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "5-correctio-wiedza-i-wladza",
+      "stems": [
+        "Jaką rolę przypisuje McKitterick kaplicy pałacowej w Akwizgranie?"
+      ],
+      "correct": [
+        "z czasem dawała wzór liturgii dla kantorów"
+      ],
+      "distractors": [
+        "od 768 r. była jedynym miejscem liturgii",
+        "nie miała żadnego związku z liturgią",
+        "była stałą siedzibą papieża",
+        "zakazała śpiewu rzymskiego w państwie",
+        "służyła wyłącznie jako skarbiec",
+        "była zarezerwowana dla Sasów"
+      ],
+      "explanation": "Najpierw istniała sieć kapelanów, księży i kantorów przy różnych pałacach; po ukończeniu kaplicy Akwizgran dawał wzór tekstów i śpiewu. Leidrad z Lyonu naśladował „obrządek świętego pałacu”.",
+      "sourceExcerpt": "„Once the palace chapel at Aachen was completed, it gradually began to provide a model, in both the texts used and the chants sung”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-5-correctio-wiedza-i-wladza-31",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "5-correctio-wiedza-i-wladza",
+      "stems": [
+        "Czym był suplement Hucusque do sakramentarza Hadrianum?"
+      ],
+      "correct": [
+        "dodatkiem mszy frankijskich do sakramentarza"
+      ],
+      "distractors": [
+        "kapitularzem o pobieraniu dziesięciny",
+        "zbiorem kazań Grzegorza z Tours",
+        "listą biskupów synodu z 769 r.",
+        "katalogiem relikwii z Rzymu",
+        "nowym przekładem Psalmów z greki",
+        "zbiorem praw longobardzkich"
+      ],
+      "explanation": "Związany z Benedyktem z Aniane: do sakramentarza przypisywanego Grzegorzowi Wielkiemu dołączono msze niedzielne, ślubne, pogrzebowe itd. z innych ksiąg – połączenie modlitw rzymskich, dawnej praktyki i tekstów galijskich.",
+      "sourceExcerpt": "„material… omitted by Gregory and drawn from other sacramentaries available in Francia has been appended”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-5-correctio-wiedza-i-wladza-32",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "5-correctio-wiedza-i-wladza",
+      "stems": [
+        "Po co Karol rozdawał luksusowe ewangeliarze (np. Ewangeliarz z Lorsch, z Abbeville)?"
+      ],
+      "correct": [
+        "by szerzyć poprawny tekst Ewangelii"
+      ],
+      "distractors": [
+        "by spłacić długi wobec klasztorów",
+        "by wymienić je na relikwie z Rzymu",
+        "by zastąpić nimi kapitularze",
+        "by uczyć mnichów języka greckiego",
+        "by ukryć skarb przed wrogami",
+        "by sprzedać je cesarzowi Bizancjum"
+      ],
+      "explanation": "To, co zaczęło się od tekstu dla kaplicy pałacowej, stało się karolińskim tekstem Ewangelii dla czołowych klasztorów i katedr. Słowo pisane było symbolem władzy i środkiem przekazu woli króla.",
+      "sourceExcerpt": "„the Christian ruler ensured that the word of God in a proper form was disseminated to all his leading monasteries and cathedrals”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-5-correctio-wiedza-i-wladza-33",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "5-correctio-wiedza-i-wladza",
+      "stems": [
+        "Jak McKitterick ocenia przekonanie, że Akwizgran był centrum kultury i skryptorium Karola?"
+      ],
+      "correct": [
+        "to mit – kultura kwitła wcześniej i w wielu ośrodkach"
+      ],
+      "distractors": [
+        "w pełni je potwierdza na podstawie źródeł",
+        "twierdzi, że centrum kultury był Rzym",
+        "uważa, że centrum była Kordoba",
+        "przypisuje rolę centrum Paryżowi",
+        "uważa, że żadnego ożywienia nie było",
+        "przypisuje je wyłącznie Irlandczykom"
+      ],
+      "explanation": "Najbardziej twórcze były lata 780. i wczesne 790., zanim Akwizgran ukończono; wielu uczonych (Paweł Diakon, Paulin, Teodulf, Leidrad) objęło już wtedy urzędy w innych miejscach. Karol pobudzał ludzi w wielu ośrodkach.",
+      "sourceExcerpt": "„it is not helpful to impose Aachen as a location of cultural activity, as distinct from recognizing the energizing effect Charlemagne appears to have had”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-5-correctio-wiedza-i-wladza-34",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "5-correctio-wiedza-i-wladza",
+      "stems": [
+        "Na co wskazują cechy pisma i zdobień ksiąg grupy Hofschule?"
+      ],
+      "correct": [
+        "na skrybów z Austrazji (Trewir, Lorsch)"
+      ],
+      "distractors": [
+        "na skryptorium w Konstantynopolu",
+        "na warsztat w Rzymie przy Lateranie",
+        "na mnichów z opactwa Monte Cassino",
+        "na skrybów z wizygockiej Hiszpanii",
+        "na pracownię w Akwizgranie po 805 r.",
+        "na kopistów z kalifatu Kordoby"
+      ],
+      "explanation": "Minuskuła Godescalca przypomina „stary styl” Lorsch; widać wpływy wyspiarskie (Trewir, Echternach). Jeśli szukać pałacu – kandydatem byłoby Thionville. Pewne jest tylko istnienie grup skrybów i artystów.",
+      "sourceExcerpt": "„the early caroline minuscule scripts associated with Metz, Lorsch and Weissenburg and those of Charlemagne’s books”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-5-correctio-wiedza-i-wladza-35",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "5-correctio-wiedza-i-wladza",
+      "stems": [
+        "Co wiemy na pewno o bibliotece Karola Wielkiego?"
+      ],
+      "correct": [
+        "że istniała – wspomina ją testament"
+      ],
+      "distractors": [
+        "że zawierała tylko księgi liturgiczne",
+        "że znamy dokładnie cały jej katalog",
+        "że spłonęła doszczętnie w 800 r.",
+        "że przekazano ją w całości papieżowi",
+        "że Karol nie miał własnych ksiąg",
+        "że przechowywano ją w Paderborn"
+      ],
+      "explanation": "Treść biblioteki trudno ustalić; rekonstrukcja Bischoffa opiera się głównie na liście dzieł klasycznych w kodeksie berlińskim (Diez B. Sant. 66), co McKitterick uważa za problematyczne.",
+      "sourceExcerpt": "„the books in the chapel and the great number of books in his own library… are distinguished”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-5-correctio-wiedza-i-wladza-36",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "5-correctio-wiedza-i-wladza",
+      "stems": [
+        "Czym był Liber glossarum?"
+      ],
+      "correct": [
+        "encyklopedią-słownikiem do nauczania"
+      ],
+      "distractors": [
+        "zbiorem praw wszystkich ludów",
+        "kroniką papieży od czasów Piotra",
+        "zbiorem poezji Wergiliusza",
+        "spisem świętych relikwii pałacu",
+        "księgą przysiąg wierności z 802 r.",
+        "kalendarzem rolniczym Karola"
+      ],
+      "explanation": "Ambitne przedsięwzięcie, szybko rozpowszechnione w imperium. Takie księgi tworzyły „tekstowe wcielenie” imperium, instytucjonalizując wiedzę i stawiając króla w jej centrum.",
+      "sourceExcerpt": "„Copies of it were rapidly disseminated throughout the empire, suggesting that it was designed as a teaching tool.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-5-correctio-wiedza-i-wladza-37",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "5-correctio-wiedza-i-wladza",
+      "stems": [
+        "Jaki był, według zakończenia książki, główny skutek działań Karola na rzecz łacińskiej nauki i ortodoksji?"
+      ],
+      "correct": [
+        "zwrócenie całej Europy karolińskiej ku Rzymowi"
+      ],
+      "distractors": [
+        "oderwanie Franków od tradycji rzymskiej",
+        "podporządkowanie Franków Bizancjum",
+        "powstanie odrębnych kościołów narodowych",
+        "upadek nauki po jego śmierci",
+        "zastąpienie łaciny językami ludowymi",
+        "przeniesienie papiestwa do Akwizgranu"
+      ],
+      "explanation": "Przeszłość rzymska, chrześcijańska i merowińska była fundamentem stylu władzy, prawa, komunikacji i kultury – podstawą tożsamości politycznej i kulturowej ludów pod jego władzą.",
+      "sourceExcerpt": "„the effect of Charlemagne’s emphasis on Christian Latin learning and Christian orthodoxy… was to align the whole of Carolingian Europe to Rome”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-5-correctio-wiedza-i-wladza-38",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "5-correctio-wiedza-i-wladza",
+      "stems": [
+        "Skąd czerpała źródła karolińska tożsamość polityczna wg McKitterick?"
+      ],
+      "correct": [
+        "z wielu tradycji: Biblii, Rzymu, Merowingów"
+      ],
+      "distractors": [
+        "wyłącznie z tradycji germańskiej",
+        "tylko z przykładu cesarzy Bizancjum",
+        "jedynie z przepisów prawa salickiego",
+        "wyłącznie z ksiąg Starego Testamentu",
+        "tylko z kultu Karola Młota",
+        "wyłącznie z wzorów kultury arabskiej"
+      ],
+      "explanation": "Elementy biblijne, wczesnochrześcijańskie, rzymskie i merowińsko-frankijskie łączono, by mocno ugruntować państwo Franków. Nie było jednego źródła inspiracji.",
+      "sourceExcerpt": "„There is no single source of inspiration in the forming of Carolingian political identity.”",
+      "difficulty": 2,
+      "status": "ok"
+    }
+  ]
+}

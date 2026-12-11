@@ -1,0 +1,676 @@
+{
+  "bookId": "collis-european-iron-age",
+  "bookTitle": "The European Iron Age (J. Collis)",
+  "chapterId": "1-postawy-wobec-przeszlosci-attitudes-to-the-past",
+  "chapterTitle": "1. Postawy wobec przeszłości (Attitudes to the Past)",
+  "sourceHash": "87ea103ef2c615d5cc2945838671dd74fefec02d",
+  "questions": [
+    {
+      "id": "collis-european-iron-age-1-postawy-wobec-przeszlosci-attitudes-to-the-past-01",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "1-postawy-wobec-przeszlosci-attitudes-to-the-past",
+      "stems": [
+        "Na czym polegał „system trzech epok” Christiana Thomsena?"
+      ],
+      "correct": [
+        "na podziale pradziejów na epokę kamienia, brązu i żelaza według surowca narzędzi"
+      ],
+      "distractors": [
+        "na podziale dziejów na epokę złota, srebra i żelaza według Hezjoda",
+        "na datowaniu znalezisk metodą radiowęglową",
+        "na podziale Europy na trzy strefy wpływów kulturowych",
+        "na podziale społeczeństw na plemiona, wodzostwa i państwa",
+        "na podziale epoki żelaza na Hallstatt, La Tène i okres rzymski",
+        "na podziale handlu na dalekosiężny, międzyregionalny i lokalny"
+      ],
+      "explanation": "Thomsen uporządkował zbiory muzeum w Kopenhadze według surowca (kamień, brąz, żelazo), co szybko stało się podstawą chronologii pradziejów Europy.",
+      "sourceExcerpt": "„Christian Thomsen’s Three Age System. Who, Thomsen argued, would make axes of stone if they knew of bronze and iron? What had started as a classification of objects in the National Museum at Copenhagen rapidly became the basis for the chronological division of European man’s prehistory.”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-1-postawy-wobec-przeszlosci-attitudes-to-the-past-02",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "1-postawy-wobec-przeszlosci-attitudes-to-the-past",
+      "stems": [
+        "Jak Collis ocenia wyjaśnianie zmian w epoce żelaza samą „dyfuzją” albo samą „autonomią”?"
+      ],
+      "correct": [
+        "żadne nie wystarcza – idee się szerzyły, ale każda społeczność reagowała po swojemu"
+      ],
+      "distractors": [
+        "dyfuzja wyjaśnia wszystko, bo cywilizacja szła z południowego wschodu",
+        "autonomia wyjaśnia wszystko, bo kultury rozwijały się niezależnie",
+        "obie teorie obaliło datowanie dendrochronologiczne",
+        "decydujące były wyłącznie migracje ludów",
+        "zmiany wynikały tylko z różnic klimatycznych",
+        "o zmianach decydował wyłącznie handel dalekosiężny"
+      ],
+      "explanation": "Dla epoki żelaza potrzebne jest połączenie obu: idee przechodzą z regionu do regionu, a lokalne reakcje dają zróżnicowane kultury regionalne. Dziś bada się mechanizmy „zmiany kulturowej” w każdym społeczeństwie.",
+      "sourceExcerpt": "„But for the Iron Age at least neither ‘diffusion’ nor ‘autonomy’ were adequate explanations; it was clearly a combination of the two—ideas spreading from one area to another, with individual, unique reactions which produced a varied pattern of distinctive regional cultures.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-1-postawy-wobec-przeszlosci-attitudes-to-the-past-03",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "1-postawy-wobec-przeszlosci-attitudes-to-the-past",
+      "stems": [
+        "Dlaczego zdaniem Collisa wizerunek Etrusków jest jednostronny?"
+      ],
+      "correct": [
+        "bo znamy ich głównie z grabieży grobów i muzealnej „sztuki”"
+      ],
+      "distractors": [
+        "bo Etruskowie nie zostawili żadnych grobów",
+        "bo wszystkie ich miasta zniszczyli Rzymianie",
+        "bo znamy ich tylko z relacji greckich historyków",
+        "bo ich sztuka była zbyt wysokiej jakości, by ją badać",
+        "bo archeolodzy badali wyłącznie ich osady, pomijając groby",
+        "bo ich język został w pełni odczytany dopiero niedawno"
+      ],
+      "explanation": "„Poszukiwanie skarbów” przez rabusiów i archeologów oraz obsesja muzeów na punkcie obiektów sztuki oderwanych od kontekstu sprawiły, że Etrusków krytykuje się za drugorzędną sztukę, a pomija ich wyjątkowy rozwój osad miejskich.",
+      "sourceExcerpt": "„the obsession of certain museums for objects of ‘art’, divorced from their context, has produced a hopelessly one-sided view of, for instance, the Etruscans. They are condemned for their second-rate art, but ignored for the unique development of their urban settlements.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-1-postawy-wobec-przeszlosci-attitudes-to-the-past-04",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "1-postawy-wobec-przeszlosci-attitudes-to-the-past",
+      "stems": [
+        "Dlaczego Collis woli mówić o „wodzach” i „wodzostwach” zamiast o „królach” i „plemionach” we wczesnej Grecji?"
+      ],
+      "correct": [
+        "bo klasyczne terminy narzucają z góry obraz organizacji społeczeństwa"
+      ],
+      "distractors": [
+        "bo Grecy w ogóle nie mieli władców ani wodzów",
+        "bo słowo „król” nie istniało w języku greckim",
+        "bo antropologia zakazuje używania słowa „król”",
+        "bo wodzowie mieli więcej władzy niż królowie",
+        "bo tak właśnie nazywali samych siebie Grecy",
+        "bo plemiona istniały tylko na północ od Alp"
+      ],
+      "explanation": "Klasyczne terminy (np. tłumaczenie basileus jako „król”) przenoszą nasze uprzedzenia o tym, czym była władza. Terminologia antropologiczna (Service, Fried) pozwala porównywać różne społeczeństwa jednolicie.",
+      "sourceExcerpt": "„Classical archaeologists will call ‘kings’ and ‘tribes’ what anthropologists might call ‘chiefs’ and ‘chiefdoms’, bringing out our own innate prejudice of what these words mean.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-1-postawy-wobec-przeszlosci-attitudes-to-the-past-05",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "1-postawy-wobec-przeszlosci-attitudes-to-the-past",
+      "stems": [
+        "Dlaczego utożsamianie „Celtów” z kulturą i sztuką lateńską jest problematyczne?"
+      ],
+      "correct": [
+        "bo język, grupa polityczna i typ fizyczny nie muszą się pokrywać"
+      ],
+      "distractors": [
+        "bo kultura lateńska w rzeczywistości nie istniała",
+        "bo Celtowie nie wytwarzali żadnych przedmiotów",
+        "bo sztuka lateńska powstała w całości w Grecji",
+        "bo wszyscy mówiący po celtycku mieli sztukę lateńską",
+        "bo Celtowie żyli wyłącznie na Wyspach Brytyjskich",
+        "bo nazwa „Celtowie” pojawiła się dopiero w średniowieczu"
+      ],
+      "explanation": "Nie wiemy, czy wszyscy posiadacze sztuki lateńskiej mówili po celtycku i czy wszyscy mówiący po celtycku mieli tę sztukę – bez ostrożności łatwo o nonsensy.",
+      "sourceExcerpt": "„But what do we mean by ‘Celts’? People who spoke a Celtic language, or who were members of a political group who called themselves Celts, or a physical type … did all people with La Tène Art speak a Celtic language; did all Celtic speakers have La Tène Art?”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-1-postawy-wobec-przeszlosci-attitudes-to-the-past-06",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "1-postawy-wobec-przeszlosci-attitudes-to-the-past",
+      "stems": [
+        "Czego uczy przykład kotła z Gundestrup?"
+      ],
+      "correct": [
+        "że motywy „celtyckie” nie czynią przedmiotu celtyckim"
+      ],
+      "distractors": [
+        "że był to typowy wyrób galijskiego warsztatu",
+        "że Celtowie dotarli w swych wędrówkach aż do Indii",
+        "że kult Mitry był w istocie kultem celtyckim",
+        "że mieszkańcy Danii mówili wtedy po celtycku",
+        "że był to luksusowy import z Persji",
+        "że przedstawia wyłącznie bóstwa greckie"
+      ],
+      "explanation": "Kocioł ma motywy lateńskie i bóstwo Cernunnosa, ale też sceny jak zabijanie byka czy słonie; zrobiono go raczej w „trackiej/dackiej” Rumunii i złożono w „germańskiej” Danii. Ikonografia nie mówi, jakim językiem mówił twórca.",
+      "sourceExcerpt": "„But this object was manufactured in ‘Thracian’ or ‘Dacian’ Romania, and buried in ‘Germanic’ Denmark. The scenes mentioned do not make it ‘Celtic’ any more than the bull-slaying scene makes it ‘Persian’, or the elephant makes it ‘Indian’.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-1-postawy-wobec-przeszlosci-attitudes-to-the-past-07",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "1-postawy-wobec-przeszlosci-attitudes-to-the-past",
+      "stems": [
+        "Jaka jest główna słabość pojęcia „dyfuzji” jako wyjaśnienia?"
+      ],
+      "correct": [
+        "opisuje szerzenie się idei, ale nie wyjaśnia, czemu je przyjęto"
+      ],
+      "distractors": [
+        "dowodzi, że wszystkie idee szły z północy na południe",
+        "zakłada, że każde społeczeństwo wynalazło wszystko samo",
+        "dotyczy wyłącznie technik garncarskich i metalurgii",
+        "opiera się w całości na datowaniu radiowęglowym",
+        "wyklucza istnienie jakiegokolwiek handlu",
+        "dotyczy tylko okresu rzymskiego i późniejszych"
+      ],
+      "explanation": "Dyfuzja to tylko opis. Trzeba badać kontekst: jaką rolę przedmiot lub innowacja pełniły w danym społeczeństwie i czy istniały warunki, by je przyjąć.",
+      "sourceExcerpt": "„Secondly, it is in itself no explanation of why an idea spread, why it might be adopted by one society and not another … Diffusion is only a description, it does not tell us why.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-1-postawy-wobec-przeszlosci-attitudes-to-the-past-08",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "1-postawy-wobec-przeszlosci-attitudes-to-the-past",
+      "stems": [
+        "Ten sam nóż jest narzędziem codziennym u producenta, przedmiotem prestiżu u sąsiadów i obiektem rytualnym jeszcze dalej. Co to pokazuje?"
+      ],
+      "correct": [
+        "że znaczenie przedmiotu zależy od kontekstu społecznego"
+      ],
+      "distractors": [
+        "że noże zawsze i wszędzie miały funkcję rytualną",
+        "że handel nie wpływał na znaczenie przedmiotów",
+        "że im dalej od producenta, tym przedmiot tańszy",
+        "że wszystkie społeczeństwa używały noży tak samo",
+        "że dyfuzja zawsze przebiega bez żadnych zmian",
+        "że prestiż mają wyłącznie przedmioty lokalne"
+      ],
+      "explanation": "Dlatego trzeba badać kontekst każdego obiektu: ten sam typ przedmiotu może nieść zupełnie inne przesłanie w różnych społeczeństwach (np. italskie naczynia brązowe w południowych Niemczech).",
+      "sourceExcerpt": "„a type of knife or dagger may be in daily use … it may be traded to a neighbouring society where its rarity makes it an item of prestige; it may be traded even further, into societies where it is considered so exotic that it is only used in ritual and ceremonial circumstances.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-1-postawy-wobec-przeszlosci-attitudes-to-the-past-09",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "1-postawy-wobec-przeszlosci-attitudes-to-the-past",
+      "stems": [
+        "Dlaczego koło garncarskie dotarło do części Europy bardzo późno?"
+      ],
+      "correct": [
+        "bo brakowało elit i instytucji utrzymujących specjalistów"
+      ],
+      "distractors": [
+        "bo koło garncarskie było zakazane przez wodzów",
+        "bo w tych regionach w ogóle nie było gliny",
+        "bo wynaleziono je dopiero w okresie rzymskim",
+        "bo Grecy starannie ukrywali tę technikę",
+        "bo ceramika lepiona ręcznie była trwalsza",
+        "bo w Europie Środkowej nie używano naczyń"
+      ],
+      "explanation": "Przyjęcie zaawansowanej technologii hamował niski poziom rozwoju gospodarczego i brak elitarnej klienteli; koło przeszło z Grecji do Italii, do Heuneburga i Mont Lassois, a do Brytanii dopiero ok. przełomu II/I w. p.n.e.",
+      "sourceExcerpt": "„the adoption of a more advanced technology was hindered by the low level of economic development in various societies, which did not have the institutions which could support specialised industries. It is also connected with the organisation of society, especially the presence of an elite clientele”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-1-postawy-wobec-przeszlosci-attitudes-to-the-past-10",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "1-postawy-wobec-przeszlosci-attitudes-to-the-past",
+      "stems": [
+        "Proces „orientalizacji” w sztuce śródziemnomorskiej i środkowoeuropejskiej polegał na:"
+      ],
+      "correct": [
+        "na przejmowaniu bliskowschodnich motywów: lotosu, sfinksa, gryfa"
+      ],
+      "distractors": [
+        "na zastępowaniu sztuki figuralnej geometryczną",
+        "na przejmowaniu wzorów celtyckich przez Greków",
+        "na porzuceniu wyrobów z brązu na rzecz żelaza",
+        "na budowaniu miast na wzór asyryjskich stolic",
+        "na wprowadzeniu alfabetu do Europy Środkowej",
+        "na naśladowaniu architektury egipskich świątyń"
+      ],
+      "explanation": "Lotos, palmeta i stwory mieszane (sfinks, gryf, chimera) wędrowały szlakami handlu z Bliskiego Wschodu razem z techniką kutego brązu; w Grecji trafiały też do mitów uzasadniających pozycję rodów.",
+      "sourceExcerpt": "„It is characterised by the adoption in local art forms of floral motifs, such as the lotus bud and palmette, and animal motifs whose origin can be seen in the Near East … the sphinx, the winged horse, centaurs, fawns, chimaeras and gryphons.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-1-postawy-wobec-przeszlosci-attitudes-to-the-past-11",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "1-postawy-wobec-przeszlosci-attitudes-to-the-past",
+      "stems": [
+        "Który rodzaj handlu najłatwiej wykryć archeologicznie i dlaczego?"
+      ],
+      "correct": [
+        "dalekosiężny – bo egzotyczne importy łatwo rozpoznać"
+      ],
+      "distractors": [
+        "lokalny – bo zostawia najwięcej śladów",
+        "międzyregionalny – bo przedmioty są identyczne z lokalnymi",
+        "barter – bo był najczęstszy",
+        "redystrybucyjny – bo zawsze dotyczył monet",
+        "lokalny – bo opisują go źródła pisane",
+        "międzyregionalny – bo dotyczy wyłącznie wina"
+      ],
+      "explanation": "Handel międzyregionalny bywa niewidoczny, bo przedmioty przypominają lokalne (czasem zdradza je tylko skład gliny); handel lokalny jest najsłabiej zbadany.",
+      "sourceExcerpt": "„It is the longdistance trade that is easiest to detect in the archaeological record because foreign and exotic goods are readily identified from more local objects.”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-1-postawy-wobec-przeszlosci-attitudes-to-the-past-12",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "1-postawy-wobec-przeszlosci-attitudes-to-the-past",
+      "stems": [
+        "Czym był „port handlowy” (port of trade), np. Tyr i Sydon wobec Asyrii?"
+      ],
+      "correct": [
+        "ośrodkiem, przez który kierowano cały handel z obcymi"
+      ],
+      "distractors": [
+        "kolonią założoną przez kupców na obcym terytorium",
+        "portem wojennym floty imperium asyryjskiego",
+        "miastem, w którym zakazano handlu z obcymi",
+        "osadą rybacką bez znaczenia handlowego",
+        "siedzibą arystokracji ziemskiej i jej dworu",
+        "rynkiem lokalnym dla okolicznych rolników"
+      ],
+      "explanation": "Potężni sąsiedzi woleli zostawić takie ośrodki niezależne i kanalizować przez nie handel zagraniczny; port handlowy mógł też leżeć w głębi lądu, na granicy dwóch państw.",
+      "sourceExcerpt": "„neighbouring powers such as Assyria were willing to leave them independent, so that all foreign trade could be channelled through them—the so-called ‘ports of trade’.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-1-postawy-wobec-przeszlosci-attitudes-to-the-past-13",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "1-postawy-wobec-przeszlosci-attitudes-to-the-past",
+      "stems": [
+        "Jak w Rzymie ograniczano polityczną siłę kupców?"
+      ],
+      "correct": [
+        "senatorom zakazano handlu, a ekwici nie wchodzili do senatu"
+      ],
+      "distractors": [
+        "handel prowadzili wyłącznie niewolnicy publiczni",
+        "kupców wygnano poza granice republiki",
+        "senatorowie mieli ustawowy monopol na handel",
+        "kupcy musieli przyjąć obce obywatelstwo",
+        "zakazano używania monet w handlu",
+        "handel kontrolowali wyłącznie kapłani"
+      ],
+      "explanation": "W społeczeństwach, gdzie władza wynika z ziemi, bogacący się kupcy są zagrożeniem; Rzym oddzielił stan ziemiański (senatorski) od kupieckiego (ekwici).",
+      "sourceExcerpt": "„in Rome for instance, the senatorial class—the traditional landowners—were forbidden to engage in trade, whereas the merchant class—the Equestrian order—were not eligible under the constitution of the Republic for election to the senate.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-1-postawy-wobec-przeszlosci-attitudes-to-the-past-14",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "1-postawy-wobec-przeszlosci-attitudes-to-the-past",
+      "stems": [
+        "Handel „z rąk do rąk” (down-the-line) polega na tym, że:"
+      ],
+      "correct": [
+        "dobra wędrują od wspólnoty do wspólnoty na zasadzie wzajemności"
+      ],
+      "distractors": [
+        "wyspecjalizowani kupcy wiozą towary prosto do odbiorcy",
+        "państwo przydziela towary swoim obywatelom",
+        "towary sprzedaje się na rynku za monety",
+        "kupcy płacą cła w wyznaczonych portach handlowych",
+        "towary przewozi wyłącznie arystokracja",
+        "wymiana odbywa się wyłącznie w świątyniach"
+      ],
+      "explanation": "Bez wyspecjalizowanych kupców przedmioty mogły przewędrować daleko przez kolejne społeczności; tak prawdopodobnie krążyły brązowe naczynia w późnej epoce brązu.",
+      "sourceExcerpt": "„‘down-the-line’ trade whereby goods pass from community to community on a reciprocal basis along kinship channels, or through trading partnerships.”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-1-postawy-wobec-przeszlosci-attitudes-to-the-past-15",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "1-postawy-wobec-przeszlosci-attitudes-to-the-past",
+      "stems": [
+        "Dlaczego Europa Umiarkowana w zasadzie nie potrzebowała handlu dalekosiężnego?"
+      ],
+      "correct": [
+        "bo była samowystarczalna, a z daleka brała głównie luksusy"
+      ],
+      "distractors": [
+        "bo nie znała żadnych metali ani rud",
+        "bo handel był tam surowo zakazany",
+        "bo wszystkie surowce przywoziła z Egiptu",
+        "bo nie było tam dróg ani spławnych rzek",
+        "bo produkowała tylko na potrzeby rodzin",
+        "bo luksusy wytwarzała w całości sama"
+      ],
+      "explanation": "Inaczej niż miasta jak Ateny czy Rzym, uzależnione od handlu nawet żywnością, Europa Umiarkowana zdobywała podstawowe dobra regionalnie; główny bodziec do handlu dalekosiężnego szedł z Morza Śródziemnego.",
+      "sourceExcerpt": "„For Temperate Europe, at least, long-distance trade was generally not necessary, except to acquire luxury goods like wine and silk. Otherwise these areas were largely self-sufficient through inter-regional trade.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-1-postawy-wobec-przeszlosci-attitudes-to-the-past-16",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "1-postawy-wobec-przeszlosci-attitudes-to-the-past",
+      "stems": [
+        "„Redystrybucja” w ujęciu Polanyiego i Sahlinsa to wymiana, w której:"
+      ],
+      "correct": [
+        "dobra spływają do centrum (np. wodza), które je rozdziela"
+      ],
+      "distractors": [
+        "dwie osoby wymieniają się równoważnymi darami",
+        "obcy ludzie wymieniają towary bez innych więzi",
+        "ceny ustala anonimowy rynek z monetą",
+        "każdy produkuje wszystko sam na własne potrzeby",
+        "monety służą do codziennych drobnych zakupów",
+        "towary przechodzą od wspólnoty do wspólnoty"
+      ],
+      "explanation": "Wzajemność to wymiana darów między ludźmi połączonymi więzami; redystrybucja ma centrum (big man, wódz), barter zakłada brak innych relacji, a rynek – wymianę bezosobową, zwykle za pieniądz.",
+      "sourceExcerpt": "„Secondly there is ‘redistribution’ whereby an individual or institution acts as the focus of the exchange … the so-called ‘Big Man’ or, if it is a status inherited by birth, the ‘Chieftain’”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-1-postawy-wobec-przeszlosci-attitudes-to-the-past-17",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "1-postawy-wobec-przeszlosci-attitudes-to-the-past",
+      "stems": [
+        "Dlaczego najwcześniejsze monety raczej nie służyły ułatwianiu wymiany?"
+      ],
+      "correct": [
+        "bo miały bardzo wysokie nominały – np. na trybut czy wiano"
+      ],
+      "distractors": [
+        "bo bito je z żelaza, które szybko rdzewiało",
+        "bo używano ich wyłącznie w obrzędach świątynnych",
+        "bo były zbyt małe, by je rozpoznać",
+        "bo nikt jeszcze nie umiał ich liczyć",
+        "bo zakazano ich używania na rynkach",
+        "bo bito je wyłącznie w samym Rzymie"
+      ],
+      "explanation": "Pierwsze monety z Azji Mniejszej były wysokiej wartości; tak było też tam, dokąd potem docierało mennictwo. Drobne monety pojawiły się późno, a ich użycie w wymianie było wtórne.",
+      "sourceExcerpt": "„The earliest coins we possess from Asia Minor are all of high values, of gold and later of silver, which could only have been used in a limited set of circumstances, for the payment, for instance, of tribute or bride wealth”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-1-postawy-wobec-przeszlosci-attitudes-to-the-past-18",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "1-postawy-wobec-przeszlosci-attitudes-to-the-past",
+      "stems": [
+        "Czym według klasyfikacji antropologicznej wodzostwo różni się od plemienia?"
+      ],
+      "correct": [
+        "wodzostwo ma dziedziczny status i hierarchię rodów"
+      ],
+      "distractors": [
+        "plemię ma urzędy wybieralne, wodzostwo nie",
+        "wodzostwo opiera się na łowiectwie i zbieractwie",
+        "plemię to wieloetniczne państwo z urzędami",
+        "wodzostwo nie ma żadnej hierarchii społecznej",
+        "plemię ma króla, a wodzostwo radę starszych",
+        "nie ma między nimi żadnej istotnej różnicy"
+      ],
+      "explanation": "Plemię (Service) jest egalitarne, oparte na rodach powiązanych np. grupami wiekowymi; wodzostwo to piramida rodów z dziedzicznym statusem. Dalej: złożone wodzostwo, państwo archaiczne, imperium.",
+      "sourceExcerpt": "„the tribe is an egalitarian organisation based upon lineages … The third level is the chiefdom which is organised in a social hierarchy or pyramid structure based on lineages. Social status is inherited, and power based upon authority.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-1-postawy-wobec-przeszlosci-attitudes-to-the-past-19",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "1-postawy-wobec-przeszlosci-attitudes-to-the-past",
+      "stems": [
+        "Kiedy według Collisa właściwie mówić o „imperium”?"
+      ],
+      "correct": [
+        "gdy państwo jednoczy wiele różnych ludów, jak Macedonia"
+      ],
+      "distractors": [
+        "gdy jedno państwo pobiera trybut od członków ligi",
+        "gdy władca nosi tytuł basileus",
+        "gdy państwo ma więcej niż jedno miasto",
+        "gdy władza przechodzi dziedzicznie w rodzie",
+        "gdy państwo prowadzi rozległy handel morski",
+        "gdy istnieją urzędnicy wybierani przez lud"
+      ],
+      "explanation": "Ateny pobierające trybut od Związku Delijskiego można nazwać imperium tylko w luźnym sensie; właściwie to państwo jednoczące wiele ludów (Macedonia, Rzym).",
+      "sourceExcerpt": "„Properly, however, this term should be used for a state organisation which unites a number of different territorally based ethnic and cultural groups, as did the empires of Macedonia and Rome.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-1-postawy-wobec-przeszlosci-attitudes-to-the-past-20",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "1-postawy-wobec-przeszlosci-attitudes-to-the-past",
+      "stems": [
+        "Grób z wieloma naczyniami: bogaty zmarły czy wielu krewnych, z których każdy dał naczynie? Na jaki problem wskazuje to pytanie?"
+      ],
+      "correct": [
+        "że trudno ustalić, który z wielu statusów symbolizują dary"
+      ],
+      "distractors": [
+        "że groby nie mówią nic o społeczeństwie",
+        "że naczynia składano tylko w grobach dzieci",
+        "że ilość darów zawsze odpowiada bogactwu",
+        "że brak darów grobowych zawsze oznacza biedę",
+        "że naczynia były wyłącznie importami",
+        "że groby datuje się po liczbie naczyń"
+      ],
+      "explanation": "Każdy człowiek ma wiele statusów (wiek, płeć, stan cywilny, pozycja wojskowa); dary mogą symbolizować różne z nich – a brak darów nie musi oznaczać ubóstwa, bo liczy się też ideologia.",
+      "sourceExcerpt": "„the problem is that each individual may have many statuses, and which is being symbolised? Is a grave with many pots a person who was himself wealthy, or one who had many relatives each of whom gave a pot?”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-1-postawy-wobec-przeszlosci-attitudes-to-the-past-21",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "1-postawy-wobec-przeszlosci-attitudes-to-the-past",
+      "stems": [
+        "Jak Collis interpretuje bardzo bogate pochówki, w których celowo „niszczy się” wiele cennych przedmiotów?"
+      ],
+      "correct": [
+        "jako demonstrację spadkobierców: potlacz i ryt przejścia"
+      ],
+      "distractors": [
+        "jako dowód, że zmarły był bogatym kupcem",
+        "jako ślad późniejszej grabieży grobów",
+        "jako przypadkowe zakopanie rodowego skarbu",
+        "jako ofiarę dla bóstw opiekujących się rolą",
+        "jako dowód ubóstwa reszty społeczności",
+        "jako znak, że społeczeństwo było egalitarne"
+      ],
+      "explanation": "Ostentacyjne niszczenie bogactwa robią zapewne ci, którzy chcą przejąć status zmarłego, zwłaszcza gdy dziedziczenie nie jest pewne; bogate dary przy dzieciach sugerują status dziedziczony.",
+      "sourceExcerpt": "„Large numbers of wealthy gravegoods represent a deliberate, ostentatious destruction of wealth, presumably by those wishing to inherit the dead man’s status, a combination of ‘potlatch’ and ‘rite of passage’”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-1-postawy-wobec-przeszlosci-attitudes-to-the-past-22",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "1-postawy-wobec-przeszlosci-attitudes-to-the-past",
+      "stems": [
+        "Na czym mogła opierać się władza elit w I tysiącleciu p.n.e. według Collisa?"
+      ],
+      "correct": [
+        "na ziemi, handlu, surowcach lub podboju – zwykle łącznie"
+      ],
+      "distractors": [
+        "wyłącznie na boskim pochodzeniu rodu",
+        "wyłącznie na posiadaniu wielu niewolników",
+        "wyłącznie na wyborze przez zgromadzenie ludu",
+        "wyłącznie na znajomości pisma i rachunków",
+        "wyłącznie na kontroli świątyń i wyroczni",
+        "wyłącznie na handlu dalekosiężnym z Grecją"
+      ],
+      "explanation": "W Grecji i Rzymie podstawą była ziemia; wodzowie halsztaccy mogli zawdzięczać pozycję monopolowi handlu, elity La Tène A – kontroli surowców; czwartą możliwością jest podbój.",
+      "sourceExcerpt": "„In Greek and Roman society the basis of power was land … The Hallstatt chieftains, on the other hand, may well have gained ascendancy by monopoly control of trade, for those of La Tène A production of raw materials may be the key, and military conquest is a fourth possibility”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-1-postawy-wobec-przeszlosci-attitudes-to-the-past-23",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "1-postawy-wobec-przeszlosci-attitudes-to-the-past",
+      "stems": [
+        "Dlaczego grodziska nie należy automatycznie uznawać za „ośrodek centralny”?"
+      ],
+      "correct": [
+        "bo obrona nie oznacza, że był tam handel czy elita"
+      ],
+      "distractors": [
+        "bo grodziska nigdy nie były zamieszkane",
+        "bo powstały dopiero w okresie rzymskim",
+        "bo służyły wyłącznie jako miejsca pochówku",
+        "bo nie miały żadnych umocnień ani wałów",
+        "bo leżały zawsze z dala od dróg i rzek",
+        "bo były zbyt małe, by kogokolwiek pomieścić"
+      ],
+      "explanation": "Grodzisko to zbiorowa odpowiedź na potrzebę obrony; pojęcie „ośrodka centralnego” stosowane zbyt wcześnie prowadzi do fałszywych wniosków o poziomie organizacji społecznej.",
+      "sourceExcerpt": "„A hillfort, for instance, represents a group response to the need for defence, it may even have had a permanent population within it, but it does not necessarily mean that industry or trade were centred in it, or that the elite members of society were resident within it.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-1-postawy-wobec-przeszlosci-attitudes-to-the-past-24",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "1-postawy-wobec-przeszlosci-attitudes-to-the-past",
+      "stems": [
+        "Jaki układ osadnictwa jest typowy dla złożonego wodzostwa, np. Heuneburga w okresie Hallstatt D?"
+      ],
+      "correct": [
+        "siedziby wodzów skupione blisko siedziby wodza naczelnego"
+      ],
+      "distractors": [
+        "równomierne rozproszenie osad na całym terytorium",
+        "sieć rynków lokalnych w równych odstępach",
+        "łańcuch portów handlowych wzdłuż wybrzeża",
+        "jedno wielkie miasto bez żadnych osad wokół",
+        "osady rozmieszczone wzdłuż rzymskich dróg",
+        "brak jakichkolwiek ośrodków władzy"
+      ],
+      "explanation": "Władza oparta na pozycji w rodzie opiera się na trybucie; najtaniej, gdy wodzowie mieszkają blisko wodza naczelnego. To przeciwieństwo układu przy konkurencyjnym rynku.",
+      "sourceExcerpt": "„In this situation transport costs are kept to a minimum if the chiefs’ residences are close to that of the paramount chief … The settlements of Hallstatt D such as the Heuneburg represent the classic European example of this phenomenon”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-1-postawy-wobec-przeszlosci-attitudes-to-the-past-25",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "1-postawy-wobec-przeszlosci-attitudes-to-the-past",
+      "stems": [
+        "Oppida Europy Umiarkowanej (np. Manching) to klasyczny przykład:"
+      ],
+      "correct": [
+        "„słonecznego” systemu: wielkich ośrodków z monopolem"
+      ],
+      "distractors": [
+        "systemu dendrytycznego podległego kolonii",
+        "konkurencyjnej sieci małych rynków lokalnych",
+        "portów handlowych zależnych od imperium",
+        "osad wodzowskich skupionych wokół grodu",
+        "obozów wojskowych armii rzymskiej",
+        "sanktuariów dających poczucie jedności"
+      ],
+      "explanation": "Ośrodki „słoneczne” są bardzo duże i mają monopol na rynek, handel i produkcję; Manching miał gęsto zabudowany obszar dwa razy większy niż rzymski Londyn. Systemy konkurencyjne to w Europie Umiarkowanej zwykle wprowadzenie rzymskie.",
+      "sourceExcerpt": "„The second group are the solar central places, usually major administrative centres, which possess a monopoly for their surrounding area … the classic examples in Iron Age Europe are the oppida of central and western Temperate Europe”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-1-postawy-wobec-przeszlosci-attitudes-to-the-past-26",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "1-postawy-wobec-przeszlosci-attitudes-to-the-past",
+      "stems": [
+        "System dendrytyczny miejsc centralnych to:"
+      ],
+      "correct": [
+        "sieć węzłów eksploatująca peryferie, sterowana z zewnątrz"
+      ],
+      "distractors": [
+        "sieć równorzędnych, konkurujących rynków lokalnych",
+        "pojedynczy ośrodek z monopolem na całą okolicę",
+        "układ osad wodzowskich wokół grodu wodza",
+        "system dróg łączących stolice sąsiednich państw",
+        "sieć sanktuariów dających jedność etniczną",
+        "osady rozproszone bez żadnej hierarchii"
+      ],
+      "explanation": "Port pierwszego rzędu łączy się z ośrodkami drugiego i trzeciego rzędu, a surowce płyną do „rdzenia”; w Grecji tak działały kolonie południowej Italii i Sycylii, łagodniej – Marsylia ze swym zapleczem.",
+      "sourceExcerpt": "„The dendritic system is a term properly developed for exploitation of a peripheral area by means of a linked system of nodal points. The primary town is usually a port, linked to one or more secondary centres … The system is controlled from outside”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-1-postawy-wobec-przeszlosci-attitudes-to-the-past-27",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "1-postawy-wobec-przeszlosci-attitudes-to-the-past",
+      "stems": [
+        "Czego Collis oczekuje od „prawdziwego” ośrodka miejskiego?"
+      ],
+      "correct": [
+        "zróżnicowania grup społecznych, zajęć, a czasem etniczności"
+      ],
+      "distractors": [
+        "dużej liczby mieszkańców z jednego stanu",
+        "wyłącznie funkcji obronnej i schronienia",
+        "obecności świątyni i niczego więcej",
+        "jednej wyspecjalizowanej gałęzi rzemiosła",
+        "położenia nad morzem z dobrym portem",
+        "braku jakichkolwiek podziałów społecznych"
+      ],
+      "explanation": "Miasto to od patrycjusza po plebejusza, handel, rzemiosło, religia i kultura, ewentualnie kwatery obcych kupców i cechy skupiające rzemiosła w dzielnicach (Ateny, Manching).",
+      "sourceExcerpt": "„The basic characteristic we must expect of true urban sites should be variability: a wide range of different social groups present … a wide range of activities—trade, industry, religion, and ‘culture’ … and possibly also ethnic variability”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-1-postawy-wobec-przeszlosci-attitudes-to-the-past-28",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "1-postawy-wobec-przeszlosci-attitudes-to-the-past",
+      "stems": [
+        "Na czym opiera się datowanie bezwzględne sekwencji środkowoeuropejskiej epoki żelaza?"
+      ],
+      "correct": [
+        "na datowaniu krzyżowym importów i eksportów"
+      ],
+      "distractors": [
+        "wyłącznie na datowaniu radiowęglowym",
+        "na zapiskach celtyckich kronikarzy",
+        "na liczeniu rocznych warstw osadów w jeziorach",
+        "na monetach bitych już od VIII w. p.n.e.",
+        "na relacjach Hezjoda o epokach ludzkości",
+        "na analizie DNA szczątków z grobów"
+      ],
+      "explanation": "Sekwencję względną daje typologia, zespoły grobowe i stratygrafia; daty bezwzględne – importy z datowanego świata greckiego i etruskiego. Dokładne daty do dekady daje dopiero terra sigillata i monety z końca I w. p.n.e.",
+      "sourceExcerpt": "„These are then given absolute dates by cross-dating either by the occurrence of imports from dated sequences elsewhere, or by exports occurring on historically dated sites, or preferably both.”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-1-postawy-wobec-przeszlosci-attitudes-to-the-past-29",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "1-postawy-wobec-przeszlosci-attitudes-to-the-past",
+      "stems": [
+        "Nazwy „Hallstatt” i „La Tène” w chronologii Reineckego pochodzą od:"
+      ],
+      "correct": [
+        "od stanowisk alpejskich, skąd pochodziły typowe zabytki"
+      ],
+      "distractors": [
+        "od imion celtyckich wodzów z kronik",
+        "od nazw plemion opisanych przez Rzymian",
+        "od nazw dawnych rzymskich prowincji",
+        "od nazwisk XIX-wiecznych archeologów",
+        "od nazw rzek płynących przez Galię",
+        "od greckich określeń ludów północy"
+      ],
+      "explanation": "Hildebrand rozpoznał różnice stylistyczne broni i ozdób ze stanowisk Hallstatt i La Tène; Reinecke objął nazwą Hallstatt także kulturę pól popielnicowych, a fazy C i D to już epoka żelaza.",
+      "sourceExcerpt": "„He used the nomenclature of the Scandinavian scholar Hildebrand, who identified the stylistic differences in the weapons and ornaments from the Alpine sites of Hallstatt and La Tène.”",
+      "difficulty": 2,
+      "status": "ok"
+    }
+  ]
+}

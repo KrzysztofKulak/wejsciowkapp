@@ -1,0 +1,561 @@
+{
+  "bookId": "collis-european-iron-age",
+  "bookTitle": "The European Iron Age (J. Collis)",
+  "chapterId": "6-ozywienie-gospodarcze-the-economic-revival",
+  "chapterTitle": "6. Ożywienie gospodarcze (The Economic Revival)",
+  "sourceHash": "c0f2147e92bacb035bee6007d838bf9b18e4e84e",
+  "questions": [
+    {
+      "id": "collis-european-iron-age-6-ozywienie-gospodarcze-the-economic-revival-01",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "6-ozywienie-gospodarcze-the-economic-revival",
+      "stems": [
+        "Co oznaczał najazd Cymbrów i Teutonów na północną Italię pod koniec II w. p.n.e.?"
+      ],
+      "correct": [
+        "nową migrację z północy, niezwiązaną z najazdami Galów"
+      ],
+      "distractors": [
+        "kontynuację najazdu Galów na Rzym z 390 r. p.n.e.",
+        "pierwszą wyprawę Rzymu w głąb Germanii",
+        "najazd koczowniczych Scytów ze stepów",
+        "wyprawę Kartaginy przez Alpy na Italię",
+        "bunt plemion galijskich w Prowincji",
+        "kolonizację grecką doliny Padu"
+      ],
+      "explanation": "Najazd doprowadził do reformy armii rzymskiej przez Mariusza; ta faza migracji uderzyła w Europę Środkową sto lat później.",
+      "sourceExcerpt": "„But this invasion was unconnected with the earlier Gallic invasions. It emanated from the north European Plain, and rather marked a new phase of migration that was mainly to affect central Europe a century later.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-6-ozywienie-gospodarcze-the-economic-revival-02",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "6-ozywienie-gospodarcze-the-economic-revival",
+      "stems": [
+        "Jakie amfory na wino typowe są dla eksportu italskiego do Europy Zachodniej w II–I w. p.n.e.?"
+      ],
+      "correct": [
+        "amfory Dressel I z zachodniego wybrzeża Italii"
+      ],
+      "distractors": [
+        "amfory z wysp Rodos i Kos",
+        "amfory z Marsylii z mikowej gliny",
+        "amfory fenickie wytwarzane w Kartaginie",
+        "amfory attyckie zdobione czarnofigurowo",
+        "drewniane beczki z galijskich warsztatów",
+        "amfory egipskie wysyłane z Naukratis"
+      ],
+      "explanation": "Dressel I wyparły amfory wschodnie (Kos, Rodos); Ia (ok. 150–50 r. p.n.e.) → Ib (druga połowa I w.). Stemple, np. Sestiusów z Cosy.",
+      "sourceExcerpt": "„During the second century, wine amphorae produced in this area, the Dressel Ia form, gradually replaced those from the east Mediterranean from Cos and Rhodes. It was presumably Campanian and Tuscan wine … exported through ports such as Pompeii and Cosa.”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-6-ozywienie-gospodarcze-the-economic-revival-03",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "6-ozywienie-gospodarcze-the-economic-revival",
+      "stems": [
+        "Co zastąpiło czarno glazurowaną ceramikę kampańską około 20 r. p.n.e.?"
+      ],
+      "correct": [
+        "czerwono glazurowana sigillata z Arretium"
+      ],
+      "distractors": [
+        "czerwonofigurowa ceramika z Aten",
+        "malowana ceramika z oppidów Galii",
+        "grafitowe garnki kuchenne z Passau",
+        "naczynia szklane sprowadzane z Egiptu",
+        "ceramika geometryczna z Koryntu",
+        "etruskie naczynia z brązu"
+      ],
+      "explanation": "Ceramikę kampańską masowo toczono i stemplowano, ale raczej na poziomie rzemieślniczym; produkcja w Arretium oznaczała nowy poziom przedsiębiorczości.",
+      "sourceExcerpt": "„continued until about 20 BC, when the market was taken over by the red-gloss wares of Arrezzo in Etruria. These latter show a new level of enterprise with factories organised along capitalist lines”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-6-ozywienie-gospodarcze-the-economic-revival-04",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "6-ozywienie-gospodarcze-the-economic-revival",
+      "stems": [
+        "Dlaczego Collis uważa, że Italia była pod względem monetarnym zacofana?"
+      ],
+      "correct": [
+        "bo długo bito tylko srebro i złoto, co hamowało rynek"
+      ],
+      "distractors": [
+        "bo Rzym w ogóle nie znał monety do cesarstwa",
+        "bo w Italii bito wyłącznie monety brązowe",
+        "bo monety italskie były masowo fałszowane",
+        "bo Galowie zabronili handlu za monetę",
+        "bo Etruskowie bili monety z żelaza",
+        "bo monety italskie miały wyłącznie napisy greckie"
+      ],
+      "explanation": "Rzym zaczął bić drobny brąz dopiero za Augusta (ok. 30 r. p.n.e.), a główne mennice były w Nîmes i Lyonie; Galia biła monety brązowe co najmniej pokolenie wcześniej.",
+      "sourceExcerpt": "„for as long as only silver or gold was struck, the growth of market exchange must have been inhibited. Rome did not start low-value bronze production until the principate of Augustus in about 30 BC”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-6-ozywienie-gospodarcze-the-economic-revival-05",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "6-ozywienie-gospodarcze-the-economic-revival",
+      "stems": [
+        "Jakie monety były wzorem dla najwcześniejszych monet celtyckich?"
+      ],
+      "correct": [
+        "monety Filipa II Macedońskiego"
+      ],
+      "distractors": [
+        "denary republiki rzymskiej",
+        "złote dareiki królów perskich",
+        "srebrne monety Kartaginy",
+        "monety egipskich Ptolemeuszy",
+        "szekle bite w fenickim Tyrze",
+        "monety miast etruskich"
+      ],
+      "explanation": "Na zachodzie naśladowano złoty stater z głową Apollina i dwukonnym rydwanem, na wschodzie srebrną tetradrachmę; z czasem wizerunki się stylizowały. Wzorami były też monety Rhode i Marsylii.",
+      "sourceExcerpt": "„All the early coins were based upon Greek types, starting with Philip I of Macedonia (359–336 BC). In central Europe it was his silver tetradrachm which was chosen, in western Europe the gold stater with head of Apollo and two-horse chariot”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-6-ozywienie-gospodarcze-the-economic-revival-06",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "6-ozywienie-gospodarcze-the-economic-revival",
+      "stems": [
+        "Co świadczy o silnych wpływach greckich na Galię przed podbojem rzymskim?"
+      ],
+      "correct": [
+        "greckie litery w dokumentach Helwetów i na monetach"
+      ],
+      "distractors": [
+        "łacińskie inskrypcje na grobach galijskich",
+        "rzymskie monety powszechne w całej Galii",
+        "galijskie świątynie budowane w stylu doryckim",
+        "greckie kolonie zakładane nad Renem",
+        "greccy królowie rządzący Arwernami",
+        "grecki teatr wzniesiony w Bibrakte"
+      ],
+      "explanation": "Kulturowo prowadził wciąż świat grecki (Marsylia jako ośrodek edukacji); monety rzymskie przed podbojem są prawie nieznane na północ od Alp.",
+      "sourceExcerpt": "„Caesar remarks that documents captured from the Helvetii were written in Greek characters, and until the conquest of Gaul all Celtic coins were inscribed in Greek, but changed to Latin script around 50 BC.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-6-ozywienie-gospodarcze-the-economic-revival-07",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "6-ozywienie-gospodarcze-the-economic-revival",
+      "stems": [
+        "Jaką rolę pełniły najwcześniejsze monety celtyckie (złote) w gospodarce?"
+      ],
+      "correct": [
+        "niewielką – służyły w wąskiej wymianie prestiżowej"
+      ],
+      "distractors": [
+        "były podstawą codziennego handlu na rynkach",
+        "służyły do płacenia podatków na rzecz Rzymu",
+        "zastąpiły całkowicie dawną wymianę darów",
+        "używano ich tylko w handlu z Grekami",
+        "służyły wyłącznie jako ozdoby grobowe",
+        "stały się walutą całego Imperium"
+      ],
+      "explanation": "Monety macedońskie i ich pierwsze naśladownictwa to luźne znaleziska wysokiej wartości; mechanizm przejęcia (handel z rąk do rąk, najemnicy) jest niejasny.",
+      "sourceExcerpt": "„This early coinage probably had little effect on the economy. Along with iron ‘currency bars’, it took its place as another form of standardised product, for use in only a limited sphere of prestige exchange.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-6-ozywienie-gospodarcze-the-economic-revival-08",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "6-ozywienie-gospodarcze-the-economic-revival",
+      "stems": [
+        "Czym były „wsie przemysłowe” II w. p.n.e., takie jak Aulnat czy Mšecké Žehrovice?"
+      ],
+      "correct": [
+        "osadami o wielu rzemiosłach, poprzednikami oppidów"
+      ],
+      "distractors": [
+        "obozami rzymskich legionów w Galii",
+        "osadami wyłącznie rolniczymi bez rzemiosła",
+        "koloniami greckimi założonymi w Galii",
+        "sanktuariami, w których nikt nie mieszkał",
+        "kopalniami soli kamiennej w Alpach",
+        "portami rybackimi nad Atlantykiem"
+      ],
+      "explanation": "Aulnat (Arwernowie) obrabiało złoto, srebro, brąz, koral, szkło i biło monety; Mšecké Žehrovice wytapiało żelazo i wyrabiało bransolety z sapropelitu.",
+      "sourceExcerpt": "„The majority of sites of the early second century in central and western Europe were small farming villages or hamlets. A few sites such as Aulnat in France and Mšecké Zehrovice in Bohemia seem to be somewhat more important, but even these can only be described as ‘industrial villages’.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-6-ozywienie-gospodarcze-the-economic-revival-09",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "6-ozywienie-gospodarcze-the-economic-revival",
+      "stems": [
+        "Czym były Viereckschanzen (czworokątne obwałowania) późnego La Tène?"
+      ],
+      "correct": [
+        "miejscami kultu z głębokimi szybami"
+      ],
+      "distractors": [
+        "obozami wojskowymi armii rzymskiej",
+        "zagrodami dla bydła i owiec",
+        "ufortyfikowanymi magazynami zboża",
+        "ogrodzonymi dworami wodzów",
+        "cmentarzami z grobami ciałopalnymi",
+        "warsztatami hutniczymi i kuźniami"
+      ],
+      "explanation": "Wykopaliska w Holzhausen i Tomerdingen ujawniły szyby ze słupami; w Bawarii są pospolite „jak kościoły parafialne”, Gosbecks w Colchester był głównym ośrodkiem kultu Trynowantów.",
+      "sourceExcerpt": "„Two in southern Germany have been extensively excavated, Holzhausen and Tomerdingen. They were both cult sites, enclosing deep shafts which sometimes contained standing posts.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-6-ozywienie-gospodarcze-the-economic-revival-10",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "6-ozywienie-gospodarcze-the-economic-revival",
+      "stems": [
+        "Co było szczególnego w położeniu Manching nad Dunajem?"
+      ],
+      "correct": [
+        "kontrolowało rzekę i wąski pas lądu – mogło być portem handlu"
+      ],
+      "distractors": [
+        "leżało na niedostępnym, stromym szczycie górskim",
+        "leżało tuż przy bogatych złożach złota",
+        "było od początku rzymską kolonią wojskową",
+        "było portem morskim nad Adriatykiem",
+        "leżało na granicy z greckimi koloniami",
+        "kontrolowało dostęp do kopalni soli"
+      ],
+      "explanation": "Osada rosła od zagrody (La Tène B) do miasta pod koniec La Tène C; mury (murus gallicus) zbudowano dopiero w La Tène D. To jedyne oppidum w położeniu nieobronnym.",
+      "sourceExcerpt": "„Not only could it control river traffic, and the crossing of the Paar … but the land route along the gravel terrace is restricted by marshy ground to the south to a narrow strip, 400 metres across, which the later town was to straddle.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-6-ozywienie-gospodarcze-the-economic-revival-11",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "6-ozywienie-gospodarcze-the-economic-revival",
+      "stems": [
+        "Co Posejdonios opowiada o Luerniosie, królu Arwernów (połowa II w. p.n.e.)?"
+      ],
+      "correct": [
+        "że rozrzucał złoto z rydwanu i wydał trzydniową ucztę"
+      ],
+      "distractors": [
+        "że zbudował pierwsze oppidum w całej Galii",
+        "że w młodości podbił i złupił Rzym",
+        "że wprowadził w Galii monetę rzymską",
+        "że był najwyższym kapłanem druidów",
+        "że zawarł sojusz wojskowy z Kartaginą",
+        "że prowadził handel z odległymi Indiami"
+      ],
+      "explanation": "Arwernowie mieli wpływy „od Renu po Atlantyk”; to razem z innymi danymi świadczy o rosnącym rozwarstwieniu i zalążkach państw.",
+      "sourceExcerpt": "„He mentions Luernios, who became king of the Arverni around the middle of the second century BC, by scattering gold and silver to his followers from his chariot, and providing a great three-day feast.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-6-ozywienie-gospodarcze-the-economic-revival-12",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "6-ozywienie-gospodarcze-the-economic-revival",
+      "stems": [
+        "Co Cezar opisuje w Bibrakte (Mont Beuvray), stolicy Eduów?"
+      ],
+      "correct": [
+        "archaiczne państwo z senatem i wybieralnym vergobretem"
+      ],
+      "distractors": [
+        "kolonię rzymską z amfiteatrem i forum",
+        "wioskę bez żadnej władzy centralnej",
+        "dziedziczne królestwo z rozbudowanym dworem",
+        "świątynię druidów, w której nikt nie mieszkał",
+        "obóz najemników germańskich",
+        "port handlowy zarządzany przez Greków"
+      ],
+      "explanation": "Bibrakte to obronne wzgórze o powierzchni 135 ha; Cezar wspomina posiedzenia senatu i wybory vergobreta.",
+      "sourceExcerpt": "„He spent the winter at one such site, Bibracte, capital of the Aedui, and he mentions meetings of the senate, and the election of the chief magistrate, the Vergobret.”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-6-ozywienie-gospodarcze-the-economic-revival-13",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "6-ozywienie-gospodarcze-the-economic-revival",
+      "stems": [
+        "Czym oppida różnią się sposobem powstania od miast Grecji i Toskanii?"
+      ],
+      "correct": [
+        "zostały celowo założone, a nie wyrosły stopniowo"
+      ],
+      "distractors": [
+        "powstały ze zrośnięcia się wiosek na płaskowyżu",
+        "zostały założone przez rzymskich kolonistów",
+        "wyrosły stopniowo wokół starych świątyń",
+        "powstały jako kolonie greckie w głębi lądu",
+        "wyrosły z obozów legionowych armii",
+        "powstały wokół kopalń srebra i złota"
+      ],
+      "explanation": "Wybierano zwykle miejsca obronne, a nie przy szlakach; ludność osad nizinnych przenosiła się do nich (Aulnat → Gergovia, Levroux na wzgórze).",
+      "sourceExcerpt": "„The oppida are thus sites which have been deliberately implanted, established as an act of deliberate policy, and not as a process of natural accretion as in Greece and Tuscany.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-6-ozywienie-gospodarcze-the-economic-revival-14",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "6-ozywienie-gospodarcze-the-economic-revival",
+      "stems": [
+        "Co decydowało zwykle o wyborze miejsca na oppidum?"
+      ],
+      "correct": [
+        "walory obronne – leżą na trudno dostępnych wzgórzach"
+      ],
+      "distractors": [
+        "bliskość najlepszych gleb uprawnych",
+        "bezpośredni dostęp do morza i portu",
+        "położenie przy bogatych złożach rud",
+        "bliskość granicy z rzymską Prowincją",
+        "obecność dawnych kurhanów przodków",
+        "obecność świętego gaju i źródła"
+      ],
+      "explanation": "Rzadko łączono obronność z dostępnością (wyspy na rzekach – Paryż, zakola – Besançon); takie miejsca przetrwały jako miasta do dziś.",
+      "sourceExcerpt": "„Mont Beuvray was clearly chosen for its defensive qualities rather than any other reason such as relationship to trade routes, raw resources or agricultural land. This is true of many oppida”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-6-ozywienie-gospodarcze-the-economic-revival-15",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "6-ozywienie-gospodarcze-the-economic-revival",
+      "stems": [
+        "Jak urządzone były oppida wewnątrz?"
+      ],
+      "correct": [
+        "warsztaty wzdłuż dróg, dwory elity na spokojnych obrzeżach"
+      ],
+      "distractors": [
+        "regularne insule z kamiennymi domami",
+        "jeden pałac i żadnych innych budynków",
+        "świątynie i forum w samym centrum",
+        "puste wnętrze, używane tylko jako schronienie",
+        "wyłącznie długie domy rolników z oborą",
+        "domy z suszonej cegły jak w Grecji"
+      ],
+      "explanation": "Budynki są drewniane i bardzo zróżnicowane; w dworach elity prowadzono produkcję (metal, monety), a w Manching wydzielone ulice mogły skupiać jedno rzemiosło (tkactwo).",
+      "sourceExcerpt": "„The overall pattern in principle resembles that of the classical cities, with small workshops densely packed along the major thoroughfares, and higher class residences in the more secluded fringes.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-6-ozywienie-gospodarcze-the-economic-revival-16",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "6-ozywienie-gospodarcze-the-economic-revival",
+      "stems": [
+        "Czym różniły się dwory elity w oppidach od ich klasycznych odpowiedników?"
+      ],
+      "correct": [
+        "na ich dziedzińcach prowadzono produkcję pod kontrolą elity"
+      ],
+      "distractors": [
+        "budowano je w całości z kamienia i marmuru",
+        "nie miały żadnych ogrodzeń ani palisad",
+        "służyły wyłącznie jako świątynie rodowe",
+        "stały w samym centrum, przy forum",
+        "zamieszkiwali je wyłącznie niewolnicy",
+        "w niczym nie różniły się od rzymskich"
+      ],
+      "explanation": "W Grecji i Rzymie elita gardziła rzemiosłem; w oppidach dwory z palisadą (np. Hrazany, Manching) były też miejscami produkcji.",
+      "sourceExcerpt": "„Unlike their classical counterparts, these courtyard households engaged in industrial activities such as bronze and iron working, or coin manufacture, as though some industrial production was under direct upper-class control.”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-6-ozywienie-gospodarcze-the-economic-revival-17",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "6-ozywienie-gospodarcze-the-economic-revival",
+      "stems": [
+        "Czym był murus gallicus?"
+      ],
+      "correct": [
+        "wałem z drewna spajanego żelaznymi gwoździami"
+      ],
+      "distractors": [
+        "murem z suszonej cegły z prostokątnymi bastionami",
+        "palisadą z zaostrzonych pali bez nasypu",
+        "wałem ziemnym usypanym bez użycia drewna",
+        "murem z ciosów marmurowych na zaprawie",
+        "głęboką fosą wypełnioną wodą z rzeki",
+        "wałem typu skrzyniowego jak w Hallstatcie"
+      ],
+      "explanation": "Cezar chwalił jego odporność na ogień i taran; murus gallicus ma zasięg zachodni, a w Europie Środkowej standardem był typ Kelheim (lico kamienne i nasyp ziemny).",
+      "sourceExcerpt": "„a more sophisticated form appeared in which the timber joints were nailed with large iron spikes up to 30–40cm long, and the rear wall revetted with an earthen bank (a). This is what Caesar termed the murus gallicus”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-6-ozywienie-gospodarcze-the-economic-revival-18",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "6-ozywienie-gospodarcze-the-economic-revival",
+      "stems": [
+        "Jak zmieniła się produkcja wraz z powstaniem oppidów?"
+      ],
+      "correct": [
+        "scentralizowała się i wzrosła; handlowano gotowymi wyrobami"
+      ],
+      "distractors": [
+        "upadła, wyparta przez importy rzymskie",
+        "przeniosła się z oppidów na wieś",
+        "ograniczyła się do wyrobów luksusowych",
+        "przeszła na wytwarzanie wyłącznie z brązu",
+        "stała się w pełni zmechanizowana",
+        "przejęli ją rzemieślnicy przybyli z Grecji"
+      ],
+      "explanation": "Mało innowacji, ale dużo przedmiotów codziennych (gwoździe, klamry); surowce sprowadzano z daleka (ruda z Kelheim, glina grafitowa z Passau); ponad 75% ceramiki toczono na szybkim kole.",
+      "sourceExcerpt": "„With the foundation of the oppida most production became centralised, and there was a great upsurge quantitatively, though few technological innovations can be detected … Trade was now in finished objects rather than raw iron.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-6-ozywienie-gospodarcze-the-economic-revival-19",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "6-ozywienie-gospodarcze-the-economic-revival",
+      "stems": [
+        "Z czego słynęło królestwo Noricum według źródeł łacińskich?"
+      ],
+      "correct": [
+        "z wysokiej jakości żelaza"
+      ],
+      "distractors": [
+        "z wina eksportowanego do Rzymu",
+        "z bałtyckiego bursztynu",
+        "z koni i lekkich rydwanów",
+        "z bogatych kopalń srebra",
+        "z produkcji amfor na wino",
+        "z ceramiki malowanej w pasy"
+      ],
+      "explanation": "Na Magdalensbergu (prawdopodobnie Noreia) italscy kupcy zapisywali na ścianach piwnic transakcje: kowadła, haki, naczynia żelazne; mieli monopol zapewne pod kontrolą króla.",
+      "sourceExcerpt": "„The kingdom of Noricum is mentioned on a number of occasions in Latin sources for the quality of its iron, Pliny stating that it was only rivalled by that of the Parthians and the Chinese.”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-6-ozywienie-gospodarcze-the-economic-revival-20",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "6-ozywienie-gospodarcze-the-economic-revival",
+      "stems": [
+        "Co według Posejdoniosa można było w środkowej Galii dostać za amforę wina?"
+      ],
+      "correct": [
+        "niewolnika – „sługę za napitek”"
+      ],
+      "distractors": [
+        "konia bojowego z uprzężą",
+        "złoty torkwes wodza",
+        "sztabę surowego żelaza",
+        "psa myśliwskiego z Brytanii",
+        "worek soli z Alp",
+        "miecz lateński w pochwie"
+      ],
+      "explanation": "Handel rzeką prowadzili kupcy italscy; źródła nie wspominają kupców galijskich. W drugą stronę szły niewolnicy, surowce, psy myśliwskie z Brytanii.",
+      "sourceExcerpt": "„Posidonius writes that in central France it was possible to acquire a slave for an amphora of wine—‘a servant for a drink’”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-6-ozywienie-gospodarcze-the-economic-revival-21",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "6-ozywienie-gospodarcze-the-economic-revival",
+      "stems": [
+        "Jak Eduowie czerpali korzyści z handlu przechodzącego przez ich terytorium?"
+      ],
+      "correct": [
+        "pobierali cła, a prawo do nich co roku licytowano"
+      ],
+      "distractors": [
+        "mieli monopol pod kontrolą króla, jak w Noricum",
+        "zakazali wszelkiego handlu z Rzymem",
+        "sami eksportowali wino do Italii",
+        "pobierali stały trybut od Rzymian",
+        "bili monety specjalnie dla kupców italskich",
+        "nie czerpali z handlu żadnych korzyści"
+      ],
+      "explanation": "Monopol był tu trudny, bo szlaki dało się obejść; Dumnoryks próbował zdobyć go, zastraszając licytację swoimi zbrojnymi.",
+      "sourceExcerpt": "„The Aedui in central France were content to extract tolls from the passing trade, and the right to collect them was auctioned each year, the proceeds going to the state.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-6-ozywienie-gospodarcze-the-economic-revival-22",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "6-ozywienie-gospodarcze-the-economic-revival",
+      "stems": [
+        "Jaką funkcję mogło pełnić Hengistbury Head w południowej Anglii?"
+      ],
+      "correct": [
+        "portu handlowego wymieniającego cynę na wino"
+      ],
+      "distractors": [
+        "stolicy królestwa Katuwelaunów",
+        "rzymskiej bazy legionowej na wybrzeżu",
+        "ośrodka produkcji ceramiki gallo-belgijskiej",
+        "sanktuarium plemiennego Trynowantów",
+        "kopalni cyny na półwyspie w Kornwalii",
+        "obozu Cezara podczas inwazji na Brytanię"
+      ],
+      "explanation": "Wpływ tego handlu sięgał gospodarstw: w Owslebury rosną jamy zbożowe, pojawia się wino, srebrne monety i okucia pasów.",
+      "sourceExcerpt": "„In southern England, Hengistbury Head near Christchurch may have acted as a ‘port of trade’, controlling the tin trade, and acquiring wine via the Loire or Garonne.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-6-ozywienie-gospodarcze-the-economic-revival-23",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "6-ozywienie-gospodarcze-the-economic-revival",
+      "stems": [
+        "Jak Collis ocenia związek między handlem a powstaniem oppidów na zachodzie i co mówi o urbanizmie?"
+      ],
+      "correct": [
+        "najpierw handel, potem oppida – urbanizm jako oznaka słabości"
+      ],
+      "distractors": [
+        "oppida powstały przed handlem jako ośrodki władzy",
+        "urbanizacja zawsze oznaczała siłę i cywilizację",
+        "oppida zakładali na zamówienie kupcy italscy",
+        "handel nie miał żadnego wpływu na oppida",
+        "oppida powstały z powodu ochłodzenia klimatu",
+        "pierwsze oppidum zbudowali potężni Arwernowie"
+      ],
+      "explanation": "Wojny między państwami galijskimi dawały łupy, trybut i niewolników do handlu; potężni Arwernowie zbudowali Gergowię jako jedni z ostatnich.",
+      "sourceExcerpt": "„In the west it is clearly the trade which comes first, and the oppida second. The Arverni, perhaps because of their military power, were one of the last tribes to construct an oppidum … Urbanism was not necessarily a sign of civilisation and power, it was more a sign of weakness.”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "collis-european-iron-age-6-ozywienie-gospodarcze-the-economic-revival-24",
+      "bookId": "collis-european-iron-age",
+      "chapterId": "6-ozywienie-gospodarcze-the-economic-revival",
+      "stems": [
+        "Jakie przyczyny wcześniejszego powstania oppidów w Europie Środkowej rozważa Collis?"
+      ],
+      "correct": [
+        "nacisk Germanów, potęgę Dacji lub przeludnienie"
+      ],
+      "distractors": [
+        "handel winem z kupcami z Marsylii",
+        "podbój Galii przez Juliusza Cezara",
+        "nowe najazdy Scytów ze stepów",
+        "upadek miast etruskich w Italii",
+        "kolonizację grecką nad środkowym Dunajem",
+        "wyczerpanie złóż soli w Hallstatt"
+      ],
+      "explanation": "Na wschodzie oppida powstały przed boomem handlu w I w.; formowanie się państw (np. hegemonia Arwernów) mogło wynikać z ponownego przeludnienia, a handel byłby czynnikiem wtórnym.",
+      "sourceExcerpt": "„Filip has suggested Germanic pressure from the north … There was also the expanding power of Burebista, king of the Dacians in Romania … The initial phase of the formation of the tribal states may rather have been connected with renewed problems of over-population”",
+      "difficulty": 3,
+      "status": "ok"
+    }
+  ]
+}

@@ -1,0 +1,952 @@
+{
+  "bookId": "mckitterick-charlemagne",
+  "bookTitle": "Charlemagne: The Formation of a European Identity (R. McKitterick)",
+  "chapterId": "4-krol-i-krolestwo-komunikacja-i-tozsamosci",
+  "chapterTitle": "4. Król i królestwo: komunikacja i tożsamości",
+  "sourceHash": "e8f08b3cd28d278a4003ae41a82d50a60f9fbc74",
+  "questions": [
+    {
+      "id": "mckitterick-charlemagne-4-krol-i-krolestwo-komunikacja-i-tozsamosci-01",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "4-krol-i-krolestwo-komunikacja-i-tozsamosci",
+      "stems": [
+        "Na czym, według McKitterick, coraz bardziej opierały się rządy Karola w miarę wzrostu państwa?"
+      ],
+      "correct": [
+        "na skuteczności urzędników i komunikacji z nimi"
+      ],
+      "distractors": [
+        "na stałej osobistej obecności króla w regionach",
+        "na wyłącznie ustnych rozkazach bez pisma",
+        "na władzy książąt plemiennych",
+        "na armii zawodowej opłacanej z podatków",
+        "na pomocy wojskowej Bizancjum",
+        "na decyzjach papieża w sprawach świeckich"
+      ],
+      "explanation": "Dostępność króla nie była kluczowa; liczyły się zgromadzenia, kapitularze jako główny środek komunikacji oraz missi dominici. Karol od początku podkreślał prawo każdego do zwrócenia się do króla.",
+      "sourceExcerpt": "„he increasingly relied on the effectiveness of his officials and, above all, on his ability to communicate with them”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-4-krol-i-krolestwo-komunikacja-i-tozsamosci-02",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "4-krol-i-krolestwo-komunikacja-i-tozsamosci",
+      "stems": [
+        "Czego kapitularz z 802 r. wymagał od missi wobec cesarza?"
+      ],
+      "correct": [
+        "pisemnych sprawozdań z ich pracy"
+      ],
+      "distractors": [
+        "corocznej osobistej wizyty w Rzymie",
+        "wpłacania podatków bezpośrednio do skarbu",
+        "prowadzenia ksiąg metrykalnych parafii",
+        "dowodzenia wojskiem w swoim okręgu",
+        "przepisywania Biblii dla kaplicy",
+        "składania przysięgi przed papieżem"
+      ],
+      "explanation": "Król chciał wiedzieć przez missi, jak przestrzegane są jego rozkazy, wezwania do wojska i bannus. Missi z kolei żądali informacji od hrabiów – to łańcuch pisma i słowa.",
+      "sourceExcerpt": "„the requirement that they send written reports on their work to the emperor”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-4-krol-i-krolestwo-komunikacja-i-tozsamosci-03",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "4-krol-i-krolestwo-komunikacja-i-tozsamosci",
+      "stems": [
+        "Co zalecał hrabiom okólnik missi z 806 r. (Adalhard, Fulrad, Unruoch, Hrocculf)?"
+      ],
+      "correct": [
+        "by ponownie przeczytali swoje kapitularze"
+      ],
+      "distractors": [
+        "by spalili stare kapitularze",
+        "by nauczyli się greki na potrzeby dworu",
+        "by przybyli do Rzymu na synod",
+        "by przekazali władzę biskupom",
+        "by zbudowali nowe kościoły w Saksonii",
+        "by zbierali podatek gruntowy"
+      ],
+      "explanation": "Hrabiowie mieli sprawdzić, czy wykonali wszystko, co nakazano na piśmie i ustnie, spisać nieposłusznych i przechować list jako listę kontrolną – połączenie instrukcji pisanych i ustnych.",
+      "sourceExcerpt": "„They urged the counts to ‘reread their capitularies’”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-4-krol-i-krolestwo-komunikacja-i-tozsamosci-04",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "4-krol-i-krolestwo-komunikacja-i-tozsamosci",
+      "stems": [
+        "Dlaczego wśród listów z epoki Karola przetrwało niewiele listów administracyjnych?"
+      ],
+      "correct": [
+        "są ulotne – przetrwały głównie listy zbierane celowo"
+      ],
+      "distractors": [
+        "bo Karol zakazał pisania listów",
+        "bo pisano je wyłącznie na tabliczkach woskowych",
+        "bo wszystkie spalono w czasie najazdów wikingów",
+        "bo administracja była wyłącznie ustna",
+        "bo pisano je szyfrem, którego nie odczytano",
+        "bo przechowywano je tylko w Bizancjum"
+      ],
+      "explanation": "Notatki i listy codzienne rzadko przetrwały, w przeciwieństwie do zbiorów tworzonych celowo – jak Codex epistolaris carolinus (listy papieży do Karolingów) czy listy Alkuina i Bonifacego. Posłańcy uzupełniali listy relacjami ustnymi.",
+      "sourceExcerpt": "„letters are among the most ephemeral of documents, and far less likely to survive than legal records such as charters”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-4-krol-i-krolestwo-komunikacja-i-tozsamosci-05",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "4-krol-i-krolestwo-komunikacja-i-tozsamosci",
+      "stems": [
+        "Czym jest Formularz Marculfa?"
+      ],
+      "correct": [
+        "zbiorem wzorów dokumentów i listów urzędowych"
+      ],
+      "distractors": [
+        "kroniką panowania Karola Wielkiego",
+        "zbiorem modlitw za króla",
+        "podręcznikiem gramatyki łacińskiej",
+        "spisem świętych relikwii",
+        "kodeksem prawa saskiego",
+        "poematem o wyprawie do Hiszpanii"
+      ],
+      "explanation": "Powstał pod koniec VII w. dla biskupa Landriego; zachowany w kopiach karolińskich i przerabiany za Karola. Zawiera wzory immunitetów, nadań, listów do króla i od króla, np. wezwania hrabiego.",
+      "sourceExcerpt": "„The Formulary of Marculf provides a wealth of models for business letters”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-4-krol-i-krolestwo-komunikacja-i-tozsamosci-06",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "4-krol-i-krolestwo-komunikacja-i-tozsamosci",
+      "stems": [
+        "Jaką funkcję poza polityką pełniły regularne zgromadzenia możnych?"
+      ],
+      "correct": [
+        "zbierania wiadomości z całego królestwa"
+      ],
+      "distractors": [
+        "wyboru nowego papieża przez możnych",
+        "pobierania podatku od każdego uczestnika",
+        "spisywania oficjalnych kronik dworu",
+        "zakładania nowych miast w Saksonii",
+        "nauczania synów możnych czytania",
+        "wyłącznie organizowania igrzysk"
+      ],
+      "explanation": "Według De ordine palatii uczestnicy mieli zbierać wiadomości o sprawach wewnętrznych i zewnętrznych od swoich, obcych, przyjaciół i wrogów; król rozmawiał z ludźmi z każdej części królestwa. Tam też przyjmowano posłów zagranicznych.",
+      "sourceExcerpt": "„The regular assemblies… were the obvious occasions for newsgathering and the exchange of information”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-4-krol-i-krolestwo-komunikacja-i-tozsamosci-07",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "4-krol-i-krolestwo-komunikacja-i-tozsamosci",
+      "stems": [
+        "Co skłoniło armię do trzydniowych modłów opisanych przez Karola w liście do Fastrady?"
+      ],
+      "correct": [
+        "wyprawa przeciw Awarom"
+      ],
+      "distractors": [
+        "oblężenie Pawii w 774 r.",
+        "klęska w Pirenejach w 778 r.",
+        "koronacja w Rzymie w 800 r.",
+        "wojna z Duńczykami w 810 r.",
+        "bunt Tassilona w 788 r.",
+        "śmierć papieża Hadriana"
+      ],
+      "explanation": "Litanie, posty, jałmużna i msze przed bitwą – duchowe przygotowanie wojownika. Modlitwy wojska wzmacniano modlitwami w całym królestwie; księża i biskupi towarzyszyli armii.",
+      "sourceExcerpt": "„The three days of litany and prayer performed on the Avar campaign, made so famous by Charlemagne’s account of them in his letter to Fastrada”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-4-krol-i-krolestwo-komunikacja-i-tozsamosci-08",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "4-krol-i-krolestwo-komunikacja-i-tozsamosci",
+      "stems": [
+        "Jak zwoływano uczestników na zgromadzenie, jak pokazuje list do opata Fulrada (806)?"
+      ],
+      "correct": [
+        "okólnikiem z pałacu podającym miejsce i wymagania"
+      ],
+      "distractors": [
+        "ogłoszeniem papieża czytanym w kościołach",
+        "biciem w dzwony we wszystkich wsiach",
+        "sygnałami ogniowymi na wzgórzach",
+        "o zgromadzeniu wiedziano z tradycji",
+        "uczestników losowano na jarmarkach",
+        "zwoływali je sami możni bez króla"
+      ],
+      "explanation": "Fulrad miał stawić się nad rzeką Bode w Stassfurcie (Saksonia) ze zbrojnymi, prowiantem na trzy miesiące i darami; w drodze brać z ziemi tylko trawę, drewno i wodę. To ponad 800 km – świadectwo sprawnej sieci komunikacji.",
+      "sourceExcerpt": "„letters were indeed sent out to all potential participants informing them of the venue for assemblies”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-4-krol-i-krolestwo-komunikacja-i-tozsamosci-09",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "4-krol-i-krolestwo-komunikacja-i-tozsamosci",
+      "stems": [
+        "Jaką część kapitularzy Karola stanowią wyraźne zapisy decyzji zgromadzeń (wg Pössel)?"
+      ],
+      "correct": [
+        "mniej niż 4 procent"
+      ],
+      "distractors": [
+        "około połowy",
+        "prawie wszystkie",
+        "mniej więcej trzy czwarte",
+        "dokładnie jedną trzecią",
+        "około dwóch trzecich",
+        "żadnych – wszystkie są fałszerstwami"
+      ],
+      "explanation": "Kapitularze tylko czasem odzwierciedlają obrady zgromadzeń, więc nie można ich wszystkich traktować jako ustawodawstwa. Ich moc wynikała z tego, że pochodziły od króla.",
+      "sourceExcerpt": "„a tiny proportion – less than 4 per cent – of Charlemagne’s surviving capitularies”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-4-krol-i-krolestwo-komunikacja-i-tozsamosci-10",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "4-krol-i-krolestwo-komunikacja-i-tozsamosci",
+      "stems": [
+        "Skąd, według McKitterick, kapitularz czerpał swoją moc?"
+      ],
+      "correct": [
+        "z tego, że wyrażał wolę króla"
+      ],
+      "distractors": [
+        "ze zgody wszystkich wolnych Franków",
+        "z zatwierdzenia przez papieża",
+        "z odczytania go w każdej parafii",
+        "z podpisu wszystkich biskupów",
+        "z wpisania do prawa rzymskiego",
+        "z przysięgi hrabiów na relikwie"
+      ],
+      "explanation": "Kapitularze wysyłano urzędnikom (zwłaszcza missi) i ludowi jako pisemny wyraz woli króla. Nawet ci, którzy je przerabiali czy streszczali, przekazywali „głos króla”.",
+      "sourceExcerpt": "„what gives any royal capitulary its authority is that it comes from the king”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-4-krol-i-krolestwo-komunikacja-i-tozsamosci-11",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "4-krol-i-krolestwo-komunikacja-i-tozsamosci",
+      "stems": [
+        "Skąd pochodzi nazwa „kapitularz”?"
+      ],
+      "correct": [
+        "od capitula – krótkich rozdziałów na różne tematy"
+      ],
+      "distractors": [
+        "od Kapitolu w Rzymie, gdzie je spisywano",
+        "od kapituły katedralnej, która je wydawała",
+        "od capitis – kary śmierci w nich zawartej",
+        "od kapitana straży pałacowej",
+        "od kapelana, który je pisał",
+        "od capitium – kaptura mnichów"
+      ],
+      "explanation": "Forma rozdziałów ma wzory w prawie rzymskim i kanonicznym, listach św. Pawła, Kodeksie Teodozjańskim i prawach Longobardów (Aistulf). Dziś definicja jest szeroka: obejmuje porządki obrad, listy kontrolne, upomnienia, listy, a nawet teksty podobne do kazań.",
+      "sourceExcerpt": "„Capitularies are so named because they comprise capitula, that is, short sections or clauses on a variety of topics.”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-4-krol-i-krolestwo-komunikacja-i-tozsamosci-12",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "4-krol-i-krolestwo-komunikacja-i-tozsamosci",
+      "stems": [
+        "Jak McKitterick ocenia tezę, że po 800 r. kapitularze realizowały „program imperialny”?"
+      ],
+      "correct": [
+        "główne elementy programu pojawiły się już przed 800 r."
+      ],
+      "distractors": [
+        "w pełni ją potwierdza danymi z archiwów",
+        "uważa, że programu nie było nigdy",
+        "przypisuje program papieżowi Leonowi III",
+        "twierdzi, że program stworzył Ludwik Pobożny",
+        "uważa, że program wprowadzono dopiero w 813 r.",
+        "łączy program z wpływem Bizancjum"
+      ],
+      "explanation": "Choć liczba kapitularzy po 800 r. rośnie (79 wobec 22), wiele z nich jest krótkich, a łączna objętość tekstu przed i po 800 r. jest podobna. „Programowe” są raczej wczesne: Herstal, Admonitio generalis, Capitulare de villis, Frankfurt i kapitularze regionalne.",
+      "sourceExcerpt": "„the principal elements of the so-called post-800 ‘imperial programme’… are first articulated in the earlier, that is, the pre-800, capitularies”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-4-krol-i-krolestwo-komunikacja-i-tozsamosci-13",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "4-krol-i-krolestwo-komunikacja-i-tozsamosci",
+      "stems": [
+        "Co charakteryzuje kapitularz z Herstal (779)?"
+      ],
+      "correct": [
+        "zatwierdzony na zgromadzeniu; ok. 40 kopii"
+      ],
+      "distractors": [
+        "zachował się tylko w jednej, późnej kopii",
+        "spisano go wyłącznie po grecku dla posłów",
+        "uchylił wszystkie postanowienia Pepina III",
+        "dotyczył wyłącznie spraw podbitej Saksonii",
+        "wydał go papież Hadrian I w Rzymie",
+        "pomijał całkowicie sprawy kościelne"
+      ],
+      "explanation": "Uzgodniony przez biskupów, opatów, hrabiów i króla; dotyczy metropolitów, sądów, dziesięciny, kar za krzywoprzysięstwo, zakazu związków zaprzysiężonych; potwierdza postanowienia Pepina III. Zachował się w ok. 40 kopiach.",
+      "sourceExcerpt": "„one of the few to be endorsed explicitly by an assembly”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-4-krol-i-krolestwo-komunikacja-i-tozsamosci-14",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "4-krol-i-krolestwo-komunikacja-i-tozsamosci",
+      "stems": [
+        "Co zawierało Admonitio generalis (789)?"
+      ],
+      "correct": [
+        "zasady dla duchowieństwa, szkoły, liturgię i miary"
+      ],
+      "distractors": [
+        "wyłącznie przepisy o służbie wojskowej",
+        "spis dóbr królewskich i ich plonów",
+        "podział państwa między synów Karola",
+        "traktat pokojowy z Bizancjum",
+        "prawo saskie z karami śmierci",
+        "listę oskarżonych o bunt"
+      ],
+      "explanation": "Oparte na zbiorze kanonów Dionysio-Hadriana: zachowanie kleru, zakładanie szkół, reguła dla mnichów, śpiew rzymski, równe i poprawne wagi i miary, treść kazań. Szybko rozpowszechnione (ponad 40 rękopisów) i wdrażane.",
+      "sourceExcerpt": "„requirements for the setting up of schools, the duties for the clergy, the conformity of monks to the Rule, the singing of Roman chant”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-4-krol-i-krolestwo-komunikacja-i-tozsamosci-15",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "4-krol-i-krolestwo-komunikacja-i-tozsamosci",
+      "stems": [
+        "Co szczególnego ma relacja z synodu we Frankfurcie (794)?"
+      ],
+      "correct": [
+        "przeplata relację z obrad z wypowiedziami króla"
+      ],
+      "distractors": [
+        "jest napisana wierszem przez Alkuina",
+        "zachowała się wyłącznie po grecku",
+        "nie wspomina w ogóle o królu",
+        "jest tylko listą obecnych biskupów",
+        "powstała dopiero w XII w.",
+        "jest kopią synodu rzymskiego"
+      ],
+      "explanation": "Trzecioosobowe sprawozdanie z decyzji przeplata się z bezpośrednimi wtrąceniami („Słyszeliśmy…”, „My i święty synod postanowiliśmy”). Frankfurt dotyczył też cen, wag i miar, reformy monety i sądów biskupich.",
+      "sourceExcerpt": "„the report alternates between indirect third-person reporting of the decisions… and some more direct reportage in the first person”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-4-krol-i-krolestwo-komunikacja-i-tozsamosci-16",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "4-krol-i-krolestwo-komunikacja-i-tozsamosci",
+      "stems": [
+        "Czym różniły się kapitularze regionalne (dla Akwitanii, Italii, Bawarii, Saksonii)?"
+      ],
+      "correct": [
+        "krążyły lokalnie, wkrótce po przejęciu regionu"
+      ],
+      "distractors": [
+        "obowiązywały w całym imperium jednocześnie",
+        "pisano je w językach ludowych",
+        "wydawali je papieże zamiast króla",
+        "znosiły wszystkie lokalne prawa",
+        "dotyczyły wyłącznie spraw handlu",
+        "nie wymieniały w ogóle missi"
+      ],
+      "explanation": "Służyły utrwaleniu władzy frankijskiej; zachowały się niemal wyłącznie w rękopisach z danych regionów. Podkreślały prawo do sądu, szacunek dla prawa i autorytet missi.",
+      "sourceExcerpt": "„all produced as part of the consolidation of Carolingian rule soon after the Carolingian takeover of these territories, and have a far more local circulation”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-4-krol-i-krolestwo-komunikacja-i-tozsamosci-17",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "4-krol-i-krolestwo-komunikacja-i-tozsamosci",
+      "stems": [
+        "Co mówi kapitularz akwitański o prawie mieszkańców?"
+      ],
+      "correct": [
+        "Rzymianie i Salijczycy żyją wg własnych praw"
+      ],
+      "distractors": [
+        "wszyscy mają przyjąć prawo salickie",
+        "obowiązuje odtąd tylko prawo kanoniczne",
+        "prawo rzymskie zostaje całkowicie zniesione",
+        "każdy podlega prawu cesarzy Bizancjum",
+        "prawo ustala każdorazowo miejscowy biskup",
+        "prawo zależy od wyroku papieża w Rzymie"
+      ],
+      "explanation": "Tzw. osobowość prawa (lub ruchome prawo terytorialne zależne od lokalnego konsensusu); przybysz z innego regionu miał żyć według prawa tamtego regionu. Wszędzie zachowywano przedfrankijskie systemy prawne.",
+      "sourceExcerpt": "„all men in Aquitaine, Romans as well as Salians (that is, Franks), were to enjoy the use of their laws”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-4-krol-i-krolestwo-komunikacja-i-tozsamosci-18",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "4-krol-i-krolestwo-komunikacja-i-tozsamosci",
+      "stems": [
+        "Czego dowodzi wzmianka w dokumencie z Freising o przysiędze złożonej „w tym roku” (802)?"
+      ],
+      "correct": [
+        "że kapitularze były wykonywane, a nie tylko idealne"
+      ],
+      "distractors": [
+        "że Bawaria nie uznawała władzy Karola",
+        "że przysięgę składano tylko w Rzymie",
+        "że Tassilo nadal rządził Bawarią",
+        "że kapitularze były fałszerstwem",
+        "że przysięgę zniesiono w 802 r.",
+        "że świadkowie byli Sasami"
+      ],
+      "explanation": "Świadkowie z Freising powołują się na przysięgę wierności cesarzowi Karolowi złożoną w tym samym roku – zgodnie z kapitularzem dla missi z 802 r.",
+      "sourceExcerpt": "„All this gives the lie to the inclination to assume that the capitularies merely reflect an ideal.”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-4-krol-i-krolestwo-komunikacja-i-tozsamosci-19",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "4-krol-i-krolestwo-komunikacja-i-tozsamosci",
+      "stems": [
+        "Jak wprowadzano władzę frankijską w Italii po 774 r.?"
+      ],
+      "correct": [
+        "stopniowo, z zachowaniem lokalnych zwyczajów"
+      ],
+      "distractors": [
+        "natychmiast, znosząc prawo longobardzkie",
+        "wysiedlając wszystkich Longobardów",
+        "oddając całą władzę papieżowi",
+        "zastępując notariuszy przybyszami z Franków",
+        "narzucając Italii prawo saskie",
+        "likwidując wszystkie biskupstwa"
+      ],
+      "explanation": "Kapitularz z Mantui (781) zbiegł się z ustanowieniem Pepina królem Italii; cła „według dawnego zwyczaju”. Notariusze longobardzcy kontynuowali pracę, a struktura dokumentów zmieniła się dopiero po 810 r.",
+      "sourceExcerpt": "„The importation of Frankish rule into Lombard Italy was a gradual process”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-4-krol-i-krolestwo-komunikacja-i-tozsamosci-20",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "4-krol-i-krolestwo-komunikacja-i-tozsamosci",
+      "stems": [
+        "Czego dowodzi spór w Rizanie (ok. 804) w Istrii?"
+      ],
+      "correct": [
+        "przywrócono wieśniakom dawne świadczenia"
+      ],
+      "distractors": [
+        "że Frankowie zawsze wygrywali spory",
+        "że Istria nie podlegała Karolowi",
+        "że wieśniacy nie mogli się skarżyć",
+        "że sądy prowadzili wyłącznie biskupi",
+        "że dux Jan został za to stracony",
+        "że zniesiono tam wszystkie daniny"
+      ],
+      "explanation": "Mieszkańcy protestowali przeciw nowym obciążeniom nałożonym przez duxa Jana; sprawę rozstrzygnięto na ich korzyść. To świadectwo utrzymania dawnych zwyczajów i płynności lokalnych stosunków władzy.",
+      "sourceExcerpt": "„the payments and renders from the pre-Frankish period of rule were restored”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-4-krol-i-krolestwo-komunikacja-i-tozsamosci-21",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "4-krol-i-krolestwo-komunikacja-i-tozsamosci",
+      "stems": [
+        "Kto był głównym przedstawicielem Karola w Bawarii po 788 r.?"
+      ],
+      "correct": [
+        "hrabia Gerold, szwagier Karola"
+      ],
+      "distractors": [
+        "książę Tassilo III Agilolfing",
+        "papież Hadrian I z Rzymu",
+        "Pepin Garbaty, syn Karola",
+        "Alkuin z Yorku, uczony",
+        "Widukind, wódz saski",
+        "hrabia Roland z marchii"
+      ],
+      "explanation": "Gerold był spokrewniony z Agilolfingami. Po jego śmierci (799) Bawaria stała się missaticum (Arn z Salzburga i hrabia Audulf). Lokalne prawo i zwyczaje w większości zachowano.",
+      "sourceExcerpt": "„Count Gerold, who had family connections with the Agilolfings as well as being Charlemagne’s brother-in-law, was installed in Bavaria after 788.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-4-krol-i-krolestwo-komunikacja-i-tozsamosci-22",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "4-krol-i-krolestwo-komunikacja-i-tozsamosci",
+      "stems": [
+        "Dlaczego Saksonia była „przypadkiem szczególnym”?"
+      ],
+      "correct": [
+        "była pogańska; podbój i nawracanie trwały długo"
+      ],
+      "distractors": [
+        "była od dawna w pełni chrześcijańska",
+        "poddała się bez walki w 772 r.",
+        "należała wcześniej do cesarstwa Bizancjum",
+        "była ośrodkiem kultury rzymskiej",
+        "rządzili nią wprost papieże",
+        "była od wieków częścią Akwitanii"
+      ],
+      "explanation": "Podbój trwał ok. trzech dekad; biskupstwa (Paderborn, Werden, Minden, Münster, Osnabrück, Brema) zaczęły naprawdę działać dopiero w pierwszej dekadzie IX w. Pogaństwo mogło się wyostrzyć w opozycji do Franków.",
+      "sourceExcerpt": "„Saxony, a largely pagan and non-Roman territory, presents a special case.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-4-krol-i-krolestwo-komunikacja-i-tozsamosci-23",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "4-krol-i-krolestwo-komunikacja-i-tozsamosci",
+      "stems": [
+        "Czym wyróżnia się pierwszy kapitularz saski (782/785)?"
+      ],
+      "correct": [
+        "karami śmierci za łamanie zasad wiary"
+      ],
+      "distractors": [
+        "pełną tolerancją dla obrzędów pogańskich",
+        "zniesieniem dziesięciny dla Sasów",
+        "uznaniem Widukinda za króla Sasów",
+        "zakazem budowy kościołów w Saksonii",
+        "przekazaniem Saksonii Duńczykom",
+        "brakiem jakichkolwiek kar za pogaństwo"
+      ],
+      "explanation": "Wymuszał praktyki chrześcijańskie, porzucenie pogańskich obrzędów i dziesięcinę – często pod karą śmierci. Wprowadzał też administrację frankijską (hrabiowie i księża), prawo odwołania do króla i dopuszczał część zwyczajów saskich.",
+      "sourceExcerpt": "„the uncompromising nature of the insistence, often on pain of death, on the observance of Christian practices”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-4-krol-i-krolestwo-komunikacja-i-tozsamosci-24",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "4-krol-i-krolestwo-komunikacja-i-tozsamosci",
+      "stems": [
+        "Czym różnił się drugi kapitularz saski (797) od pierwszego?"
+      ],
+      "correct": [
+        "decyzje zapadły za zgodą Franków i Sasów"
+      ],
+      "distractors": [
+        "wprowadził jeszcze surowsze kary śmierci",
+        "całkowicie zakazał prawa saskiego",
+        "przyznał Sasom własnego króla",
+        "zniósł wszystkie kary pieniężne",
+        "wydał go papież zamiast Karola",
+        "dotyczył tylko Fryzów"
+      ],
+      "explanation": "Sasi (Westfalowie, Angrarowie, Ostfalowie, „ludzie północy”) brali udział w obradach; ustalono np. stawki kar dla szlachty, wolnych i litów. Prawo saskie było respektowane – jedynie apelacja do króla mogła je uchylić.",
+      "sourceExcerpt": "„decisions were reached with the consent of the Franks and the Saxons”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-4-krol-i-krolestwo-komunikacja-i-tozsamosci-25",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "4-krol-i-krolestwo-komunikacja-i-tozsamosci",
+      "stems": [
+        "Jak działali missi dominici od 802 r.?"
+      ],
+      "correct": [
+        "w parach – duchowny i świecki – w missaticum"
+      ],
+      "distractors": [
+        "pojedynczo, zawsze z grona biskupów",
+        "w dziesięcioosobowych radach",
+        "wyłącznie jako posłowie do Bizancjum",
+        "jako dowódcy straży granicznej",
+        "jako sędziowie tylko w Rzymie",
+        "zawsze w towarzystwie papieża"
+      ],
+      "explanation": "Zwykle arcybiskup i hrabia; np. Magnus z Sens i hrabia Godefrid (missaticum od Orleanu przez Troyes, Langres, Besançon i Autun), w Rouen także obrona wybrzeża. Wcześniej „missus” oznaczał też posła.",
+      "sourceExcerpt": "„one clerical missus (usually an archbishop) and one lay missus acted together within a specific territory known as a missaticum”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-4-krol-i-krolestwo-komunikacja-i-tozsamosci-26",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "4-krol-i-krolestwo-komunikacja-i-tozsamosci",
+      "stems": [
+        "Które zadanie należało do missi dominici?"
+      ],
+      "correct": [
+        "sądzenie, przysięgi i ogłaszanie kapitularzy"
+      ],
+      "distractors": [
+        "bicie własnej monety w okręgach",
+        "wybór biskupów bez zgody króla",
+        "prowadzenie wojen na własną rękę",
+        "pobór ceł do własnego skarbu",
+        "nadawanie ziemi w imieniu papieża",
+        "pisanie oficjalnych kronik królestwa"
+      ],
+      "explanation": "Byli nośnikami władzy królewskiej: sądzili, karali przestępców, przyjmowali przysięgi, kontrolowali kler i świeckich, egzekwowali bannus i przekazywali wolę króla. Stanowili dodatkową warstwę systemu politycznego.",
+      "sourceExcerpt": "„They could act as judges in court… They could punish criminals and receive oaths.”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-4-krol-i-krolestwo-komunikacja-i-tozsamosci-27",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "4-krol-i-krolestwo-komunikacja-i-tozsamosci",
+      "stems": [
+        "Co nakazywał kapitularz z 802 r. w sprawach zabójstw?"
+      ],
+      "correct": [
+        "kierować je do sądów zamiast zemsty rodów"
+      ],
+      "distractors": [
+        "pozostawić je do rozstrzygnięcia rodom",
+        "sądzić je wyłącznie przed papieżem",
+        "karać tylko wygnaniem do Bizancjum",
+        "rozstrzygać pojedynkiem sądowym",
+        "darować winy z okazji Wielkanocy",
+        "przekazywać sprawy sędziom saskim"
+      ],
+      "explanation": "Spory, w tym zabójstwa, miały trafiać do urzędników królewskich i być rozstrzygane przez sądy i prawo – by ograniczyć krwawą zemstę krewnych ofiary lub zabójcy.",
+      "sourceExcerpt": "„This was an attempt to inhibit the seeking of vengeance by members of a victim’s or even the murderer’s kindred.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-4-krol-i-krolestwo-komunikacja-i-tozsamosci-28",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "4-krol-i-krolestwo-komunikacja-i-tozsamosci",
+      "stems": [
+        "Czym były zbiory Gerbalda z Liège i missusa z Akwitanii (Leiden Voss. lat. Q 119)?"
+      ],
+      "correct": [
+        "podręcznikami missi: kapitularze i prawa"
+      ],
+      "distractors": [
+        "kronikami podboju Saksonii",
+        "zbiorami modlitw za cesarza",
+        "katalogami bibliotek klasztornych",
+        "antologiami poezji dworskiej",
+        "spisami relikwii w pałacach",
+        "rejestrami podatku gruntowego"
+      ],
+      "explanation": "Gerbald (ok. 806) zebrał Admonitio generalis, kapitularze dla missi z 802–806, dodatki do praw i własne statuty; zbiór akwitański łączy Isidora, prawa narodowe i kapitularze – wszystko, czego missus potrzebował do sądzenia.",
+      "sourceExcerpt": "„Many of these books were originally designed as handbooks for the missi themselves.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-4-krol-i-krolestwo-komunikacja-i-tozsamosci-29",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "4-krol-i-krolestwo-komunikacja-i-tozsamosci",
+      "stems": [
+        "Czego uczy historia buntu turyngskiego (Annales nazariani)?"
+      ],
+      "correct": [
+        "że część grup odrzucała władzę Karolingów"
+      ],
+      "distractors": [
+        "że Turyngowie byli wiernymi sojusznikami",
+        "że Karol nigdy nie karał buntowników",
+        "że bunt wywołał papież",
+        "że Turyngia należała do Bizancjum",
+        "że buntownicy zostali królami",
+        "że bunt dotyczył tylko podatków"
+      ],
+      "explanation": "Buntowników wysłano z missi do grobów świętych, by przysięgli wierność; wielu potem oślepiono i skonfiskowano im majątki. Wraz z zakazami związków zaprzysiężonych pokazuje to wielość lojalności i opór wobec nowej władzy.",
+      "sourceExcerpt": "„some groups rejected, or at least resented, the much-vaunted benefits of Carolingian rule”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-4-krol-i-krolestwo-komunikacja-i-tozsamosci-30",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "4-krol-i-krolestwo-komunikacja-i-tozsamosci",
+      "stems": [
+        "Kto miał składać przysięgę wierności królowi?"
+      ],
+      "correct": [
+        "każdy mężczyzna powyżej 12. roku życia"
+      ],
+      "distractors": [
+        "tylko hrabiowie i biskupi",
+        "wyłącznie wasale królewscy",
+        "tylko mieszkańcy Akwizgranu",
+        "jedynie Sasi i Longobardowie",
+        "tylko właściciele ziemscy",
+        "wyłącznie duchowni wyżsi"
+      ],
+      "explanation": "Przysięgę łączono z bannus króla. Missi i hrabiowie spisywali listy przysięgających i wysyłali je królowi (zachowana lista 174 imion z Italii) – zapis bez precedensu.",
+      "sourceExcerpt": "„Oaths were sworn by every man over the age of twelve, whether a cleric or layman.”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-4-krol-i-krolestwo-komunikacja-i-tozsamosci-31",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "4-krol-i-krolestwo-komunikacja-i-tozsamosci",
+      "stems": [
+        "Co zmieniła nowa przysięga z 802 r.?"
+      ],
+      "correct": [
+        "wierność cesarzowi połączyła z wiernością Bogu i prawu"
+      ],
+      "distractors": [
+        "zniosła obowiązek przysięgi dla możnych",
+        "składano ją tylko papieżowi",
+        "dotyczyła wyłącznie służby wojskowej",
+        "zastąpiła wszystkie przysięgi lokalnym panom",
+        "złożyli ją tylko biskupi",
+        "była czysto świecka, bez relikwii"
+      ],
+      "explanation": "Składana na relikwie, w imię Boga; obejmowała służbę Bogu, nienaruszanie mienia cesarza, ochronę kościołów, wdów, sierot i pielgrzymów, posłuszeństwo bannus i sprawiedliwe sądy. Górowała nad innymi lojalnościami, nie znosząc ich.",
+      "sourceExcerpt": "„Fidelity to God and his church, and to the emperor and his government, were thus conflated.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-4-krol-i-krolestwo-komunikacja-i-tozsamosci-32",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "4-krol-i-krolestwo-komunikacja-i-tozsamosci",
+      "stems": [
+        "Jakie cztery sprawy (obok przysięgi) dawały poddanym poczucie przynależności do państwa?"
+      ],
+      "correct": [
+        "służba wojskowa, liturgia, moneta i sądy"
+      ],
+      "distractors": [
+        "podatek gruntowy, cła, myto i dziesięcina",
+        "język, strój, broń i fryzura",
+        "szkoły, biblioteki, uniwersytety i teatry",
+        "pielgrzymki, krucjaty, turnieje i jarmarki",
+        "miasta, drogi, porty i mosty",
+        "malarstwo, rzeźba, poezja i muzyka"
+      ],
+      "explanation": "Każdy znał wymogi wojska; modlitwy za króla łączyły całe imperium; moneta z monogramem KAROLUS niosła przekaz władzy; sądy i prawa „narodowe” uznane za prawa królestwa.",
+      "sourceExcerpt": "„four principal ways: military service, general liturgical rites, use of the coinage, and the judicial process”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-4-krol-i-krolestwo-komunikacja-i-tozsamosci-33",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "4-krol-i-krolestwo-komunikacja-i-tozsamosci",
+      "stems": [
+        "Jak organizowano obowiązek wojskowy uboższych wolnych (np. 807–808)?"
+      ],
+      "correct": [
+        "kilku uboższych wyposażało jednego wojownika"
+      ],
+      "distractors": [
+        "ubożsi byli zawsze zwolnieni ze służby",
+        "każdy musiał stawić się z koniem",
+        "służbę zastępował podatek kościelny",
+        "ubodzy służyli tylko w marynarce",
+        "wojsko składało się z najemników",
+        "decydowało losowanie na zgromadzeniu"
+      ],
+      "explanation": "Np. dwóch posiadaczy mansów składało się na jednego wojownika; przeciw Saracenom lub Awarom pięciu Sasów wyposażało szóstego. Kara za uchylanie się (heribannus) była dochodowym źródłem dla skarbu.",
+      "sourceExcerpt": "„one is to equip the other; and he who is the more capable is to come to the army”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-4-krol-i-krolestwo-komunikacja-i-tozsamosci-34",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "4-krol-i-krolestwo-komunikacja-i-tozsamosci",
+      "stems": [
+        "Co głosiły monety Karola z portretem w wieńcu laurowym (klasa 4)?"
+      ],
+      "correct": [
+        "Karola jako cesarza rzymskiego"
+      ],
+      "distractors": [
+        "Karola jako pokornego biskupa",
+        "wizerunek papieża Leona III",
+        "postać świętego Marcina z Tours",
+        "herb Franków z lilią",
+        "imiona wszystkich synów Karola",
+        "portret cesarza Bizancjum"
+      ],
+      "explanation": "Od 793/4 głównym awersem był krzyżowy monogram KAROLUS; denar Karola był jedyną ważną monetą i wpływał na mennictwo Wenecji, Rzymu i Benewentu (Grimoald musiał umieszczać imię Karola na monetach).",
+      "sourceExcerpt": "„These bear a laureate bust depicting Charlemagne as a Roman emperor and an inscription, IMP(erator) AUG(ustus).”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-4-krol-i-krolestwo-komunikacja-i-tozsamosci-35",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "4-krol-i-krolestwo-komunikacja-i-tozsamosci",
+      "stems": [
+        "Co postanowiło zgromadzenie w Akwizgranie w październiku 802 r. w sprawie praw?"
+      ],
+      "correct": [
+        "odczytano, poprawiono i spisano prawa ludów"
+      ],
+      "distractors": [
+        "wszystkie prawa zastąpiono rzymskim",
+        "zakazano spisywania praw ludów",
+        "wprowadzono jedno prawo dla wszystkich",
+        "oddano prawa pod władzę papieża",
+        "spalono stare kodeksy praw",
+        "prawa ustalono tylko dla Franków"
+      ],
+      "explanation": "Wg Roczników z Lorsch: osobno duchowni (kanony), mnisi (Reguła Benedykta) i świeccy (prawa „narodowe”); sędziowie mieli sądzić według prawa pisanego i nie brać darów. Powstały wersje „karolińskie” praw salickiego, rypuarskiego, alamańskiego i burgundzkiego; spisano prawo saskie i turyngskie.",
+      "sourceExcerpt": "„had all the laws in his realm read out and each man’s law read out to him and emended wherever necessary and the emended law written down”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-4-krol-i-krolestwo-komunikacja-i-tozsamosci-36",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "4-krol-i-krolestwo-komunikacja-i-tozsamosci",
+      "stems": [
+        "Jak uznanie różnych praw „narodowych” wpływało na jedność państwa?"
+      ],
+      "correct": [
+        "jednoczyło – wszystkie były prawami jego królestwa"
+      ],
+      "distractors": [
+        "dzieliło państwo na wrogie obozy",
+        "wzmacniało władzę książąt plemiennych",
+        "osłabiało rolę missi w sądach",
+        "zmuszało do korzystania z prawa Bizancjum",
+        "odbierało królowi rolę sędziego",
+        "dotyczyło tylko duchownych"
+      ],
+      "explanation": "Królewskie uznanie praw właściwych dla każdej grupy działało jednocząco: „omnes leges in regno suo”. Kapitularze poprawiały je w praktyce (np. prawo rypuarskie – mniej współprzysiężników, przysięgi w kościele).",
+      "sourceExcerpt": "„could act as a unifying rather than divisive measure; all the laws were ‘of his realm’”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-4-krol-i-krolestwo-komunikacja-i-tozsamosci-37",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "4-krol-i-krolestwo-komunikacja-i-tozsamosci",
+      "stems": [
+        "Jaką politykę misyjną prowadził Karol wobec ludów spoza państwa?"
+      ],
+      "correct": [
+        "nawracał podbitych, a nie ludy spoza swej władzy"
+      ],
+      "distractors": [
+        "wysyłał misjonarzy do wszystkich sąsiadów",
+        "jak Bizancjum, szerzył wpływ przez misje",
+        "całkowicie zakazał chrztu pogan",
+        "zlecał misje wyłącznie papieżowi",
+        "nawracał tylko Arabów w Hiszpanii",
+        "pozostawiał podbitych pogan w spokoju"
+      ],
+      "explanation": "Chrzty: Sasów (777), Widukinda (785), tuduna Awarów (796), czeskiego władcy Abrahama (805). W odróżnieniu od Bizancjum Frankowie nie używali misji jako narzędzia wpływu poza granicami.",
+      "sourceExcerpt": "„There is no indication that Charlemagne actively initiated missionary endeavours to peoples who were not already subject to him.”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-4-krol-i-krolestwo-komunikacja-i-tozsamosci-38",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "4-krol-i-krolestwo-komunikacja-i-tozsamosci",
+      "stems": [
+        "Co pokazywało przybywanie posłów zagranicznych na zgromadzenia (Paderborn 777, Salz 803)?"
+      ],
+      "correct": [
+        "sławę króla i ogromny zasięg jego władzy"
+      ],
+      "distractors": [
+        "słabość Franków wobec sąsiadów",
+        "że król nie miał stałego dworu",
+        "że Bizancjum rządziło Frankami",
+        "że papież był zwierzchnikiem Karola",
+        "że posłowie nie znali drogi",
+        "że Karol unikał kontaktów"
+      ],
+      "explanation": "Posłowie (papiescy, saraceńscy, bizantyjscy) musieli szukać króla tam, gdzie akurat przebywał, przemierzając ogromne obszary jego państwa. W 812 r. posłowie bizantyjscy nazwali Karola imperatorem i basileusem.",
+      "sourceExcerpt": "„is an indication of the Frankish king’s reputation and an expression of the sheer territorial extent of his power”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-4-krol-i-krolestwo-komunikacja-i-tozsamosci-39",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "4-krol-i-krolestwo-komunikacja-i-tozsamosci",
+      "stems": [
+        "Jak potwierdzano pokojowe relacje z innymi państwami za Karola?"
+      ],
+      "correct": [
+        "darami, listami i umowami – nie małżeństwami"
+      ],
+      "distractors": [
+        "małżeństwami córek Karola z cudzoziemcami",
+        "wymianą zakładników z rodów królewskich",
+        "wspólnymi koronacjami w Rzymie",
+        "płaceniem trybutu przez Karola",
+        "przyjęciem obcych praw",
+        "przekazywaniem prowincji"
+      ],
+      "explanation": "Karol konsekwentnie unikał małżeństw zagranicznych; jego córki nie wyszły oficjalnie za mąż, a synowie żenili się z kobietami z imperium. Historia o oburzeniu na propozycję Offy z Mercji (Gesta z Fontenelle) jest wg autorki mało wiarygodna.",
+      "sourceExcerpt": "„confirmed by gifts, effusive letters which stress Christian brotherhood… rather than with marriage alliances”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-4-krol-i-krolestwo-komunikacja-i-tozsamosci-40",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "4-krol-i-krolestwo-komunikacja-i-tozsamosci",
+      "stems": [
+        "Jaki słynny dar otrzymał Karol od kalifa (Persów) w 802 r.?"
+      ],
+      "correct": [
+        "słonia, który dotarł do Akwizgranu"
+      ],
+      "distractors": [
+        "organy przysłane przez Bizancjum",
+        "koronę cesarską z Bagdadu",
+        "relikwie Krzyża Świętego",
+        "złote drzwi do kaplicy",
+        "bogato zdobiony rękopis Koranu",
+        "żywego lwa z Afryki Północnej"
+      ],
+      "explanation": "Przywiózł go Izaak Żyd, wysłany do Persji w 797 r. Słoń utrwalił się w pamięci (Dicuil, inicjał z Saint-Denis, Biblia Wiwiana). Inne dary: namioty, jedwabie, wonności, mosiężny zegar wodny z figurkami jeźdźców.",
+      "sourceExcerpt": "„One of these gifts proved to be the elephant which was eventually delivered to Aachen in July 802.”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-4-krol-i-krolestwo-komunikacja-i-tozsamosci-41",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "4-krol-i-krolestwo-komunikacja-i-tozsamosci",
+      "stems": [
+        "Jak McKitterick tłumaczy granice ekspansji Karola?"
+      ],
+      "correct": [
+        "jako świadomy wybór i negocjację z sąsiadami"
+      ],
+      "distractors": [
+        "wyłącznie siłą sąsiednich ludów",
+        "zmęczeniem wojną całego ludu Franków",
+        "zakazem papieża dalszych podbojów",
+        "brakiem pieniędzy w królewskim skarbie",
+        "śmiercią wszystkich wodzów Karola",
+        "epidemią, która zdziesiątkowała armię"
+      ],
+      "explanation": "Granice wyznaczał sam Karol; liczyła się negocjacja jurysdykcji z Duńczykami, Słowianami, Awarami, Bizantyjczykami czy Saracenami i wzajemne uznanie tożsamości przez rytuały dyplomatyczne. Imperium było „wyrafinowaną koncepcją przestrzeni politycznej”.",
+      "sourceExcerpt": "„The limits to expansion, in short, were perceived by Charlemagne himself rather than being imposed by the greater strength of some of the peoples on the periphery”",
+      "difficulty": 3,
+      "status": "ok"
+    }
+  ]
+}

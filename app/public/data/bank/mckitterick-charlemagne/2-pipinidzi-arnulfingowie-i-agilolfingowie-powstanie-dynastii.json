@@ -1,0 +1,1136 @@
+{
+  "bookId": "mckitterick-charlemagne",
+  "bookTitle": "Charlemagne: The Formation of a European Identity (R. McKitterick)",
+  "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+  "chapterTitle": "2. Pipinidzi, Arnulfingowie i Agilolfingowie: powstanie dynastii",
+  "sourceHash": "b73b79448f7f77b61ca5f8ac0ca840054b4cfe10",
+  "questions": [
+    {
+      "id": "mckitterick-charlemagne-2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii-01",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+      "stems": [
+        "Od czyjego związku wywodzą się Pipinidzi, przodkowie Karola Wielkiego?"
+      ],
+      "correct": [
+        "syna biskupa Arnulfa z Metzu i córki Pepina I"
+      ],
+      "distractors": [
+        "Chlodwiga i burgundzkiej księżniczki Klotyldy",
+        "Karola Młota i bawarskiej Swanahildy",
+        "majordoma Ebroina i neustryjskiej królowej",
+        "króla Dagoberta I i jego żony Nanthildy",
+        "księcia Tassila i longobardzkiej Liutpergi",
+        "Pepina III i Bertrady z Laon"
+      ],
+      "explanation": "Ansegisel (syn Arnulfa, biskupa Metzu) poślubił Beggę (córkę Pepina I) – stąd nazwy Pipinidzi i Arnulfingowie; „Karolingowie” to określenie późniejsze, od Karola Młota.",
+      "sourceExcerpt": "„descended from the union between Ansegisel, son of Arnulf, bishop of Metz, and Begga, daughter of Pippin I (hence Pippinids)”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii-02",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+      "stems": [
+        "Jaki urząd pełnili pradziadek i dziadek Karola – Pepin II i Karol Młot?"
+      ],
+      "correct": [
+        "majordomów pałacu królów Merowingów"
+      ],
+      "distractors": [
+        "książąt Bawarii z rodu Agilolfingów",
+        "biskupów Metzu i opatów Saint-Denis",
+        "egzarchów Rawenny w imieniu Bizancjum",
+        "królów Austrazji z wyboru możnych",
+        "patrycjuszy Rzymian z nadania papieża",
+        "hrabiów marchii bretońskiej"
+      ],
+      "explanation": "Majordom (maior domus) kierował dworem, administracją, sądem, skarbem i wojskiem; z czasem Pipinidzi przejęli faktyczną władzę, a w 751 r. Pepin III zastąpił dynastię Merowingów.",
+      "sourceExcerpt": "„Pippin II and Charles Martel, served as mayors of the Merovingian royal palace”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii-03",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+      "stems": [
+        "Z jakim ośrodkiem najczęściej wiąże się powstanie Annales mettenses priores (ok. 805)?"
+      ],
+      "correct": [
+        "z klasztorem w Chelles, którym kierowała Gizela"
+      ],
+      "distractors": [
+        "z opactwem w Corvey w Saksonii",
+        "z klasztorem Monte Cassino w Italii",
+        "z katedrą w Yorku i szkołą Alkuina",
+        "z kancelarią papieską na Lateranie",
+        "z klasztorem Mondsee w Bawarii",
+        "z opactwem w Fuldzie Einharda"
+      ],
+      "explanation": "Najbardziej przekonująco przypisuje się je Chelles, gdzie przełożoną była uczona siostra Karola, Gizela; możliwe są też Saint-Denis czy Metz. To historia rodu Pipinidów, podkreślająca prawowitość ich władzy.",
+      "sourceExcerpt": "„The composition of the Annales mettenses priores has been attributed most persuasively to someone in the convent of Chelles”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii-04",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+      "stems": [
+        "Jak Annales mettenses priores przedstawiają relację majordomów i królów Merowingów?"
+      ],
+      "correct": [
+        "królowie panowali pod władzą majordomów"
+      ],
+      "distractors": [
+        "majordomowie byli wiernymi sługami królów",
+        "Merowingowie odebrali majordomom władzę",
+        "obie strony toczyły nieustanną wojnę",
+        "majordomów wybierał papież, nie król",
+        "królowie i majordomowie rządzili na zmianę",
+        "majordomowie nie mieli wpływu na wojsko"
+      ],
+      "explanation": "Po bitwie pod Tertry (687) Pepin II objął przywództwo Franków, zostawiając królowi tylko imię; zachował sądy, rządy, skarb i dowództwo armii. Podobnie Karol Młot „łaskawie” oddał tron Chilperykowi II.",
+      "sourceExcerpt": "„representing the Merovingian kings as ruling under the Pippin mayors rather than vice versa”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii-05",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+      "stems": [
+        "Co wyróżnia Annales mettenses priores w opisie przygotowania władców do rządów?"
+      ],
+      "correct": [
+        "podkreślają rolę kobiet rodu w ich kształceniu"
+      ],
+      "distractors": [
+        "przypisują wychowanie wyłącznie mnichom",
+        "pomijają całkowicie młodość władców",
+        "twierdzą, że władcy kształcili się w Bizancjum",
+        "wychowanie powierzają wyłącznie wojownikom",
+        "przedstawiają władców jako analfabetów",
+        "podkreślają rolę papieży w ich wychowaniu"
+      ],
+      "explanation": "Begga uczy syna Pepina II obowiązków władcy i wspiera go po zabójstwie męża; ciotka Gertruda, opatka Nivelles, dba o jego wykształcenie religijne. Temat edukacji książąt powraca w dalszych partiach.",
+      "sourceExcerpt": "„The account of the preparation of Pippin II… refers as a matter of course to the crucial contribution of the women of the family.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii-06",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+      "stems": [
+        "Która bitwa (687) dała Pepinowi II przywództwo nad wszystkimi Frankami?"
+      ],
+      "correct": [
+        "bitwa pod Tertry"
+      ],
+      "distractors": [
+        "bitwa pod Poitiers",
+        "bitwa pod Roncesvalles",
+        "bitwa w górach Süntel",
+        "bitwa pod Tolbiac",
+        "bitwa pod Vouillé",
+        "bitwa nad rzeką Lech"
+      ],
+      "explanation": "Pod Tertry Pepin II, majordom Austrazji, pokonał króla Neustrii Teuderyka III; Annales mettenses priores przedstawiają tę wojnę jako sprawiedliwą – przywracającą wygnańcom ich majątki.",
+      "sourceExcerpt": "„a heroic account of the battle of Tertry in 687”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii-07",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+      "stems": [
+        "Jakie źródła świadczą, że majordomowie Pipinidzi faktycznie dysponowali władzą królewską?"
+      ],
+      "correct": [
+        "listy Bonifacego, ich dokumenty i mennictwo"
+      ],
+      "distractors": [
+        "kroniki bizantyjskie i listy cesarza",
+        "kroniki arabskie z Kordoby",
+        "wyłącznie późne eposy rycerskie",
+        "inskrypcje z grobów w Rzymie",
+        "kapitularze wydane przez Merowingów",
+        "wyłącznie relacje Einharda"
+      ],
+      "explanation": "Bonifacy szukał u nich protekcji; zachowało się 37 dokumentów Pepina II i Karola Młota (więcej niż królewskich z tego okresu); majordomowie przywrócili centralną kontrolę nad biciem monet.",
+      "sourceExcerpt": "„The evidence is undoubtedly meagre, but it all supports an understanding of the power of the mayors as equivalent to that enjoyed by kings.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii-08",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+      "stems": [
+        "Jak Bonifacy oceniał znaczenie Karola Młota dla swojej misji?"
+      ],
+      "correct": [
+        "bez jego poparcia i lęku przed nim nic by nie zdziałał"
+      ],
+      "distractors": [
+        "uważał go za wroga misji i poganina",
+        "twierdził, że Karol przeszkadzał nawracaniu",
+        "nie wspominał go w żadnym liście",
+        "uważał, że misja zależy tylko od papieża",
+        "prosił papieża o jego ekskomunikę",
+        "nazywał go tyranem i uzurpatorem"
+      ],
+      "explanation": "W liście do biskupa Daniela z Winchesteru Bonifacy pisze, że bez wsparcia Karola Młota i strachu przed nim nie mógłby prowadzić pracy; list z 723 r. potwierdza objęcie go opieką przez „Carlus maior domus”.",
+      "sourceExcerpt": "„it would have been impossible to have done his work without the support of Charles Martel and the fear he inspired”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii-09",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+      "stems": [
+        "Czym wyróżniało się datowanie Concilium germanicum (742/743)?"
+      ],
+      "correct": [
+        "datowano je rokiem Wcielenia, bo nie było króla"
+      ],
+      "distractors": [
+        "datowano je według lat panowania cesarza",
+        "datowano je od założenia Rzymu",
+        "datowano je według pontyfikatu papieża",
+        "datowano je według lat rządów Bonifacego",
+        "datowano je od chrztu Chlodwiga",
+        "w ogóle nie miało daty"
+      ],
+      "explanation": "Synod zwołał Karloman, „dux et princeps Francorum”, i przewodniczył mu z Bonifacym – najsłynniejsze świadectwo przewodnictwa majordomów w sprawach Kościoła.",
+      "sourceExcerpt": "„dated not by a regnal year (for at that stage there was still no king) but by the year of the Incarnation”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii-10",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+      "stems": [
+        "Jaka zmiana w mennictwie Franków nastąpiła po latach 70. VII w.?"
+      ],
+      "correct": [
+        "przejście ze złotej monety na srebrny denar"
+      ],
+      "distractors": [
+        "przejście z miedzi na złote solidy",
+        "zakaz bicia monety przez majordomów",
+        "przyjęcie monety bizantyjskiej",
+        "zastąpienie monet sztabkami żelaza",
+        "wprowadzenie monety papierowej",
+        "powrót do barteru bez monety"
+      ],
+      "explanation": "Rewolucję srebrnego denara wiąże się z Ebroinem (Neustria); upowszechnił się z ekspansją Pepina II. Tańszy pieniądz sprzyjał lokalnym targom. Pepin III (754–755) ustalił cięższą monetę i wprowadził na nią imię króla.",
+      "sourceExcerpt": "„After that decade, gold coinage appears to have been abandoned in favour of silver.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii-11",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+      "stems": [
+        "Jaką tezę o przejściu od Merowingów do Karolingów stawia McKitterick?"
+      ],
+      "correct": [
+        "stopniowa – majordomowie naśladowali Merowingów"
+      ],
+      "distractors": [
+        "nastąpiła nagle, przez podbój zbrojny w 751 r.",
+        "Merowingowie byli silni aż do samego końca",
+        "Karolingowie wzorowali się na Bizancjum",
+        "przejęcie władzy narzucił Frankom papież",
+        "majordomowie odrzucili tradycje merowińskie",
+        "zmianę wymusili najeźdźcy arabscy"
+      ],
+      "explanation": "Wzorem dla majordomów byli siedemnastowieczni królowie Merowingów; prokarolińskie narracje wyolbrzymiały upadek Merowingów, by usprawiedliwić przejęcie. Ciągłość stylu władzy trwała od końca VII w., nie od 751 r.",
+      "sourceExcerpt": "„the models for the Pippinid mayors themselves had been the seventh-century Merovingian kings they served”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii-12",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+      "stems": [
+        "Co pozostaje sporne w wyniesieniu Pepina III na tron (ok. 751)?"
+      ],
+      "correct": [
+        "czy był namaszczony i czy pytano papieża"
+      ],
+      "distractors": [
+        "czy w ogóle został królem Franków",
+        "czy na pewno był synem Karola Młota",
+        "czy panował także w Akwitanii",
+        "czy Childeryk III był Merowingiem",
+        "czy koronacja odbyła się w Rzymie",
+        "czy był już wtedy chrześcijaninem"
+      ],
+      "explanation": "Kontynuator Fredegara pisze o konsekracji, Roczniki – o namaszczeniu przez biskupów w 751 i papieskim namaszczeniu synów w 754 r. Spór dotyczy prawowitości władzy Pepina i kroków, które ją wzmacniały.",
+      "sourceExcerpt": "„many of its details, not least whether the king was anointed or simply consecrated, and whether the pope’s opinion… was sought or offered, are disputed”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii-13",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+      "stems": [
+        "Co zrobił papież Stefan II w Saint-Denis w styczniu 754 r.?"
+      ],
+      "correct": [
+        "namaścił Pepina, jego żonę i synów"
+      ],
+      "distractors": [
+        "koronował Karola na cesarza Rzymian",
+        "ekskomunikował ostatniego Merowinga",
+        "założył tam pierwsze biskupstwo",
+        "przekazał Pepinowi Rawennę i Rzym",
+        "ochrzcił Widukinda i jego synów",
+        "ogłosił Pepina świętym"
+      ],
+      "explanation": "Namaszczenie Pepina, Bertrady oraz Karola i Karlomana miało ustanowić nową dynastię jako jedynych prawowitych władców; papież przybył, by szukać pomocy Franków przeciw Longobardom.",
+      "sourceExcerpt": "„the pope anointed Pippin and his wife Bertrada as well as his two sons Charles (Charlemagne) and Carloman”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii-14",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+      "stems": [
+        "Po co papież Stefan II przybył do państwa Franków w latach 753–754?"
+      ],
+      "correct": [
+        "by uzyskać pomoc Franków przeciw Longobardom"
+      ],
+      "distractors": [
+        "by ukoronować Pepina na cesarza",
+        "by uciec przed Arabami z Rzymu",
+        "by nawracać pogańskich Sasów",
+        "by rozsądzić spór Karola i Karlomana",
+        "by zawrzeć pokój z Bizancjum",
+        "by poświęcić katedrę w Akwizgranie"
+      ],
+      "explanation": "Wizyta była inicjatywą papieską; Liber pontificalis opisuje ceremoniał przyjęcia – m.in. wysłanie młodego Karola niemal sto mil na spotkanie papieża. To pierwsze pojawienie się Karola w źródłach.",
+      "sourceExcerpt": "„a papal initiative in order to seek Frankish assistance against the Lombards”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii-15",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+      "stems": [
+        "Co wiadomo o dzieciństwie Karola Wielkiego?"
+      ],
+      "correct": [
+        "niemal nic – nawet rok urodzenia jest niepewny"
+      ],
+      "distractors": [
+        "że wychował się na dworze w Bizancjum",
+        "że kształcił się w szkole Alkuina w Yorku",
+        "że był zakładnikiem u Longobardów",
+        "że od dziecka był przeznaczony na mnicha",
+        "że dzieciństwo opisał szczegółowo Einhard",
+        "że wychowywał go papież Stefan II"
+      ],
+      "explanation": "Urodził się zapewne w 747 lub 748 r.; Einhard przyznaje, że nie wie nic o jego młodości. Nie wiadomo, gdzie się kształcił – może na dworze, pod wpływem matki Bertrady i kapelanów.",
+      "sourceExcerpt": "„Next to nothing otherwise is known about Charlemagne’s childhood. His birth date is not certain”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii-16",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+      "stems": [
+        "Jak prawdopodobnie przygotowywano Karola i Karlomana do rządów?"
+      ],
+      "correct": [
+        "przez udział w zgromadzeniach i wyprawach ojca"
+      ],
+      "distractors": [
+        "przez naukę w szkole przy Lateranie",
+        "przez wieloletni pobyt w klasztorze",
+        "przez służbę na dworze cesarza Bizancjum",
+        "przez studia prawa rzymskiego w Rawennie",
+        "przez wychowanie u księcia Bawarii",
+        "nie przygotowywano ich wcale"
+      ],
+      "explanation": "Chłopcy towarzyszyli zapewne ojcu na dorocznych zgromadzeniach (Ver 755, Compiègne 757, Attigny 762), poznając sądownictwo, monetę i reformę Kościoła; Karol pierwszy raz ruszył z ojcem na wyprawę w 761 r.",
+      "sourceExcerpt": "„customary attendance at the annual assemblies was something Pippin required as part of the boys’ apprenticeship for rulership”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii-17",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+      "stems": [
+        "Co oznaczał wybór Saint-Denis na miejsce pochówku Pepina III (768)?"
+      ],
+      "correct": [
+        "ciągłość z Merowingami, którzy tam spoczywali"
+      ],
+      "distractors": [
+        "zerwanie z tradycją królów merowińskich",
+        "podporządkowanie się papieżowi w Rzymie",
+        "przeniesienie stolicy do Akwitanii",
+        "odrzucenie kultu świętych przez dynastię",
+        "pochówek obok cesarzy rzymskich",
+        "chęć ukrycia grobu przed wrogami"
+      ],
+      "explanation": "W Saint-Denis leżeli Dagobert I i Chlodwig II, a także Karol Młot; Pipinidzi „przejęli” merowińskiego świętego patrona. W jego święto (9 X 768) koronowano Karola i Karlomana.",
+      "sourceExcerpt": "„another manifestation of the continuities constructed by the Pippinids with their Merovingian predecessors”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii-18",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+      "stems": [
+        "Jak McKitterick ocenia stosunki Karola i Karlomana w latach 768–771?"
+      ],
+      "correct": [
+        "raczej współrządy; spór był krótki, a nie zaciekły"
+      ],
+      "distractors": [
+        "trwała otwarta wojna domowa między braćmi",
+        "Karloman był tylko namiestnikiem Karola",
+        "bracia nigdy się nie spotkali ani nie pisali",
+        "Karol uwięził brata w klasztorze",
+        "rządziła za nich matka Bertrada",
+        "podzielili państwo na dwa wrogie królestwa"
+      ],
+      "explanation": "Papież pisał do obu o „ich królestwie” (w liczbie pojedynczej); spór w Akwitanii (769) bracia uznali za zażegnany. Obraz zaciekłej rywalizacji to wytwór źródeł spisanych po śmierci Karlomana.",
+      "sourceExcerpt": "„It is going too far to assume that this brief quarrel is an indication of lasting and bitter rivalry between the two Frankish kings.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii-19",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+      "stems": [
+        "Skąd bierze się negatywny obraz Karlomana w źródłach?"
+      ],
+      "correct": [
+        "źródła powstały po jego śmierci i chwaliły Karola"
+      ],
+      "distractors": [
+        "Karloman sam spisał wyznanie swoich win",
+        "papieże stale potępiali go w listach",
+        "Karloman przeszedł na stronę Arabów",
+        "pochodzi z kronik longobardzkich",
+        "Karloman zabił brata Pepina Garbatego",
+        "opisy zachowały się w jego dokumentach"
+      ],
+      "explanation": "Większość relacji o latach 768–771 spisano lata później; list Cathwulfa (ok. 775) mówi o „podstępach brata”, od czego zaczyna się trend; Roczniki obniżają status Karlomana jeszcze przed 771 r.",
+      "sourceExcerpt": "„we should always, always, remember that the greater proportion of surviving narrative accounts of 768–71 are written some years after Carloman’s death”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii-20",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+      "stems": [
+        "Jak McKitterick ocenia rzekome małżeństwo Karola z córką Dezyderiusza?"
+      ],
+      "correct": [
+        "zapewne tylko je omawiano – sprzeciwił się papież"
+      ],
+      "distractors": [
+        "było długie i szczęśliwe, zakończone śmiercią żony",
+        "doprowadziło do sojuszu Franków z Longobardami",
+        "zawarto je w Rzymie z błogosławieństwem papieża",
+        "z tego związku urodził się Ludwik Pobożny",
+        "zawarł je w rzeczywistości Karloman",
+        "przyniosło Karolowi koronę longobardzką"
+      ],
+      "explanation": "Papież Stefan III gwałtownie potępił pomysł związku z „cuchnącym” ludem Longobardów. Relacja Einharda o ślubie i odprawieniu żony mogła być jego domysłem z lektury listów papieskich.",
+      "sourceExcerpt": "„It is far more likely that the alliance might have been discussed but got no farther, due primarily to the pope’s objections.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii-21",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+      "stems": [
+        "Dokąd po śmierci Karlomana (771) uciekła jego żona Gerberga z synami?"
+      ],
+      "correct": [
+        "do Italii, na dwór króla Dezyderiusza"
+      ],
+      "distractors": [
+        "do Bawarii, pod opiekę Tassila",
+        "do Akwitanii, do rodu Hunalda",
+        "do Konstantynopola, do Ireny",
+        "do Rzymu, pod opiekę papieża",
+        "do Saksonii, do Widukinda",
+        "do Anglii, na dwór Offy"
+      ],
+      "explanation": "Synowie Karlomana mogli być kartą w planach Dezyderiusza (miał nakłaniać papieża do ich namaszczenia). Po upadku Werony Gerberga poddała się Karolowi.",
+      "sourceExcerpt": "„Carloman’s wife Gerberga appears to have fled with her two small sons and a small entourage to Italy”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii-22",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+      "stems": [
+        "Kim była Hildegarda, żona Karola od 772 r.?"
+      ],
+      "correct": [
+        "Alemanką, matką m.in. Ludwika Pobożnego"
+      ],
+      "distractors": [
+        "córką króla Longobardów Dezyderiusza",
+        "bizantyjską księżniczką z dworu Ireny",
+        "Saską, siostrą Widukinda",
+        "Bawarką z rodu Agilolfingów",
+        "Frankijką, matką Pepina Garbatego",
+        "Akwitanką z rodu księcia Waifara"
+      ],
+      "explanation": "Córka alemańskiego hrabiego Geroda; w 11 lat małżeństwa urodziła dziewięcioro dzieci i zmarła w wieku ok. 25 lat. Ufundowała z Karolem Ewangelistarz Godescalca; pochowana w St Arnulf w Metzu.",
+      "sourceExcerpt": "„Hildegard was the daughter of the Suabian or Alemannian Count Gerold and Imma.”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii-23",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+      "stems": [
+        "Co charakteryzowało postępowanie Karola wobec małżeństw jego dzieci?"
+      ],
+      "correct": [
+        "niewielu pozwolił się ożenić – córki trzymał przy sobie"
+      ],
+      "distractors": [
+        "wydawał córki za królów sąsiednich ludów",
+        "żenił synów z księżniczkami bizantyjskimi",
+        "zostawił decyzje swoim żonom",
+        "żenił wszystkie dzieci bardzo wcześnie",
+        "zakazał małżeństw wyłącznie synom",
+        "wydawał córki za książąt saskich"
+      ],
+      "explanation": "Przed 814 r. ożenili się tylko Ludwik, Pepin z Italii i Bernard; wiele dzieci trafiło do kariery kościelnej lub klasztoru. Einhard tłumaczył to miłością do córek; raczej chodziło o unikanie komplikacji z rodami możnych.",
+      "sourceExcerpt": "„All this reflects a remarkable degree of patriarchal control exerted by Charlemagne over his progeny.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii-24",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+      "stems": [
+        "Jak McKitterick tłumaczy, że żony Karola pochodziły z mniej wpływowych rodów?"
+      ],
+      "correct": [
+        "krewni żon nie mogli oczekiwać awansu"
+      ],
+      "distractors": [
+        "wielkie rody odmawiały mu swych córek",
+        "Kościół zakazał mu poślubiania możnych",
+        "Karol szukał wyłącznie żon z Bizancjum",
+        "o wyborze żon decydowała jego matka",
+        "tylko takie kobiety znały łacinę",
+        "wymagało tego prawo salickie"
+      ],
+      "explanation": "Małżeństwa Karola nie były potężnymi sojuszami – być może celowo; jedynie brat Hildegardy, Gerold, zrobił karierę dzięki koligacji (namiestnik Bawarii).",
+      "sourceExcerpt": "„If he married women from respectable but politically unimportant families, the expectation of political advancement would presumably have been quite low.”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii-25",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+      "stems": [
+        "Co ustanowił Karol w 781 r. podczas pobytu w Rzymie?"
+      ],
+      "correct": [
+        "podkrólestwa Italii i Akwitanii dla małych synów"
+      ],
+      "distractors": [
+        "patriarchat w Akwizgranie dla Alkuina",
+        "nową stolicę cesarstwa w Rawennie",
+        "osobne królestwo dla Karola Młodszego",
+        "papieską kontrolę nad Bawarią",
+        "pierwsze biskupstwa w Saksonii",
+        "podział państwa między trzech synów"
+      ],
+      "explanation": "Czteroletni Pepin (Italia) i trzyletni Ludwik (Akwitania) zostali namaszczeni przez Hadriana I; Pepin (dotąd Karloman) otrzymał nowe imię przy chrzcie, a papież został ojcem chrzestnym.",
+      "sourceExcerpt": "„Pippin and Louis, then aged four and three respectively, were created the sub-kings of these regions”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii-26",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+      "stems": [
+        "Jaką więź z Karolem zyskał papież Hadrian I w 781 r.?"
+      ],
+      "correct": [
+        "duchowe pokrewieństwo przez chrzest Pepina"
+      ],
+      "distractors": [
+        "został jego zwierzchnikiem lennym",
+        "został opatem Saint-Denis",
+        "poślubił jego siostrę Gizelę",
+        "został jego kanclerzem i notariuszem",
+        "zyskał prawo wyboru jego następcy",
+        "został namiestnikiem Italii"
+      ],
+      "explanation": "Ojciec chrzestny dziecka stawał się „współojcem” (compater) rodzica; papieże i Karolingowie traktowali tę więź bardzo poważnie, przynajmniej w dyplomacji. Tassilo zyskał taką więź już w 772 r.",
+      "sourceExcerpt": "„This rite made Pope Hadrian the compater of Charlemagne, a tie of spiritual kinship that was taken very seriously”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii-27",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+      "stems": [
+        "Co otrzymywał Karol Młodszy na mocy Divisio regnorum (806)?"
+      ],
+      "correct": [
+        "rdzeń państwa: Francję, Saksonię, Fryzję"
+      ],
+      "distractors": [
+        "wyłącznie Akwitanię i Gaskonię",
+        "Italię i Bawarię z dostępem do Alp",
+        "tytuł cesarski bez żadnych ziem",
+        "tylko Saksonię jako nową marchię",
+        "Bretanię i marchię hiszpańską",
+        "nic – miał zostać mnichem"
+      ],
+      "explanation": "Ludwik dostał Akwitanię i Gaskonię, Pepin – Italię i Bawarię, a Karol resztę; każdy miał mieć drogę do Italii. Dokument zawiózł Einhard do Leona III, który go podpisał – całe ustalenie było bez precedensu.",
+      "sourceExcerpt": "„Essentially Charles was to inherit everything except the subkingdoms already created for his younger brothers”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii-28",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+      "stems": [
+        "Co zakazywał zaskakujący punkt 18 Divisio regnorum?"
+      ],
+      "correct": [
+        "zabijania i okaleczania wnuków bez prawego sądu"
+      ],
+      "distractors": [
+        "dalszych wojen z Sasami i Awarami",
+        "zawierania małżeństw z Longobardami",
+        "wstępowania synów do klasztorów",
+        "dzielenia królestwa po śmierci synów",
+        "płacenia trybutu Duńczykom",
+        "bicia monet przez synów"
+      ],
+      "explanation": "Żaden syn nie mógł skazać bratanka na śmierć, okaleczenie, oślepienie czy postrzyżyny bez sądu – trzeźwe uznanie realiów rodzinnych. Córki mogły wybrać brata, klasztor lub małżeństwo.",
+      "sourceExcerpt": "„none of his sons should cause any of Charlemagne’s grandsons/nephews… to be put to death, mutilated, blinded or tonsured against his will without lawful trial”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii-29",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+      "stems": [
+        "Co Divisio regnorum (806) mówi o przyszłości tytułu cesarskiego?"
+      ],
+      "correct": [
+        "nic – Karol traktował go jako swój osobisty"
+      ],
+      "distractors": [
+        "przekazywała go Karolowi Młodszemu",
+        "oddawała go papieżowi do decyzji",
+        "dzieliła go między trzech synów",
+        "przyznawała go Ludwikowi Pobożnemu",
+        "znosiła go po śmierci Karola",
+        "dawała go Bernardowi z Italii"
+      ],
+      "explanation": "Dopiero śmierć Pepina (810) i Karola Młodszego (811) sprawiła, że w 813 r. Ludwik został dziedzicem także tytułu cesarskiego; pełna ideologia cesarska rozwinęła się dopiero za Ludwika.",
+      "sourceExcerpt": "„Charlemagne initially regarded the imperial title as peculiar to him. The Divisio regnorum of 806… made no reference to the title being preserved”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii-30",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+      "stems": [
+        "Co dzielił testament Karola z 811 r., zachowany u Einharda?"
+      ],
+      "correct": [
+        "skarb – między kościoły, ubogich i dziedziców"
+      ],
+      "distractors": [
+        "władzę nad królestwem między synów",
+        "ziemie Saksonii między hrabiów",
+        "tytuł cesarski między wnuków",
+        "relikwie między biskupstwa Italii",
+        "zbrojownię między wodzów armii",
+        "dobra koronne między córki"
+      ],
+      "explanation": "Testament dzieli skarbiec, naczynia i księgi między kościoły 21 metropolii, ubogich i spadkobierców – podział przypomina kanoniczny podział dziesięciny. O władzy nie mówi nic. To pierwszy zachowany pozrzymski testament królewski.",
+      "sourceExcerpt": "„divided Charlemagne’s treasure and the precious objects in his household… for the benefit of the churches of the twenty-one ecclesiastical provinces of his empire, for the poor, and for his heirs”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii-31",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+      "stems": [
+        "Co stało się na zgromadzeniu w Akwizgranie we wrześniu 813 r.?"
+      ],
+      "correct": [
+        "Karol sam koronował Ludwika na cesarza"
+      ],
+      "distractors": [
+        "papież Leon III koronował Ludwika",
+        "Bernard został królem Franków",
+        "Karol abdykował i wstąpił do klasztoru",
+        "ogłoszono nowy podział na trzy królestwa",
+        "Ludwik został wyklęty przez ojca",
+        "Duńczycy uznali zwierzchnictwo Karola"
+      ],
+      "explanation": "Ludwik, jedyny żyjący syn Hildegardy, został wezwany z Akwitanii i ukoronowany przez ojca, aklamowany przez możnych. Rok wcześniej (812) Bernard, syn Pepina, został uznany królem Italii.",
+      "sourceExcerpt": "„Louis the Pious, was summoned to Aachen and crowned emperor by his father”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii-32",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+      "stems": [
+        "Jak McKitterick ocenia cele pierwszych wypraw Karola na Saksonię (od 772)?"
+      ],
+      "correct": [
+        "podbój i nawrócenie nie były celem od początku"
+      ],
+      "distractors": [
+        "od początku planował chrzest wszystkich Sasów",
+        "chciał zdobyć saskie kopalnie złota",
+        "działał wyłącznie na polecenie papieża",
+        "chciał osiedlić Franków w całej Saksonii",
+        "chodziło o wsparcie Duńczyków przeciw Sasom",
+        "była to od razu wojna religijna"
+      ],
+      "explanation": "Karol kontynuował wzór znany od Karola Młota i Pepina: najazdy, pokaz siły i trybut (np. 300 koni rocznie). Dopiero zaciekły opór pod wodzą Widukinda zmienił to w bezwzględny podbój trwający 32 lata.",
+      "sourceExcerpt": "„It is doubtful whether conquest of the Saxons, or even their conversion to Christianity, was the purpose from the beginning”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii-33",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+      "stems": [
+        "Co Karol zniszczył podczas pierwszej wyprawy na Saksonię (772)?"
+      ],
+      "correct": [
+        "Irminsul – saskie miejsce kultu"
+      ],
+      "distractors": [
+        "Paderborn – główny gród saski",
+        "Danevirke – wał na granicy duńskiej",
+        "Ring – siedzibę kagana Awarów",
+        "Pawię – stolicę Longobardów",
+        "Verden – miasto nad Wezerą",
+        "Reric – emporium handlowe"
+      ],
+      "explanation": "Karol zdobył Eresburg i zburzył Irminsul, znajdując tam wiele złota i srebra; annalista dodał opowieść o cudownym źródle wody dla wojska, by podkreślić Boże wsparcie.",
+      "sourceExcerpt": "„He captured the Eresburg and destroyed a Saxon holy place known as the Irminsul”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii-34",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+      "stems": [
+        "Czym wyróżnia się pierwszy kapitularz saski?"
+      ],
+      "correct": [
+        "nakazem przyjęcia chrztu pod karą śmierci"
+      ],
+      "distractors": [
+        "łagodnym uznaniem saskiego prawa plemiennego",
+        "zakazem budowy kościołów w Saksonii",
+        "zwolnieniem Sasów z dziesięciny",
+        "nadaniem Sasom statusu sojuszników",
+        "ustanowieniem saskiego króla",
+        "zniesieniem kary śmierci"
+      ],
+      "explanation": "Wydany po rzezi w Verden (782) lub po poddaniu się Widukinda (785); drugi kapitularz saski z 797 r. był znacznie łagodniejszy.",
+      "sourceExcerpt": "„it is especially striking for its fierce insistence that the Saxons be baptized on pain of death”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii-35",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+      "stems": [
+        "Co nastąpiło w Verden w 782 r.?"
+      ],
+      "correct": [
+        "egzekucja tysięcy Sasów po klęsce Franków w Süntel"
+      ],
+      "distractors": [
+        "chrzest Widukinda z Karolem jako ojcem chrzestnym",
+        "zawarcie pokoju z Sasami i Duńczykami",
+        "założenie pierwszego biskupstwa w Saksonii",
+        "zwycięstwo Sasów nad armią Karola",
+        "zjazd z papieżem Leonem III",
+        "deportacja Sasów do Bawarii"
+      ],
+      "explanation": "Po klęsce frankijskiej armii w górach Süntel Karol kazał ściąć Sasów wydanych przez innych Sasów – „przerażający odwet”. Widukind uciekł do Normanów; poddał się i przyjął chrzest w 785 r.",
+      "sourceExcerpt": "„a severe defeat of a Frankish army at Süntel in 782 and Charlemagne’s horrifying reprisal”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii-36",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+      "stems": [
+        "Na jakie trzy główne grupy dzielili się Sasi (lista zakładników, Poeta Saxo)?"
+      ],
+      "correct": [
+        "Westfalów, Ostfalów i Angriwariów"
+      ],
+      "distractors": [
+        "Fryzów, Turyngów i Alamanów",
+        "Obodrytów, Wieletów i Serbów",
+        "Jutów, Anglów i Sasów wyspiarskich",
+        "Nordliudów, Duńczyków i Fryzów",
+        "Bawarów, Karantan i Awarów",
+        "Franków nadreńskich i salickich"
+      ],
+      "explanation": "Lista 37 saskich zakładników (802–805) dzieli ich na Westfalów, Ostfalów i ludzi z Engern; Sasi mieli niemal tylu wodzów, co okręgów, co tłumaczy, dlaczego wojny trwały tak długo.",
+      "sourceExcerpt": "„divided into three main groups, Westphalians, Osterliudi or Ostphalians, and Angariani/Engern”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii-37",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+      "stems": [
+        "Jak McKitterick charakteryzuje zajęcie królestwa Longobardów (773–774)?"
+      ],
+      "correct": [
+        "bardziej jako polityczny zamach stanu niż podbój"
+      ],
+      "distractors": [
+        "jako długą wojnę wyniszczającą Italię",
+        "jako zaproszenie Karola przez Longobardów",
+        "jako wojnę religijną z poganami",
+        "jako dziedziczenie po wymarłej dynastii",
+        "jako wspólną wyprawę z Bizancjum",
+        "jako podbój zakończony rzezią"
+      ],
+      "explanation": "Notariusze płynnie przeszli z datowania latami Dezyderiusza na lata Karola jako króla Longobardów; od 774 r. Karol tytułuje się królem Franków i Longobardów. Pełna konsolidacja zajęła jednak lata.",
+      "sourceExcerpt": "„the conquest of Lombardy has the character of a political coup d’état far more than one of aggressive conquest”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii-38",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+      "stems": [
+        "Co ułatwiło Karolowi przejęcie władzy w królestwie Longobardów?"
+      ],
+      "correct": [
+        "elekcyjna monarchia i frakcje wśród książąt"
+      ],
+      "distractors": [
+        "poparcie floty bizantyjskiej",
+        "śmierć Dezyderiusza przed wojną",
+        "masowe nawrócenie Longobardów",
+        "brak jakiegokolwiek wojska longobardzkiego",
+        "sojusz z Arabami z Hiszpanii",
+        "jednolite poparcie wszystkich książąt"
+      ],
+      "explanation": "Króla wybierano spośród książąt, co otwierało pole frakcjom; część Spoleto chciała poddać się papieżowi, Friuli i Benewent opierały się. Karol mógł się wpisać w te podziały.",
+      "sourceExcerpt": "„it was an essentially elective kingship… This left room for political factions and the promotion of the interests of rivals into which the Franks could insert themselves”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii-39",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+      "stems": [
+        "Czemu służyła notitia italica wydana przez Karola w Italii?"
+      ],
+      "correct": [
+        "ochronie własności i pozyskaniu ludności"
+      ],
+      "distractors": [
+        "wprowadzeniu w Italii prawa salickiego",
+        "nadaniu ziem papieżowi w Rzymie",
+        "nałożeniu nowego podatku wojennego",
+        "wypędzeniu wszystkich Longobardów",
+        "zakazowi handlu z Bizancjum",
+        "ustanowieniu Pepina królem"
+      ],
+      "explanation": "Unieważniała umowy zawarte pod przymusem lub z głodu, przywracała wolność tym, którzy oddali się w niewolę, dawała odszkodowania za szkody armii – praktyczna odpowiedź na skutki wojny i zaproszenie do zmiany lojalności.",
+      "sourceExcerpt": "„It aimed at correcting the abuses caused by war and providing legal security for people worried about their property”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii-40",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+      "stems": [
+        "Jaki był bezpośredni kontekst koronacji cesarskiej 800 r.?"
+      ],
+      "correct": [
+        "napaść na papieża Leona III i jego proces"
+      ],
+      "distractors": [
+        "śmierć cesarzowej Ireny w Konstantynopolu",
+        "zwycięstwo nad Awarami i zdobycie Ringu",
+        "podbój królestwa Longobardów",
+        "najazd Arabów na Rzym",
+        "żądanie Sasów, by Karol został cesarzem",
+        "śmierć papieża Hadriana I"
+      ],
+      "explanation": "Napadnięty przez wrogów Leon uciekł do Paderborn (799); Karol przybył do Rzymu, Leon złożył przysięgę oczyszczającą, a w Boże Narodzenie koronował Karola. Ceremonia była przygotowana – lud był gotów do aklamacji.",
+      "sourceExcerpt": "„The immediate context for this famous event was the squalid local politics of Rome.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii-41",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+      "stems": [
+        "Jak Roczniki z Lorsch (803) uzasadniały przyjęcie przez Karola tytułu cesarza?"
+      ],
+      "correct": [
+        "u Greków nie było cesarza, bo rządziła kobieta"
+      ],
+      "distractors": [
+        "papież miał prawo nadawać koronę cesarską",
+        "Karol pochodził od cesarzy rzymskich",
+        "Sasi i Awarowie uznali go za cesarza",
+        "tytuł odziedziczył po Karolu Młocie",
+        "żądali tego sami Grecy",
+        "tak rozkazał sen papieża"
+      ],
+      "explanation": "Imperium „żeńskie” Ireny oznaczało, że tytuł cesarski był nieobsadzony. Einhard twierdził, że Karol nie wszedłby do bazyliki, gdyby znał zamiar papieża – może topos pokory, może niechęć do roli papieża.",
+      "sourceExcerpt": "„it was due to the absence at that time of the name of emperor (nomen imperatoris) among the Greeks because they had female rule”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii-42",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+      "stems": [
+        "Kim był Tassilo III dla Karola Wielkiego?"
+      ],
+      "correct": [
+        "jego kuzynem – synem siostry Pepina III"
+      ],
+      "distractors": [
+        "jego bratem przyrodnim z drugiej żony",
+        "jego teściem, ojcem Hildegardy",
+        "jego synem z nieprawego łoża",
+        "obcym wodzem bez więzów krwi",
+        "jego wujem, bratem Karola Młota",
+        "jego zięciem, mężem Rotrudy"
+      ],
+      "explanation": "Matka Tassila, Chiltruda, była siostrą Pepina III; Tassilo został księciem Bawarii jako dziecko (748) z poparciem wuja. Panowanie Agilolfingów było stąd sprawą rodzinną.",
+      "sourceExcerpt": "„Their son Tassilo was born in 741”; „Charlemagne’s appropriation of the entire inheritance of his cousin Tassilo”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii-43",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+      "stems": [
+        "Jak zakończył się proces Tassila w Ingelheim (788)?"
+      ],
+      "correct": [
+        "wyrok śmierci zamieniono na klasztor"
+      ],
+      "distractors": [
+        "uniewinnieniem i powrotem do Bawarii",
+        "egzekucją Tassila i jego synów",
+        "wygnaniem do Bizancjum",
+        "uznaniem go królem Bawarii",
+        "mediacją papieża i pokojem",
+        "jego ucieczką do Awarów"
+      ],
+      "explanation": "Oskarżony m.in. o dezercję z 763 r. (harisliz) i sojusz z Awarami, Tassilo został skazany na śmierć; Karol z miłości do Boga i ze względu na pokrewieństwo pozwolił mu zostać mnichem. W 794 r. we Frankfurcie wyrzekł się wszelkich praw.",
+      "sourceExcerpt": "„condemned to death. This was commuted by Charlemagne… because Tassilo was his blood relation”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii-44",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+      "stems": [
+        "Co według McKitterick zdradzają usilne starania Franków o uzasadnienie aneksji Bawarii?"
+      ],
+      "correct": [
+        "że aneksja była w istocie niesprawiedliwa"
+      ],
+      "distractors": [
+        "że Bawarczycy sami poprosili o aneksję",
+        "że Tassilo był rzeczywiście zdrajcą",
+        "że papież sam planował zajęcie Bawarii",
+        "że aneksja była nieistotna politycznie",
+        "że Bawaria nigdy nie była samodzielna",
+        "że Frankowie nie znali prawa"
+      ],
+      "explanation": "Narracja Roczników jest skrajnie stronnicza; proces był pokazowy, a w 794 r. trzeba było jeszcze wymusić wyrzeczenie się praw – podporządkowanie Bawarii nie przebiegło tak gładko, jak twierdzą źródła.",
+      "sourceExcerpt": "„the extraordinary efforts made by the Franks to claim the annexation of Bavaria as a righteous and just conquest are an eloquent indication of its being precisely the opposite”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii-45",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+      "stems": [
+        "Czym wyróżniały się rokowania Karola z Duńczykami?"
+      ],
+      "correct": [
+        "odbywały się na równych prawach za Łabą"
+      ],
+      "distractors": [
+        "Duńczycy przybywali z hołdem do Akwizgranu",
+        "Duńczyków przyprowadzali pokonani wodzowie",
+        "prowadził je w imieniu Karola papież",
+        "kończyły się zawsze chrztem króla",
+        "Karol nigdy nie zawarł z nimi pokoju",
+        "Duńczycy płacili trybut Frankom"
+      ],
+      "explanation": "Inni władcy musieli przychodzić do Karola; Godofryd i jego następcy wymusili spotkania za Łabą z 12–16 możnymi z obu stron i przysięgi „według swego obyczaju” – znak siły Duńczyków.",
+      "sourceExcerpt": "„the Frankish annalist made no attempt to conceal the fact that legates of the Danes and of the Franks met in ways quite unparalleled”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii-46",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+      "stems": [
+        "Jak zdobyto słynny skarb Awarów z ich Ringu?"
+      ],
+      "correct": [
+        "dwoma niewielkimi rajdami (Eryk z Friuli, Pepin)"
+      ],
+      "distractors": [
+        "w wielkiej bitwie pod wodzą Karola",
+        "przez okup zapłacony przez kagana",
+        "jako posag za awarską księżniczkę",
+        "w wyniku oblężenia trwającego lata",
+        "przez zdradę bizantyjskiego posła",
+        "przez handel futrami z Awarami"
+      ],
+      "explanation": "Wielka wyprawa z 791 r. obyła się bez bitwy; skarb zdobył rajd Eryka z Friuli, a więcej łupów przywiózł Pepin – korzystając z wewnętrznych sporów Awarów. Atak przedstawiono jako chrześcijańską karę za krzywdy Kościoła.",
+      "sourceExcerpt": "„the seizing of the Avar treasure was the result of two small raiding forays”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii-47",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+      "stems": [
+        "Co wydarzyło się w 778 r. podczas powrotu Franków z Hiszpanii?"
+      ],
+      "correct": [
+        "zasadzka Basków w Pirenejach (Roncesvalles)"
+      ],
+      "distractors": [
+        "zwycięstwo nad kalifem w bitwie pod Kordobą",
+        "zdobycie Barcelony przez Ludwika",
+        "chrzest emira Saragossy",
+        "zawarcie sojuszu z Asturią",
+        "śmierć Karola Młodszego w bitwie",
+        "zdobycie Toledo i Walencji"
+      ],
+      "explanation": "Wyprawa była odpowiedzią na apel Ibn al-Arabiego; Roczniki przedstawiają ją jako sukces, ale Wersja poprawiona notuje klęskę, a Einhard wymienia poległego Rolanda. Pieśń o Rolandzie przerobiła to na starcie chrześcijaństwa z islamem.",
+      "sourceExcerpt": "„the disastrous ambush by Basques in the Pyrenees as the Frankish army returned home”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii-48",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+      "stems": [
+        "Jaką rolę odgrywała religia w polityce Karola wobec Hiszpanii?"
+      ],
+      "correct": [
+        "praktycznie żadnej – sprzymierzał się z muzułmanami"
+      ],
+      "distractors": [
+        "była głównym celem – walka z islamem",
+        "prowadził tam wyłącznie wyprawy krzyżowe",
+        "zakazał wszelkich kontaktów z muzułmanami",
+        "żądał chrztu od każdego sojusznika",
+        "przekazał sprawy Hiszpanii papieżowi",
+        "wspierał tylko chrześcijańską Asturię"
+      ],
+      "explanation": "Inaczej niż wobec Awarów, w Hiszpanii Karol lawirował między władcami muzułmańskimi i chrześcijańskimi; wspierał sojuszników w wewnętrznych walkach (np. Sadun w Barcelonie), z Kordobą zawarł pokój w 812 r.",
+      "sourceExcerpt": "„religion was used as an excuse for attacking the Avars, it appears not to have been a consideration in the various dealings Charlemagne had with the peoples of Spain”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii-49",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "2-pipinidzi-arnulfingowie-i-agilolfingowie-powstanie-dynastii",
+      "stems": [
+        "Jak McKitterick ocenia schemat „najpierw agresja, potem obrona” w panowaniu Karola?"
+      ],
+      "correct": [
+        "to uproszczenie – pacyfikacja granic trwała cały czas"
+      ],
+      "distractors": [
+        "jest w pełni trafny i potwierdzony",
+        "było odwrotnie – najpierw obrona, potem podbój",
+        "Karol nigdy nie prowadził wojen zaczepnych",
+        "Karol walczył wyłącznie z poganami",
+        "po 800 r. podbił jeszcze Anglię",
+        "wojny prowadzili tylko jego synowie"
+      ],
+      "explanation": "Bez wojen saskich zostaje szereg różnych przedsięwzięć: dokończenie Akwitanii, Italia, Hiszpania, Bawaria, Awarowie, tłumienie buntów. Bawaria i Saksonia były ostatnimi ziemiami trwale włączonymi; ekspansja sięgnęła granic ludów germańskich.",
+      "sourceExcerpt": "„It is an oversimplification to see these military activities as aggression succeeded by defence”",
+      "difficulty": 3,
+      "status": "ok"
+    }
+  ]
+}

@@ -1,0 +1,837 @@
+{
+  "bookId": "mckitterick-charlemagne",
+  "bookTitle": "Charlemagne: The Formation of a European Identity (R. McKitterick)",
+  "chapterId": "3-dwor-krolewski-the-royal-court",
+  "chapterTitle": "3. Dwór królewski (The royal court)",
+  "sourceHash": "13393115e1aac2017d320e5238539c0a22f72c01",
+  "questions": [
+    {
+      "id": "mckitterick-charlemagne-3-dwor-krolewski-the-royal-court-01",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "3-dwor-krolewski-the-royal-court",
+      "stems": [
+        "Co oznacza karolińska „topografia władzy”?"
+      ],
+      "correct": [
+        "sieć wielu ośrodków i pałaców w regionach"
+      ],
+      "distractors": [
+        "jedna stolica z urzędami jak w Rzymie",
+        "system twierdz na granicach państwa",
+        "podział państwa na księstwa plemienne",
+        "mapa dróg rzymskich odnowionych przez Karola",
+        "hierarchia biskupstw podległych papieżowi",
+        "rozmieszczenie mennic w miastach"
+      ],
+      "explanation": "Cechą rządów Karolingów była wielość ośrodków politycznych i administracyjnych oraz komunikacja między nimi – „wielki łańcuch pałaców”, których rangę podnosiła obecność króla lub prowadzenie jego spraw.",
+      "sourceExcerpt": "„A distinctive feature of Carolingian rule was the plurality of political and administrative centres and the maintenance of communications between these centres”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-3-dwor-krolewski-the-royal-court-02",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "3-dwor-krolewski-the-royal-court",
+      "stems": [
+        "Jaki tradycyjny obraz dworu Karola podważa McKitterick?"
+      ],
+      "correct": [
+        "wędrowny dwór, który osiadł w Akwizgranie ok. 794"
+      ],
+      "distractors": [
+        "dwór stale rezydujący w Paryżu od 768 r.",
+        "dwór przeniesiony na stałe do Rzymu po 800 r.",
+        "dwór, którym rządziła wyłącznie królowa",
+        "dwór złożony tylko z duchownych",
+        "dwór bez żadnych urzędników świeckich",
+        "dwór naśladujący we wszystkim Bizancjum"
+      ],
+      "explanation": "Dwór bywa widziany statycznie, przez pryzmat ostatnich lat Karola i wczesnych rządów Ludwika. Autorka bada osobno króla, dwór, pałace i notariuszy – i pokazuje, że model „całego dworu w drodze” jest błędny.",
+      "sourceExcerpt": "„The current perception of the court is of a single itinerant institution which eventually ‘settled at Aachen’ around 794.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-3-dwor-krolewski-the-royal-court-03",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "3-dwor-krolewski-the-royal-court",
+      "stems": [
+        "Dlaczego poezji dworskiej (Alkuin, Teodulf, Angilbert) nie można czytać jako opisu Akwizgranu?"
+      ],
+      "correct": [
+        "jest wyidealizowana i prawie nie nazywa miejsc"
+      ],
+      "distractors": [
+        "bo powstała dopiero w XII w.",
+        "bo opisuje wyłącznie dwór bizantyjski",
+        "bo została spisana w języku frankijskim",
+        "bo jej autorzy nigdy nie byli na dworze",
+        "bo dotyczy tylko spraw wojskowych",
+        "bo jest przekładem poezji arabskiej"
+      ],
+      "explanation": "Poematy dają różowy, stylizowany obraz rodziny, urzędników i kaplicy; jedyne nazwane miejsce to Akwizgran jako grób Karola w anonimowym Lamencie. Opis budowli w eposie paderborńskim dotyczy raczej Paderborn.",
+      "sourceExcerpt": "„these poems cannot give us much more than a rosy and stylized picture of a court setting; they cannot be read as descriptions of a specific location, let alone of Aachen”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-3-dwor-krolewski-the-royal-court-04",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "3-dwor-krolewski-the-royal-court",
+      "stems": [
+        "Jaki motyw rozwijają poemat Modoina i epos paderborński (Karolus magnus et Leo papa)?"
+      ],
+      "correct": [
+        "odnowienia Rzymu w „nowym Rzymie” Franków"
+      ],
+      "distractors": [
+        "upadku Rzymu i końca świata",
+        "wyższości Bizancjum nad Frankami",
+        "powrotu do pogańskich bogów Germanów",
+        "pokory i ubóstwa władcy",
+        "wędrówki Franków z Troi",
+        "potępienia wojen z Sasami"
+      ],
+      "explanation": "Modoin nazywa króla lub pałac caput orbis i mówi o odrodzeniu Rzymu; epos paderborński opisuje miasto, gdzie „drugi Rzym” rozkwita na nowo – z teatrem, forum, murami i łaźniami w wergiliańskim stylu.",
+      "sourceExcerpt": "„the rebirth and restoration of Rome in this new Rome of the Franks at the palace”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-3-dwor-krolewski-the-royal-court-05",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "3-dwor-krolewski-the-royal-court",
+      "stems": [
+        "Czym jest De ordine palatii?"
+      ],
+      "correct": [
+        "traktatem Hinkmara z Reims opartym na Adalhardzie"
+      ],
+      "distractors": [
+        "kapitularzem Karola o dyscyplinie w pałacu",
+        "żywotem Karola pióra Notkera Jąkały",
+        "zbiorem listów Alkuina pisanych do Karola",
+        "kroniką budowy pałacu w Akwizgranie",
+        "spisem dóbr królewskich z początku IX w.",
+        "poematem Teodulfa o życiu na dworze"
+      ],
+      "explanation": "Hinkmar przedstawił go młodemu Karlomanowi; część I to „zwierciadło władcy”, część II opisuje pałac i administrację, rzekomo według libellus Adalharda z Corbie, kuzyna Karola. Podobieństwa do Statutów Adalharda uwiarygodniają ten rodowód.",
+      "sourceExcerpt": "„The De ordine palatii was presented by Hincmar, archbishop of Reims (845–82) to the young King Carloman of the west Franks, in 882.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-3-dwor-krolewski-the-royal-court-06",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "3-dwor-krolewski-the-royal-court",
+      "stems": [
+        "Kto według De ordine palatii był najważniejszą osobą na dworze?"
+      ],
+      "correct": [
+        "kapelan – biskup zwolniony z obowiązku rezydencji"
+      ],
+      "distractors": [
+        "hrabia pałacowy jako najwyższy sędzia",
+        "seneszal dowodzący armią królewską",
+        "podczaszy zarządzający piwnicami",
+        "kanclerz będący świeckim możnym",
+        "królowa jako regentka w imieniu syna",
+        "marszałek odpowiadający za stajnie"
+      ],
+      "explanation": "Kapelan (u Hinkmara apocrisiarius) doradzał królowi i kierował kaplicą oraz całym duchowieństwem pałacu. Pozwolenie na nieobecność w diecezji wynikało z kanonu soboru w Serdyce; potwierdza to sprawa Hildebolda z Kolonii we Frankfurcie (794).",
+      "sourceExcerpt": "„The leading person at court was the chaplain, described as usually a bishop licensed to be absent from his see by the pope”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-3-dwor-krolewski-the-royal-court-07",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "3-dwor-krolewski-the-royal-court",
+      "stems": [
+        "Dlaczego, według De ordine palatii, urzędników dobierano z różnych regionów?"
+      ],
+      "correct": [
+        "by każdy region czuł, że ma dostęp do pałacu"
+      ],
+      "distractors": [
+        "by zapobiec spiskom krewnych królowej",
+        "by każdy region płacił ich pensje",
+        "by urzędnicy znali wszystkie dialekty łaciny",
+        "by ograniczyć wpływy papieża na dworze",
+        "bo tak nakazywało prawo salickie",
+        "by łatwiej prowadzić wojny w regionach"
+      ],
+      "explanation": "Ludzie widzieli, że członkowie ich rodzin lub regionu mają miejsce w pałacu – to ułatwiało dostęp. Gdzie indziej Hinkmar podkreśla tylko cnoty urzędników, co wskazuje na praktyczny tekst Adalharda.",
+      "sourceExcerpt": "„the people ‘recognized that members of their own families or inhabitants of their own region had a place in the palace’”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-3-dwor-krolewski-the-royal-court-08",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "3-dwor-krolewski-the-royal-court",
+      "stems": [
+        "Kto w pałacu rozstrzygał spory przynoszone z całego królestwa?"
+      ],
+      "correct": [
+        "hrabia pałacowy (comes palatii)"
+      ],
+      "distractors": [
+        "kapelan pałacowy",
+        "seneszal (senescalcus)",
+        "podczaszy (buticularius)",
+        "komornik (camerarius)",
+        "marszałek (comes stabuli)",
+        "kwatermistrz (mansionarius)"
+      ],
+      "explanation": "Potwierdzają to dokumenty sądowe, np. z Düren (775, hrabia Anselm), Thionville (ok. 782) i Akwizgranu (812, Amalryk) – sprawy rozstrzygano w obecności króla, hrabiów i notariusza.",
+      "sourceExcerpt": "„it was the count of the palace who settled disputes which, although rising elsewhere, were brought to the palace for equitable decisions”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-3-dwor-krolewski-the-royal-court-09",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "3-dwor-krolewski-the-royal-court",
+      "stems": [
+        "Kto według De ordine palatii i Capitulare de villis zarządzał gospodarką wewnętrzną dworu?"
+      ],
+      "correct": [
+        "królowa wraz z komornikiem"
+      ],
+      "distractors": [
+        "kapelan wraz z notariuszami",
+        "hrabia pałacowy z sędziami",
+        "seneszal i marszałek dworu",
+        "biskup Kolonii jako kanclerz",
+        "najstarszy syn króla",
+        "opat Saint-Denis"
+      ],
+      "explanation": "Klauzula Capitulare de villis o kluczowej roli królowej w gospodarstwie „całkowicie potwierdza” opis z De ordine palatii; listy z poleceniami wysyłali zarówno król, jak i królowa.",
+      "sourceExcerpt": "„with the queen and the chamberlain in charge of the internal economy”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-3-dwor-krolewski-the-royal-court-10",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "3-dwor-krolewski-the-royal-court",
+      "stems": [
+        "Co reguluje Capitulare de villis?"
+      ],
+      "correct": [
+        "zarząd dobrami królewskimi na potrzeby króla"
+      ],
+      "distractors": [
+        "obowiązki biskupów wobec ubogich w diecezji",
+        "zasady wyboru opatów w królewskich klasztorach",
+        "kary dla Sasów za pogańskie obrzędy",
+        "organizację szkół katedralnych i klasztornych",
+        "ceny zboża na targach w miastach",
+        "podział łupów po zwycięskich wojnach"
+      ],
+      "explanation": "Szczegółowo opisuje rolnictwo, rzemiosło i ludzi w dobrach; co roku na Boże Narodzenie należało przesłać królowi spis plonów i wyrobów. Wille miały być w pełni wyposażone na przyjazd króla, a nadwyżki (np. ryby) sprzedawane, gdy nie przybył.",
+      "sourceExcerpt": "„This long and detailed account of how the royal estates for the king’s own use are to be managed”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-3-dwor-krolewski-the-royal-court-11",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "3-dwor-krolewski-the-royal-court",
+      "stems": [
+        "Kto wg Capitulare de villis miał zapewniać utrzymanie wysłannikom królewskim (missi)?"
+      ],
+      "correct": [
+        "hrabiowie – missi nie mogli kwaterować w willach króla"
+      ],
+      "distractors": [
+        "zarządcy dóbr królewskich w każdej willi",
+        "okoliczni chłopi w ramach kwaterunku",
+        "klasztory, które musiały ich żywić",
+        "sam król z prywatnego skarbca",
+        "kupcy z miast, przez które przejeżdżali",
+        "nikt – missi sami się utrzymywali"
+      ],
+      "explanation": "Dobra królewskie służyły wyłącznie królowi (chyba że król lub królowa zezwolili); missi zaopatrywali hrabiowie, jak dotąd. Podobnie stanowi kapitularz z Herstal (779). Żadne źródło nie wspomina o kwaterunku u ludności.",
+      "sourceExcerpt": "„forbidding the king’s missi and their retinues… to lodge in the royal villae, for it is the counts who are to continue to supply the missi”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-3-dwor-krolewski-the-royal-court-12",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "3-dwor-krolewski-the-royal-court",
+      "stems": [
+        "W jakim kontekście McKitterick najchętniej umieszcza powstanie pierwotnego tekstu Adalharda o pałacu?"
+      ],
+      "correct": [
+        "przy tworzeniu dworów podkrólestw w 781 r."
+      ],
+      "distractors": [
+        "po śmierci Karola, za Ludwika Pobożnego",
+        "przy koronacji cesarskiej w 800 r.",
+        "w czasie wojny domowej w 840 r.",
+        "po podboju Saksonii w 804 r.",
+        "przed objęciem władzy przez Pepina III",
+        "w czasie synodu we Frankfurcie"
+      ],
+      "explanation": "Tekst mógł być wzorem dla zakładania nowych instytucji – dworów Pepina w Italii i Ludwika w Akwitanii. Opisuje podróżującego króla, a nie wędrowny dwór, co pasuje do lat 80. VIII w. lepiej niż do 810 r.",
+      "sourceExcerpt": "„This too would fit what we know of 781 far better than 810.”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-3-dwor-krolewski-the-royal-court-13",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "3-dwor-krolewski-the-royal-court",
+      "stems": [
+        "Dlaczego, według Einharda, Karol zbudował pałac w Akwizgranie?"
+      ],
+      "correct": [
+        "z powodu gorących źródeł i kąpieli"
+      ],
+      "distractors": [
+        "bo leżał w samym środku imperium",
+        "bo tak nakazał mu papież Leon III",
+        "bo był tam pochowany jego ojciec",
+        "bo tam przyszedł na świat",
+        "bo odkryto tam złoża srebra",
+        "bo było to miasto biskupie"
+      ],
+      "explanation": "Einhard: Karol lubił pływać, zapraszał do kąpieli synów, możnych i przyjaciół – bywało ich do stu. Z jego relacji wynika też, że rdzeń dworu był niewielki.",
+      "sourceExcerpt": "„He enjoyed the hot springs and, for this reason, so Einhard claims, Charlemagne built his palace at Aachen”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-3-dwor-krolewski-the-royal-court-14",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "3-dwor-krolewski-the-royal-court",
+      "stems": [
+        "Co do obrazu dworu dodał Notker Balbulus w Gesta Karoli?"
+      ],
+      "correct": [
+        "anegdoty o urzędnikach strzegących dostępu do króla"
+      ],
+      "distractors": [
+        "dokładny spis dochodów królewskiego skarbu",
+        "teksty kapitularzy wydanych w pałacu",
+        "listę wszystkich notariuszy Karola",
+        "opisy bitew stoczonych przez Karola",
+        "kronikę budowy kaplicy rok po roku",
+        "relację naocznego świadka koronacji 800"
+      ],
+      "explanation": "Notker (dla Karola Grubego) opisał gości przechodzących przez kolejnych urzędników, dwór pełen biskupów, opatów i wojowników oraz zainteresowanie Karola liturgią – nikt nie śmiał śpiewać w chórze, jeśli nie umiał czytać i śpiewać.",
+      "sourceExcerpt": "„with a hierarchy of officials to be confronted one after the other before any visitor was finally admitted to the royal presence”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-3-dwor-krolewski-the-royal-court-15",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "3-dwor-krolewski-the-royal-court",
+      "stems": [
+        "Komu Akwizgran zawdzięcza swoją centralną rolę w ideologii karolińskiej?"
+      ],
+      "correct": [
+        "głównie Ludwikowi Pobożnemu i jego następcom"
+      ],
+      "distractors": [
+        "Pepinowi III, który uczynił go stolicą",
+        "papieżowi Leonowi III i jego bulli",
+        "Karolowi Młotowi po bitwie pod Poitiers",
+        "cesarzom bizantyjskim, którzy go uznali",
+        "Merowingom, którzy tam rezydowali",
+        "Karolowi od pierwszego roku panowania"
+      ],
+      "explanation": "Akwizgranu nie wymienia nawet Divisio regnorum (806); to źródła z czasów Ludwika czynią z niego ośrodek władzy (tam zbierała się większość jego zgromadzeń). Nithard (ok. 844) nazwał go sedes prima Franków.",
+      "sourceExcerpt": "„All the indications are that Aachen’s central role in Carolingian political ideology is primarily due to Louis the Pious and his heirs”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-3-dwor-krolewski-the-royal-court-16",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "3-dwor-krolewski-the-royal-court",
+      "stems": [
+        "Kiedy Karol rzeczywiście przebywał w Akwizgranie niemal stale?"
+      ],
+      "correct": [
+        "dopiero w ostatnich kilku latach życia"
+      ],
+      "distractors": [
+        "od pierwszego roku panowania (768)",
+        "od koronacji cesarskiej w 800 r.",
+        "przez całe lata 70. VIII w.",
+        "od synodu we Frankfurcie w 794 r.",
+        "tylko w latach wojen saskich",
+        "nigdy – był tam wyłącznie zimą"
+      ],
+      "explanation": "Akwizgran służył coraz częściej jako pałac zimowy (od Bożego Narodzenia do Wielkanocy); w latach 804–814 Karol spędzał tam ok. dwóch trzecich czasu, a w ostatnich czterech latach prawie cały – co może wynikać z wieku, nie z ideologii.",
+      "sourceExcerpt": "„only in the last four years of Charlemagne’s life, and possibly as much to do with advancing age as any political ideology, was there any degree of stability at Aachen”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-3-dwor-krolewski-the-royal-court-17",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "3-dwor-krolewski-the-royal-court",
+      "stems": [
+        "Która budowla Akwizgranu miała największe znaczenie?"
+      ],
+      "correct": [
+        "kaplica NMP – ośrodek reformy liturgicznej"
+      ],
+      "distractors": [
+        "mennica bijąca złote solidy",
+        "twierdza z kamiennymi murami",
+        "katedra biskupa Akwizgranu",
+        "amfiteatr dla igrzysk dworskich",
+        "biblioteka publiczna dla uczonych",
+        "port rzeczny na Mozie"
+      ],
+      "explanation": "Einhard wymienia w Akwizgranie tylko kościół NMP; Karol Łysy, fundując kościół w Compiègne, naśladował „kaplicę dziadka”. Kaplica była wyjątkowa jako centrum reformy liturgii dla całego imperium.",
+      "sourceExcerpt": "„Aachen was distinctive… for the functioning of its chapel as the centre of liturgical reform for the empire”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-3-dwor-krolewski-the-royal-court-18",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "3-dwor-krolewski-the-royal-court",
+      "stems": [
+        "Jakie wzory dostrzega się w architekturze kaplicy w Akwizgranie?"
+      ],
+      "correct": [
+        "San Vitale w Rawennie, Lateran, aulę w Trewirze"
+      ],
+      "distractors": [
+        "gotyckie katedry z północnej Francji",
+        "meczety Kordoby i Damaszku",
+        "świątynie greckie z Akropolu w Atenach",
+        "drewniane kościoły ze Skandynawii",
+        "romańskie opactwa w Burgundii",
+        "pałace królów Persji Sasanidów"
+      ],
+      "explanation": "Wymienia się też Santa Sophia w Benewencie i Konstantynopol. Bogactwo i eklektyzm wystroju (antyczne spolia, porfirowe kolumny, brązowe drzwi, posąg Teodoryka z Rawenny) świadczą o symbolicznych ambicjach.",
+      "sourceExcerpt": "„the influence of other royal, papal and imperial buildings in Rome (the Lateran palace), Ravenna (San Vitale)… Trier (the Constantinian basilica)”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-3-dwor-krolewski-the-royal-court-19",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "3-dwor-krolewski-the-royal-court",
+      "stems": [
+        "Czym pałace Karola różniły się od zamków walijskich Edwarda I?"
+      ],
+      "correct": [
+        "nie miały umocnień – miały imponować, nie straszyć"
+      ],
+      "distractors": [
+        "były znacznie mniejsze i całe drewniane",
+        "stały wyłącznie na szczytach gór",
+        "służyły głównie jako więzienia",
+        "otaczały je podwójne mury z basztami",
+        "nie miały żadnych kaplic ani kościołów",
+        "budowano je w całości z cegły"
+      ],
+      "explanation": "Bogate materiały, rzeźba, malowidła i naczynia; zwykle aula na wzór późnorzymski (jak aula Konstantyna w Trewirze) i kaplica. Wiele pałaców szybko stało się zalążkami miast, targów i ośrodków religijnych.",
+      "sourceExcerpt": "„they were not designed to cow the inhabitants of the surrounding region, for they were not fortified”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-3-dwor-krolewski-the-royal-court-20",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "3-dwor-krolewski-the-royal-court",
+      "stems": [
+        "Kogo przedstawiały malowidła w auli w Ingelheim obok Karola Młota, Pepina i Karola?"
+      ],
+      "correct": [
+        "cesarzy Augusta, Konstantyna i Teodozjusza"
+      ],
+      "distractors": [
+        "apostołów Piotra i Pawła",
+        "królów Dawida i Salomona",
+        "Chlodwiga i Dagoberta",
+        "papieży Grzegorza Wielkiego i Leona",
+        "Aleksandra i Hannibala jako wzory",
+        "Romulusa i Remusa jako przodków"
+      ],
+      "explanation": "Według Ermolda Czarnego Frankowie mieli „kontynuować czyny cezarów”; na ścianach bocznych władcy starożytni (Ninus, Cyrus, Aleksander, Hannibal) jako przestroga przed pychą – ilustrowana historia świata wg Orozjusza.",
+      "sourceExcerpt": "„The rulers chosen to rank beside Charles Martel, Pippin III and Charlemagne in the apse of the aula are the Roman emperors Augustus, Constantine and Theodosius.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-3-dwor-krolewski-the-royal-court-21",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "3-dwor-krolewski-the-royal-court",
+      "stems": [
+        "Który ośrodek źródła nazywają „urbs Karoli” – miastem Karola?"
+      ],
+      "correct": [
+        "Paderborn w Saksonii"
+      ],
+      "distractors": [
+        "Akwizgran nad Mozą",
+        "Ingelheim nad Renem",
+        "Nijmegen nad Waalem",
+        "Ratyzbonę nad Dunajem",
+        "Pawię w Italii",
+        "Frankfurt nad Menem"
+      ],
+      "explanation": "Nowe miasto w sercu podbitej Saksonii: zgromadzenia (777, 785), spotkanie z papieżem (799), bazylika konsekrowana przez Leona III, biskupstwo (805). To przeciwwaga dla przekonania o koncentracji na Akwizgranie.",
+      "sourceExcerpt": "„it is Paderborn which can be identified as the urbs Karoli mentioned in the Moselle annals”",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-3-dwor-krolewski-the-royal-court-22",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "3-dwor-krolewski-the-royal-court",
+      "stems": [
+        "Co szczególnego wiadomo o mennicach w czasach Karola Wielkiego?"
+      ],
+      "correct": [
+        "nie działały w pałacach – nawet w Akwizgranie"
+      ],
+      "distractors": [
+        "biły wyłącznie złote monety",
+        "znajdowały się tylko w Rzymie",
+        "kontrolowali je biskupi bez udziału króla",
+        "każdy hrabia bił własną monetę",
+        "działała tylko jedna, w Paryżu",
+        "biły monety z imieniem papieża"
+      ],
+      "explanation": "Karol odnowił państwowy monopol menniczy; po reformie 793/4 (cięższy denar) liczba mennic spadła z ponad 100 do ok. 40. Mennice działały w civitates i ośrodkach handlu między Loarą a Renem, a nie w pałacach.",
+      "sourceExcerpt": "„Yet Aachen does not appear to have been a mint site during the reign of Charlemagne.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-3-dwor-krolewski-the-royal-court-23",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "3-dwor-krolewski-the-royal-court",
+      "stems": [
+        "Jaki zarzut stawia McKitterick modelowi „królestwa wędrownego” (Reisekönigtum)?"
+      ],
+      "correct": [
+        "rzutuje wzór otoński wstecz, myląc króla z dworem"
+      ],
+      "distractors": [
+        "że całkowicie pomija rolę Kościoła",
+        "że opiera się wyłącznie na archeologii",
+        "że przecenia znaczenie pisma w rządach",
+        "że ignoruje istnienie dróg rzymskich",
+        "że wymyślili go dopiero sami Karolingowie",
+        "że dotyczy wyłącznie władców Bizancjum"
+      ],
+      "explanation": "Model Peyera zakłada, że z królem jechał cały dwór, że każde podróżowanie to instytucja i że średniowieczne rządy bez stolicy były prymitywną fazą – tymczasem sieć komunikacji Karola była rozległa i skuteczna.",
+      "sourceExcerpt": "„the understanding of itinerant rule as it manifests itself in the later tenth and the eleventh centuries has unfortunately been uncritically projected back onto the Carolingian period”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-3-dwor-krolewski-the-royal-court-24",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "3-dwor-krolewski-the-royal-court",
+      "stems": [
+        "Dlaczego ekonomiczne wyjaśnienie wędrówek króla nie pasuje do Karola?"
+      ],
+      "correct": [
+        "dobra królewskie były bardzo bogate"
+      ],
+      "distractors": [
+        "Karol nie posiadał żadnych dóbr ziemskich",
+        "żywność dowożono mu z Bizancjum",
+        "jedzenie dostarczały wyłącznie miasta",
+        "Karol nie jadał mięsa ani chleba",
+        "dwór żywił się tylko z łowów",
+        "wszystko kupowano od kupców arabskich"
+      ],
+      "explanation": "Obraz króla jak koczownika „wyjadającego” okolicę może pasować do ubogiej Saksonii Ottonów, ale nie do bogato uposażonych Karolingów z ich lasami i łowiskami. Ruchami króla rządziły cele polityczne i społeczne, nie potrzeba jedzenia.",
+      "sourceExcerpt": "„it does not make sense for the richly endowed early Carolingian rulers”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-3-dwor-krolewski-the-royal-court-25",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "3-dwor-krolewski-the-royal-court",
+      "stems": [
+        "W jakim celu Karol podróżował według McKitterick?"
+      ],
+      "correct": [
+        "na wojnę, na święta, na zgromadzenia i polowania"
+      ],
+      "distractors": [
+        "by objeżdżać każdą prowincję co roku",
+        "by osobiście zbierać podatki",
+        "by uciekać przed spiskowcami",
+        "by co miesiąc zmieniać stolicę",
+        "by odwiedzać wyłącznie klasztory",
+        "by handlować na jarmarkach"
+      ],
+      "explanation": "Wzór podróży nie tworzy systemu rządów przez fizyczną obecność; Karol rządził głównie z regionów Mozy–Mozeli i Renu–Menu, coraz bardziej z Akwizgranu. Do Italii, nad Loarę czy do Bawarii trafiał rzadko.",
+      "sourceExcerpt": "„The king travelled for specific purposes, to go to war, to honour a saint, to convene assemblies, and to go hunting”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-3-dwor-krolewski-the-royal-court-26",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "3-dwor-krolewski-the-royal-court",
+      "stems": [
+        "Jak McKitterick reinterpretuje miejsca wystawienia dokumentów królewskich?"
+      ],
+      "correct": [
+        "świadczą o pracy notariuszy, nie o obecności króla"
+      ],
+      "distractors": [
+        "dokładnie wyznaczają trasę króla",
+        "pokazują, gdzie król się urodził",
+        "wskazują stolice kolejnych prowincji",
+        "są w większości średniowiecznymi falsyfikatami",
+        "dowodzą, że król sam je pisał",
+        "wskazują miejsca jego bitew"
+      ],
+      "explanation": "Przykład 775 r.: dosłowne odczytanie wymagałoby zygzakowania tam i z powrotem setki kilometrów; bardziej prawdopodobne, że notariusze działali na miejscu w imieniu króla, a trasa była prosta: Quierzy – Düren – Saksonia – Thionville – Sélestat.",
+      "sourceExcerpt": "„it is much more likely that we are seeing in many, if not most, instances the activities of the king’s officials”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-3-dwor-krolewski-the-royal-court-27",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "3-dwor-krolewski-the-royal-court",
+      "stems": [
+        "Co oznacza formuła „ad vicem” w dokumentach Karola?"
+      ],
+      "correct": [
+        "notariusz działał w zastępstwie notariusza głównego"
+      ],
+      "distractors": [
+        "dokument wystawiono za życia ojca króla",
+        "dokument był kopią sporządzoną później",
+        "król był osobiście obecny przy akcie",
+        "akt dotyczył sprawy kościelnej",
+        "dokument był zwolniony z pieczęci",
+        "akt sporządzono na prośbę papieża"
+      ],
+      "explanation": "Np. „Wigbald ad vicem Hitherii recognovi” – Wigbald zatwierdził dokument w imieniu szefa notariuszy Hitheriusza. Autorka proponuje traktować to poważnie jako wskaźnik, że szefa nie było na miejscu.",
+      "sourceExcerpt": "„we should take the ad vicem note in the charters more seriously as an indication of a notary acting as a deputy”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-3-dwor-krolewski-the-royal-court-28",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "3-dwor-krolewski-the-royal-court",
+      "stems": [
+        "Dlaczego tak wiele zachowanych dokumentów Karola dotyczy Saint-Denis?"
+      ],
+      "correct": [
+        "bo archiwum opactwa wyjątkowo dobrze przetrwało"
+      ],
+      "distractors": [
+        "bo Karol nadawał wyłącznie temu opactwu",
+        "bo Saint-Denis było stolicą państwa",
+        "bo tam pracowała cała kancelaria",
+        "bo inne klasztory nie istniały",
+        "bo opaci fałszowali dokumenty",
+        "bo Karol tam się urodził"
+      ],
+      "explanation": "Obraz jest zniekształcony przez przypadki przetrwania archiwów (Saint-Denis, Hersfeld, Farfa, Prüm, kartularze Lorsch i Fuldy). Nadania Karola były rozproszone znacznie szerzej, niż sugerują zachowane dokumenty.",
+      "sourceExcerpt": "„this apparent preference for St Denis is more likely to be a consequence of the exceptional survival of documents from St Denis”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-3-dwor-krolewski-the-royal-court-29",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "3-dwor-krolewski-the-royal-court",
+      "stems": [
+        "Czym jest arenga w dokumencie królewskim?"
+      ],
+      "correct": [
+        "wstępnym uzasadnieniem i motywacją nadania"
+      ],
+      "distractors": [
+        "podpisem notariusza zatwierdzającym akt",
+        "pieczęcią króla odciśniętą w wosku",
+        "datą dzienną i rokiem panowania",
+        "monogramem z imieniem władcy",
+        "listą świadków aktu",
+        "inwokacją w postaci chrismonu"
+      ],
+      "explanation": "Po protokole (chrismon, imię i tytuł władcy, adres) następuje arenga, potem treść nadania; eschatokół zawiera signum, monogram i notę recognovi notariusza, a na końcu formuła datacyjna.",
+      "sourceExcerpt": "„The clauses known as the Arenga follow, in which a statement is made about the general motivation or reason for the grant.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-3-dwor-krolewski-the-royal-court-30",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "3-dwor-krolewski-the-royal-court",
+      "stems": [
+        "Co podkreślała formuła „actum … palatio publico” w dokumentach?"
+      ],
+      "correct": [
+        "jawny, publiczny charakter czynności prawnej"
+      ],
+      "distractors": [
+        "że dokument był tajny i tylko dla króla",
+        "że akt sporządzono w kościele",
+        "że król był wtedy na wyprawie",
+        "że dokument był tymczasowy",
+        "że wystawił go papież",
+        "że akt dotyczył wyłącznie pałacu"
+      ],
+      "explanation": "Akcent na publiczne załatwianie spraw (nie potajemnie) oddaje dostępność – przynajmniej w zasadzie – sprawiedliwości i hojności króla i jego urzędników; tylko czasem wskazuje na obecność króla.",
+      "sourceExcerpt": "„The stress is on the public transaction of legal business… Such publicness… is a characterization of the accessibility, in principle at least, of the king’s justice”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-3-dwor-krolewski-the-royal-court-31",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "3-dwor-krolewski-the-royal-court",
+      "stems": [
+        "Czy kreska w monogramie Karola (Vollziehungsstrich) dowodzi jego osobistego udziału?"
+      ],
+      "correct": [
+        "nie – tego nie da się dowieść"
+      ],
+      "distractors": [
+        "tak – zawsze kreślił ją osobiście",
+        "tak – dowodzi tego ślad jego palca",
+        "tak – stawiano ją tylko w jego obecności",
+        "nie – stawiał ją zawsze papież",
+        "tak – opisuje to De ordine palatii",
+        "nie – kreślili ją wyłącznie biskupi"
+      ],
+      "explanation": "Czasem kreska jest innym atramentem, ale w wielu dokumentach cały monogram pisano naraz. Monogram nie jest więc pewnym dowodem udziału króla w zatwierdzeniu dokumentu.",
+      "sourceExcerpt": "„There is no way of proving this.”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-3-dwor-krolewski-the-royal-court-32",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "3-dwor-krolewski-the-royal-court",
+      "stems": [
+        "Co sugeruje rozmieszczenie miejsc wystawiania dokumentów przez notariuszy?"
+      ],
+      "correct": [
+        "sieć notariuszy działających w różnych pałacach"
+      ],
+      "distractors": [
+        "jedną kancelarię, która nie opuszczała Akwizgranu",
+        "brak jakiejkolwiek kancelarii królewskiej",
+        "kancelarię prowadzoną przez papieża",
+        "notariuszy działających tylko w Italii",
+        "kancelarię wędrującą zawsze z całym dworem",
+        "dokumenty pisane wyłącznie przez klasztory"
+      ],
+      "explanation": "Notariusze byli rozdzieleni po pałacach lub wyruszali z bazy obsłużyć region; niektórzy towarzyszyli królowi (np. Genesius w Rzymie 800–801). Wiele codziennej administracji w imieniu króla działo się pod jego nieobecność.",
+      "sourceExcerpt": "„the charters reflect a network of palace notaries, possibly distributed among the various royal palaces”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-3-dwor-krolewski-the-royal-court-33",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "3-dwor-krolewski-the-royal-court",
+      "stems": [
+        "Jakie dokumenty dają rzadki wgląd w sądy odbywane w obecności króla?"
+      ],
+      "correct": [
+        "zapisy sporów rozstrzyganych przy hrabim pałacowym"
+      ],
+      "distractors": [
+        "nadania immunitetu dla klasztorów",
+        "zwolnienia z ceł nadawane kupcom",
+        "przywileje wolnego wyboru opata",
+        "listy papieży pisane do Karola",
+        "kapitularze przeznaczone dla missi",
+        "spisy dóbr sporządzane co roku"
+      ],
+      "explanation": "Te nieliczne akty (Longlier 771, Düren i Sélestat 775, Quierzy 781, Akwizgran 806 i 812) wymieniają zebranych hrabiów i wiernych i mówią, że król był w pałacu, by słuchać spraw i wymierzać sprawiedliwość.",
+      "sourceExcerpt": "„These charters are invaluable documents in affording rare glimpses of the king’s judicial hearings in the course of his travels”",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-3-dwor-krolewski-the-royal-court-34",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "3-dwor-krolewski-the-royal-court",
+      "stems": [
+        "Czym według McKitterick były zgromadzenia za Karola?"
+      ],
+      "correct": [
+        "okazją do zainscenizowania i zjednania zgody możnych"
+      ],
+      "distractors": [
+        "sądami nad królem, który musiał się tłumaczyć",
+        "wyłącznie przeglądami armii przed wojną",
+        "spotkaniami kupców na jarmarkach",
+        "synodami bez udziału świeckich",
+        "zebraniami, na których wybierano króla",
+        "spotkaniami, na które król nie przybywał"
+      ],
+      "explanation": "Za Christiną Pössel: zgromadzenia pozwalały władcy i możnym zarządzać konsensusem. Wymagały wielkiej logistyki – płaskiego terenu na obozy, wody, paszy, namiotów; Paderborn był tu wzorcowym „przestrzenią dyplomatyczną”.",
+      "sourceExcerpt": "„These assemblies… were occasions on which the ruler and his secular and ecclesiastical magnates could stage-manage and manipulate consent.”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-3-dwor-krolewski-the-royal-court-35",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "3-dwor-krolewski-the-royal-court",
+      "stems": [
+        "Jak McKitterick podsumowuje metodę rządzenia Karola?"
+      ],
+      "correct": [
+        "ruch, stałość i sieć urzędników działających za króla"
+      ],
+      "distractors": [
+        "rządy wyłącznie przez osobistą obecność króla",
+        "rządy z jednej stolicy na wzór Rzymu",
+        "przekazanie władzy biskupom i papieżowi",
+        "rządy przez książąt plemiennych",
+        "rządy wyłącznie siłą armii",
+        "brak jakiejkolwiek administracji"
+      ],
+      "explanation": "„Jak wielki węzeł kolejowy przesyłający ludzi po całym królestwie”. Z czasem, zwłaszcza od 802 r., rosła rola missi dominici i pisemnej komunikacji – rządy coraz mniej zależały od podróży króla.",
+      "sourceExcerpt": "„a combination of itinerancy and stability with a complex network of officials empowered to conduct business on his behalf”",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "mckitterick-charlemagne-3-dwor-krolewski-the-royal-court-36",
+      "bookId": "mckitterick-charlemagne",
+      "chapterId": "3-dwor-krolewski-the-royal-court",
+      "stems": [
+        "Co zrobił Karol w 802 r., by zmniejszyć potrzebę podróżowania władcy?"
+      ],
+      "correct": [
+        "rozszerzył uprawnienia i liczbę missi dominici"
+      ],
+      "distractors": [
+        "przeniósł stolicę do Rzymu",
+        "zlikwidował urząd hrabiego",
+        "oddał władzę synom w podkrólestwach",
+        "zakazał zgromadzeń możnych",
+        "zbudował sieć nowych twierdz",
+        "zniósł obowiązek służby wojskowej"
+      ],
+      "explanation": "Missi – wysłannicy króla kontrolujący hrabstwa i okręgi (missatica) – pozwalali rządzić bez fizycznej obecności króla; kluczowa stała się skuteczność urzędników i środków komunikacji.",
+      "sourceExcerpt": "„Charlemagne augmented the powers and numbers of the missi dominici, especially in 802, so that there would be less need for the king… to travel”",
+      "difficulty": 2,
+      "status": "ok"
+    }
+  ]
+}
