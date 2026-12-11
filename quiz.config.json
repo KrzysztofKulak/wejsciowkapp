@@ -245,10 +245,16 @@
       ]
     },
     {
-      "id": "historia-europy",
-      "title": "Historia Europy",
+      "id": "epoka-zelaza-w-europie",
+      "title": "Epoka żelaza w Europie",
       "books": [
-        "collis-european-iron-age",
+        "collis-european-iron-age"
+      ]
+    },
+    {
+      "id": "karol-wielki-i-karolingowie",
+      "title": "Karol Wielki i Karolingowie",
+      "books": [
         "mckitterick-charlemagne"
       ]
     }
@@ -262,8 +268,21 @@
         "wprowadzenie-do-psychologii-spolecznej",
         "podstawowe-umiejetnosci-psychologiczne",
         "biologiczne-podstawy-zachowan",
-        "angielski-b2",
-        "historia-europy"
+        "angielski-b2"
+      ]
+    },
+    {
+      "id": "okres-prahistoria-i-starozytnosc",
+      "title": "Prahistoria i starożytność",
+      "subjects": [
+        "epoka-zelaza-w-europie"
+      ]
+    },
+    {
+      "id": "okres-sredniowiecze",
+      "title": "Średniowiecze",
+      "subjects": [
+        "karol-wielki-i-karolingowie"
       ]
     }
   ],
@@ -292,7 +311,8 @@
       "title": "Historia",
       "icon": "🏛️",
       "subjects": [
-        "historia-europy"
+        "epoka-zelaza-w-europie",
+        "karol-wielki-i-karolingowie"
       ]
     }
   ]
