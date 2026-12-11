@@ -33,10 +33,13 @@ export type IndexChapter = { id: string; title: string; questionCount: number; i
 export type IndexBook = { id: string; title: string; chapters: IndexChapter[] };
 export type IndexExamSource = { bookId: string; chapterId: string; questionCount: number; imageCount?: number };
 /** `cheatsheet`: a markdown note exists at data/cheatsheets/_zaliczenia/<id>.md */
-export type IndexExam = { id: string; title: string; tag: string; questionCount: number; imageCount?: number; sources: IndexExamSource[]; cheatsheet?: boolean };
+/** `domain`: the „Dziedzina” the exam belongs to (from its sources' books). */
+export type IndexExam = { id: string; title: string; tag: string; questionCount: number; imageCount?: number; sources: IndexExamSource[]; cheatsheet?: boolean; domain?: string };
 export type IndexSubject = { id: string; title: string; books: string[] };
 export type IndexSemester = { id: string; title: string; subjects: string[] };
-export type Index = { books: IndexBook[]; exams?: IndexExam[]; subjects?: IndexSubject[]; semesters?: IndexSemester[] };
+/** „Dziedzina” – the widest category (Psychologia, Angielski…): a set of subjects with its own colour theme. */
+export type IndexDomain = { id: string; title: string; icon?: string; subjects: string[] };
+export type Index = { books: IndexBook[]; exams?: IndexExam[]; subjects?: IndexSubject[]; semesters?: IndexSemester[]; domains?: IndexDomain[] };
 
 export type Rng = () => number;
 

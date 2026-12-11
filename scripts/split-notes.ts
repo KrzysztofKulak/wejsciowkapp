@@ -15,6 +15,8 @@ export const config = JSON.parse(readFileSync(resolve(root, "quiz.config.json"),
   subjects?: { id: string; title: string; books: string[] }[];
   /** Level above subjects. Order here = display order. */
   semesters?: { id: string; title: string; subjects: string[] }[];
+  /** Widest level („Dziedziny”), switched in the app's top-right corner; each has its own colour theme. The first is the default. */
+  domains?: { id: string; title: string; icon?: string; subjects: string[] }[];
   bookHeading?: string;
   language: string;
   questionsPer1000Words: number;

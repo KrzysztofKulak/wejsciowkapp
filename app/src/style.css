@@ -299,3 +299,26 @@ footer { margin: 24px 0 8px; text-align: center; }
   .cat-bubble::before { bottom: -26px; border-top: 14px solid var(--line); }
   .cat-bubble::after { bottom: -21px; border-top: 13px solid var(--card); }
 }
+
+/* ---------- Domains („Dziedziny”): each switches the colour theme, so the change is unmistakable ---------- */
+:root[data-domain="angielski"] { --accent: #c62a47; --bg: #fbf3f4; --line: #ecd9dc; }
+:root[data-domain="historia"] { --accent: #a8650f; --bg: #faf5ec; --line: #eadfca; }
+@media (prefers-color-scheme: dark) {
+  :root[data-domain="angielski"] { --accent: #f2738a; --accent-ink: #2a0a12; --bg: #1a1113; --card: #241a1c; --line: #3a2a2d; }
+  :root[data-domain="historia"] { --accent: #e3a548; --accent-ink: #2a1a05; --bg: #18130c; --card: #221c14; --line: #3a3022; }
+}
+body { border-top: 5px solid var(--accent); transition: background-color 0.25s, border-color 0.25s; }
+.home-top { align-items: flex-start; flex-wrap: wrap; row-gap: 10px; }
+.home-title { display: flex; flex-direction: column; line-height: 1.25; }
+.home-title .title { font-size: 1.15rem; }
+.domains { display: flex; gap: 4px; padding: 3px; border-radius: 999px; background: var(--card); border: 1px solid var(--line); margin-left: auto; }
+.domain { border: 0; background: transparent; color: var(--text); padding: 6px 12px; border-radius: 999px; font: inherit; font-size: 0.9rem; font-weight: 600; cursor: pointer; white-space: nowrap; }
+.domain:hover { background: color-mix(in srgb, var(--accent) 10%, transparent); }
+.domain.active { background: var(--accent); color: var(--accent-ink); }
+.domain:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.empty-domain { text-align: center; padding: 28px 16px; }
+.empty-domain .empty-icon { font-size: 2.4rem; margin: 0 0 6px; }
+@media (max-width: 480px) {
+  .domains { margin-left: 0; width: 100%; justify-content: space-between; }
+  .domain { padding: 6px 8px; font-size: 0.85rem; flex: 1; }
+}

@@ -1,4 +1,31 @@
 {
+  "domains": [
+    {
+      "id": "psychologia",
+      "title": "Psychologia",
+      "icon": "🧠",
+      "subjects": [
+        "wprowadzenie-historia-i-wspolczesnosc",
+        "wprowadzenie-do-psychologii-spolecznej",
+        "podstawowe-umiejetnosci-psychologiczne",
+        "biologiczne-podstawy-zachowan"
+      ]
+    },
+    {
+      "id": "angielski",
+      "title": "Angielski",
+      "icon": "🇬🇧",
+      "subjects": [
+        "angielski-b2"
+      ]
+    },
+    {
+      "id": "historia",
+      "title": "Historia",
+      "icon": "🏛️",
+      "subjects": []
+    }
+  ],
   "semesters": [
     {
       "id": "semestr-1",
@@ -609,7 +636,8 @@
         }
       ],
       "imageCount": 49,
-      "cheatsheet": true
+      "cheatsheet": true,
+      "domain": "psychologia"
     },
     {
       "id": "wejsciowka-1-historia-i-wspolczesnosc",
@@ -643,7 +671,8 @@
           "questionCount": 31
         }
       ],
-      "cheatsheet": true
+      "cheatsheet": true,
+      "domain": "psychologia"
     },
     {
       "id": "wejsciowka-2-behawioryzm-psychologia-humanistyczna-i-poznawcza",
@@ -680,7 +709,8 @@
         }
       ],
       "imageCount": 7,
-      "cheatsheet": true
+      "cheatsheet": true,
+      "domain": "psychologia"
     },
     {
       "id": "wejsciowka-3-psychologia-spoleczna-stereotypy-i-relacje-miedzygrupowe",
@@ -694,7 +724,8 @@
           "questionCount": 75
         }
       ],
-      "cheatsheet": true
+      "cheatsheet": true,
+      "domain": "psychologia"
     }
   ]
 }

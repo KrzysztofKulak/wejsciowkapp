@@ -1,6 +1,6 @@
 import "./style.css";
 import { marked } from "marked";
-import type { Answered, ChapterFile, Index, IndexBook, IndexExam, Question, Rendered } from "./types";
+import type { Answered, ChapterFile, Index, IndexBook, IndexDomain, IndexExam, Question, Rendered } from "./types";
 import { LABELS, assembleOptions, mulberry32, randomSeed, sampleQuestions } from "./quiz";
 import { DEFAULT_ORAL_MODEL, ORAL_MODELS, isOralModel, type OralModel } from "./oral-models";
 import { NotesIndex, chunkMarkdown, type Chunk } from "./notes-search";
@@ -14,6 +14,7 @@ const LS_MISS = "wejsciowka.misses";
 const LS_API_KEY = "wejsciowka.apiKey"; // only when the user ticks "remember the key on this device"
 const LS_ORAL_N = "wejsciowka.oralCount";
 const LS_ORAL_MODEL = "wejsciowka.oralModel";
+const LS_DOMAIN = "wejsciowka.domain";
 /** `images`: include picture questions (masked diagrams); off unless the user ticks it. `hardcore`: one mistake ends the run. */
 type Selection = { chapters: string[]; exams?: string[]; count: number; weak: boolean; fun?: boolean; images?: boolean; hardcore?: boolean };
 
@@ -130,9 +131,17 @@ type CheatItem = { path: string; book: string; title: string };
  * Pan Mądraliński's library: every cheatsheet (chapters and exams) split into sections, plus the note quotes
  * kept with the questions. Built once, on first use (~100 small fetches, cached by the browser).
  */
-let notesIndexPromise: Promise<NotesIndex> | null = null;
-function loadNotesIndex(): Promise<NotesIndex> {
-  notesIndexPromise ??= (async () => {
+const notesIndexes = new Map<string, Promise<NotesIndex>>();
+/** The library of one domain (`ix` = the index filtered to it), built once per domain. */
+function loadNotesIndex(ix: Index, key: string): Promise<NotesIndex> {
+  if (!notesIndexes.has(key)) notesIndexes.set(key, buildNotesIndex(ix).catch((e) => {
+    notesIndexes.delete(key); // let the next attempt retry
+    throw e;
+  }));
+  return notesIndexes.get(key)!;
+}
+function buildNotesIndex(index: Index): Promise<NotesIndex> {
+  return (async () => {
     const chunks: Chunk[] = [];
     let sheet = 0;
     const jobs: Promise<void>[] = [];
@@ -156,11 +165,32 @@ function loadNotesIndex(): Promise<NotesIndex> {
       if (e.cheatsheet) jobs.push(loadCheatsheet(`_zaliczenia/${e.id}`).then((md) => void chunks.push(...chunkMarkdown(md, `Zaliczenie: ${e.title} (ściąga)`, `s${sheet++}-`))));
     await Promise.all(jobs);
     return new NotesIndex(chunks);
-  })().catch((e) => {
-    notesIndexPromise = null; // let the next attempt retry
-    throw e;
-  });
-  return notesIndexPromise;
+  })();
+}
+
+// ---------- domains („Dziedziny”) ----------
+/** The current domain: the stored one if it still exists, else the first. */
+function currentDomain(): IndexDomain | null {
+  const all = index.domains ?? [];
+  const id = lsGet<string>(LS_DOMAIN, "");
+  return all.find((d) => d.id === id) ?? all[0] ?? null;
+}
+/** The index restricted to one domain: its subjects, their books and semesters, and the exams of the domain. */
+function domainIndex(d: IndexDomain | null): Index {
+  if (!d) return index;
+  const first = index.domains?.[0]?.id;
+  const subjects = (index.subjects ?? []).filter((s) => d.subjects.includes(s.id));
+  const inSubject = new Set((index.subjects ?? []).flatMap((s) => s.books));
+  const bookIds = new Set(subjects.flatMap((s) => s.books));
+  // books outside every subject belong to the default (first) domain
+  if (d.id === first) for (const b of index.books) if (!inSubject.has(b.id)) bookIds.add(b.id);
+  return {
+    books: index.books.filter((b) => bookIds.has(b.id)),
+    subjects,
+    semesters: (index.semesters ?? []).map((sem) => ({ ...sem, subjects: sem.subjects.filter((id) => d.subjects.includes(id)) })).filter((sem) => sem.subjects.length),
+    exams: (index.exams ?? []).filter((e) => (e.domain ?? first) === d.id),
+    domains: index.domains,
+  };
 }
 
 // ---------- helpers ----------
@@ -213,10 +243,16 @@ const leaveSubview = () => (SUBVIEW_HASHES.includes(location.hash) ? history.bac
 function setupView(error?: string) {
   setKeys(null);
   inSubview = false;
-  const saved = lsGet<Selection>(LS_SEL, { chapters: [], count: 10, weak: false, fun: true });
-  const available = new Set(index.books.flatMap((b) => b.chapters.map((c) => `${b.id}/${c.id}`)));
+  const domain = currentDomain();
+  const domains = index.domains ?? [];
+  document.documentElement.dataset.domain = domain?.id ?? "";
+  const ix = domainIndex(domain);
+  // each domain remembers its own scope; the default domain keeps the original key, so nothing picked earlier is lost
+  const selKey = domain && domain.id !== domains[0]?.id ? `${LS_SEL}.${domain.id}` : LS_SEL;
+  const saved = lsGet<Selection>(selKey, { chapters: [], count: 10, weak: false, fun: true });
+  const available = new Set(ix.books.flatMap((b) => b.chapters.map((c) => `${b.id}/${c.id}`)));
   const selected = new Set(saved.chapters.filter((k) => available.has(k)));
-  const exams: IndexExam[] = index.exams ?? [];
+  const exams: IndexExam[] = ix.exams ?? [];
   const selectedExams = new Set((saved.exams ?? []).filter((id) => exams.some((e) => e.id === id)));
   const misses = lsGet<MissStats>(LS_MISS, {});
   const hasStats = Object.keys(misses).length > 0;
@@ -231,6 +267,10 @@ function setupView(error?: string) {
   const catBtn = h("button", { class: "secondary", onClick: () => showCatForm() }, "🐱 Pan Mądraliński") as HTMLButtonElement;
   catBtn.title = "Zapytaj kotka – odpowiada tylko na podstawie notatek";
   const catSlot = h("div", { class: "oral-slot" }, catBtn);
+  if (!ix.books.length) {
+    catBtn.disabled = true;
+    catBtn.title = "W tej dziedzinie nie ma jeszcze notatek";
+  }
   const weakChk = h("input", { type: "checkbox", checked: saved.weak && hasStats, disabled: !hasStats }) as HTMLInputElement;
   const funChk = h("input", { type: "checkbox", checked: saved.fun !== false }) as HTMLInputElement;
   const imgChk = h("input", { type: "checkbox", checked: saved.images === true }) as HTMLInputElement;
@@ -251,7 +291,7 @@ function setupView(error?: string) {
   function availableCount() {
     let n = 0;
     const img = imgChk.checked;
-    for (const b of index.books) for (const c of b.chapters) if (selected.has(`${b.id}/${c.id}`)) n += c.questionCount - (img ? 0 : c.imageCount ?? 0);
+    for (const b of ix.books) for (const c of b.chapters) if (selected.has(`${b.id}/${c.id}`)) n += c.questionCount - (img ? 0 : c.imageCount ?? 0);
     // exam questions that live in an already selected chapter are the same questions: count them once
     for (const e of exams)
       if (selectedExams.has(e.id))
@@ -276,7 +316,7 @@ function setupView(error?: string) {
     cheatBtn.title = cheats ? "" : "Zaznacz zakres, który ma ściągawkę";
     oralBtn.disabled = cheats === 0;
     oralBtn.title = cheats ? "Claude zada pytania otwarte z zaznaczonego materiału" : "Zaznacz zakres, który ma ściągawkę";
-    for (const b of index.books) {
+    for (const b of ix.books) {
       const all = b.chapters.every((c) => selected.has(`${b.id}/${c.id}`));
       const some = b.chapters.some((c) => selected.has(`${b.id}/${c.id}`));
       const inp = bookInputs.get(b.id)!;
@@ -304,7 +344,7 @@ function setupView(error?: string) {
   let lastCount = saved.count;
   function persist() {
     if (userTouchedRange && !range.disabled) lastCount = Number(range.value);
-    lsSet(LS_SEL, { chapters: [...selected], exams: [...selectedExams], count: lastCount, weak: weakChk.checked, fun: funChk.checked, images: imgChk.checked, hardcore: hardChk.checked });
+    lsSet(selKey, { chapters: [...selected], exams: [...selectedExams], count: lastCount, weak: weakChk.checked, fun: funChk.checked, images: imgChk.checked, hardcore: hardChk.checked });
   }
   hardChk.addEventListener("change", () => persist());
   weakChk.addEventListener("change", persist);
@@ -344,9 +384,9 @@ function setupView(error?: string) {
 
   /** Books grouped under subject headers (visual only: any books can still be selected together). */
   function scopeNodes(): Node[] {
-    const subjects = index.subjects ?? [];
-    if (!subjects.length) return index.books.map(bookNode);
-    const byId = new Map(index.books.map((b) => [b.id, b] as const));
+    const subjects = ix.subjects ?? [];
+    if (!subjects.length) return ix.books.map(bookNode);
+    const byId = new Map(ix.books.map((b) => [b.id, b] as const));
     const used = new Set<string>();
     // Subjects are collapsible and start collapsed; the badge shows how many chapters are selected inside.
     const group = (title: string, books: IndexBook[]) => {
@@ -381,9 +421,9 @@ function setupView(error?: string) {
       books.forEach((b) => used.add(b.id));
       if (books.length) subjectEls.set(sub.id, group(sub.title, books));
     }
-    const rest = index.books.filter((b) => !used.has(b.id));
+    const rest = ix.books.filter((b) => !used.has(b.id));
     const restEl = rest.length ? group("Inne", rest) : null;
-    const semesters = index.semesters ?? [];
+    const semesters = ix.semesters ?? [];
     if (!semesters.length) return [...subjectEls.values(), ...(restEl ? [restEl] : [])];
 
     // Semesters: level above subjects, collapsible, open by default (subjects inside start collapsed).
@@ -436,7 +476,7 @@ function setupView(error?: string) {
       chapterInputs.set(k, inp);
       return h("label", { class: "chk" }, inp, h("span", {}, c.title), countSpan(c.questionCount, c.imageCount));
     });
-    const open = b.chapters.some((c) => selected.has(`${b.id}/${c.id}`)) || index.books.length === 1;
+    const open = b.chapters.some((c) => selected.has(`${b.id}/${c.id}`)) || ix.books.length === 1;
     return h(
       "details",
       { class: "book", open },
@@ -454,7 +494,7 @@ function setupView(error?: string) {
         if (e.cheatsheet) items.push({ path: `_zaliczenia/${e.id}`, book: "Zaliczenie", title: e.title });
         else missing.push(e.title);
       }
-    for (const b of index.books)
+    for (const b of ix.books)
       for (const c of b.chapters)
         if (selected.has(`${b.id}/${c.id}`)) {
           if (c.cheatsheet) items.push({ path: `${b.id}/${c.id}`, book: b.title, title: c.title });
@@ -549,7 +589,7 @@ function setupView(error?: string) {
       lsSet(LS_ORAL_MODEL, model);
       if (remember.checked) lsSet(LS_API_KEY, key);
       else lsDel(LS_API_KEY);
-      catView(key, model);
+      catView(key, model, ix, domain?.id ?? "");
     }
   }
 
@@ -558,7 +598,7 @@ function setupView(error?: string) {
     const chosenExams = exams.filter((e) => selectedExams.has(e.id));
     const sel: Selection = { chapters, exams: chosenExams.map((e) => e.id), count: Number(range.value), weak: weakChk.checked, fun: funChk.checked, images: imgChk.checked, hardcore: hardChk.checked };
     const wanted = (q: Question) => q.status === "ok" && (sel.images || !q.image);
-    lsSet(LS_SEL, sel);
+    lsSet(selKey, sel);
     startBtn.disabled = true;
     startBtn.textContent = "Ładowanie…";
     try {
@@ -591,10 +631,26 @@ function setupView(error?: string) {
   }
 
   render(
-    h("div", { class: "topbar" }, h("span", { class: "title" }, "🧠 Wejściówka"), h("span", { class: "muted" }, `${index.books.reduce((n, b) => n + b.chapters.reduce((m, c) => m + c.questionCount, 0), 0)} pytań w bazie`)),
+    h("div", { class: "topbar home-top" },
+      h("div", { class: "home-title" },
+        h("span", { class: "title" }, `${domain?.icon ?? "🧠"} Wejściówka`),
+        h("span", { class: "muted" }, `${domain ? `${domain.title} · ` : ""}${ix.books.reduce((n, b) => n + b.chapters.reduce((m, c) => m + c.questionCount, 0), 0)} pytań w bazie`),
+      ),
+      domains.length > 1
+        ? h("div", { class: "domains", role: "tablist", "aria-label": "Dziedzina" },
+            ...domains.map((d) =>
+              h("button", {
+                class: `domain${d.id === domain?.id ? " active" : ""}`, role: "tab", "aria-selected": String(d.id === domain?.id), "data-domain": d.id,
+                onClick: () => { if (d.id !== domain?.id) { lsSet(LS_DOMAIN, d.id); setupView(); window.scrollTo(0, 0); } },
+              }, h("span", { "aria-hidden": "true" }, d.icon ?? ""), ` ${d.title}`),
+            ))
+        : "",
+    ),
     error ? h("p", { class: "error" }, error) : "",
-    h("div", { class: "searchbar" }, search),
-    h("div", { class: "card" }, h("h2", { style: "margin-top:0" }, "Zakres"), h("div", { class: "subjects" }, ...scopeNodes(), noMatch)),
+    ix.books.length ? h("div", { class: "searchbar" }, search) : "",
+    ix.books.length
+      ? h("div", { class: "card" }, h("h2", { style: "margin-top:0" }, "Zakres"), h("div", { class: "subjects" }, ...scopeNodes(), noMatch))
+      : h("div", { class: "card empty-domain" }, h("p", { class: "empty-icon", "aria-hidden": "true" }, domain?.icon ?? "📚"), h("p", { style: "margin:0" }, `W dziedzinie „${domain?.title ?? ""}” nie ma jeszcze materiałów.`), h("p", { class: "muted", style: "margin:4px 0 0" }, "Pojawią się tu, gdy dodamy pierwsze notatki.")),
     exams.length
       ? h("div", { class: "card" }, h("h2", { style: "margin-top:0" }, "Zaliczenia"), h("p", { class: "muted", style: "margin-top:-4px" }, "Pytania zebrane pod kątem konkretnego zaliczenia, niezależnie od źródła."), ...exams.map(examNode))
       : "",
@@ -655,7 +711,7 @@ async function cheatsheetView(items: CheatItem[], missing: string[]) {
 }
 
 /** Pan Mądraliński: the cat's latest line in a speech bubble, a question box, and the whole conversation below. */
-async function catView(apiKey: string, model: OralModel) {
+async function catView(apiKey: string, model: OralModel, ix: Index, domainKey: string) {
   setKeys(null);
   enterSubview("#madralinski");
   const bubble = h("div", { class: "cat-bubble", role: "status", "aria-live": "polite" });
@@ -674,7 +730,7 @@ async function catView(apiKey: string, model: OralModel) {
 
   let cat: import("./madralinski").Madralinski;
   try {
-    const [notes, { Madralinski }] = await Promise.all([loadNotesIndex(), import("./madralinski")]);
+    const [notes, { Madralinski }] = await Promise.all([loadNotesIndex(ix, domainKey), import("./madralinski")]);
     cat = new Madralinski(apiKey, model, notes);
   } catch (e) {
     say(h("p", { class: "error", style: "margin:0" }, `Nie udało się wczytać notatek: ${(e as Error).message}`));

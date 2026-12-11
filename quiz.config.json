@@ -193,5 +193,32 @@
         "angielski-b2"
       ]
     }
+  ],
+  "domains": [
+    {
+      "id": "psychologia",
+      "title": "Psychologia",
+      "icon": "🧠",
+      "subjects": [
+        "wprowadzenie-historia-i-wspolczesnosc",
+        "wprowadzenie-do-psychologii-spolecznej",
+        "podstawowe-umiejetnosci-psychologiczne",
+        "biologiczne-podstawy-zachowan"
+      ]
+    },
+    {
+      "id": "angielski",
+      "title": "Angielski",
+      "icon": "🇬🇧",
+      "subjects": [
+        "angielski-b2"
+      ]
+    },
+    {
+      "id": "historia",
+      "title": "Historia",
+      "icon": "🏛️",
+      "subjects": []
+    }
   ]
 }

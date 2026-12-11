@@ -81,7 +81,19 @@ for (const e of entries)
     if (img) ex.imageCount = (ex.imageCount ?? 0) + img;
     ex.sources.push({ bookId: e.bookId, chapterId: e.chapterId, questionCount: n, ...(img && { imageCount: img }) });
   }
+// Domains („Dziedziny”): subjects grouped into the widest categories. Books without a subject belong to the first (default) domain;
+// an exam belongs to the domain of its sources' books.
+const domainsCfg = config.domains ?? [];
+const domainOfSubject = new Map<string, string>();
+for (const d of domainsCfg) for (const s of d.subjects) domainOfSubject.set(s, d.id);
+const domainOfBook = (bookId: string) => {
+  const sub = subjectsCfg.find((s) => s.books.includes(bookId));
+  return (sub && domainOfSubject.get(sub.id)) ?? domainsCfg[0]?.id;
+};
+const domains = domainsCfg.map((d) => ({ id: d.id, title: d.title, ...(d.icon && { icon: d.icon }), subjects: d.subjects.filter((id) => subjects.some((s) => s.id === id)) }));
+for (const s of subjects) if (domainsCfg.length && !domainOfSubject.has(s.id)) console.warn(`WARN subject "${s.id}" has no domain in quiz.config.json → shown under „${domainsCfg[0].title}”`);
 exams.sort((a, b) => a.title.localeCompare(b.title, "pl"));
 for (const ex of exams) if (hasCheat("_zaliczenia", ex.id)) ex.cheatsheet = true;
-writeFileSync(resolve(root, "app/public/data/index.json"), JSON.stringify({ semesters, subjects, books, exams }, null, 2) + "\n");
-console.log(`index.json: ${books.length} book(s), ${books.reduce((n, b) => n + b.chapters.length, 0)} chapter(s), ${books.reduce((n, b) => n + b.chapters.reduce((m, c) => m + c.questionCount, 0), 0)} questions (${entries.reduce((n, e) => n + e.images, 0)} with pictures), ${semesters.length} semester(s), ${subjects.length} subject(s), ${exams.length} exam tag(s), ${books.reduce((n, b) => n + b.chapters.filter((c) => c.cheatsheet).length, 0) + exams.filter((e) => e.cheatsheet).length} cheatsheet(s)`);
+const examsOut = exams.map((ex) => (domainsCfg.length ? { ...ex, domain: domainOfBook(ex.sources[0].bookId) } : ex));
+writeFileSync(resolve(root, "app/public/data/index.json"), JSON.stringify({ ...(domains.length && { domains }), semesters, subjects, books, exams: examsOut }, null, 2) + "\n");
+console.log(`index.json: ${books.length} book(s), ${books.reduce((n, b) => n + b.chapters.length, 0)} chapter(s), ${books.reduce((n, b) => n + b.chapters.reduce((m, c) => m + c.questionCount, 0), 0)} questions (${entries.reduce((n, e) => n + e.images, 0)} with pictures), ${semesters.length} semester(s), ${subjects.length} subject(s), ${exams.length} exam tag(s), ${domains.length} domain(s), ${books.reduce((n, b) => n + b.chapters.filter((c) => c.cheatsheet).length, 0) + exams.filter((e) => e.cheatsheet).length} cheatsheet(s)`);
