@@ -21,6 +21,7 @@ Zapewniają: **stałość środowiska wewnętrznego** · łączność ze środow
 - **Metabolizm** – przepływ substancji i energii z odpowiednią szybkością i w odpowiednich stężeniach.
   - **Katabolizm** – **rozkład** składników → zapas energii komórek.
   - **Anabolizm** – **budowanie** organizmu (rozwój, wzrost, struktury).
+  - Wiek: **rozwój – przewaga anabolizmu**, dorosłość – równowaga, **starość – przewaga katabolizmu**.
 
 ## Regulacja homeostazy – sprzężenia zwrotne
 

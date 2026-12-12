@@ -2,7 +2,7 @@
   "bookId": "wyklady-biologiczne-podstawy-zachowan",
   "chapterId": "uklad-nerwowy-cz-2",
   "chapterTitle": "Układ nerwowy (cz. 2)",
-  "sourceHash": "dfe74e718fe85a7137588bc7bdc706dcc4eee140",
+  "sourceHash": "0027fac4909aaa8026cfdfcaba1dab53cd6653a7",
   "questions": [
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-01",
@@ -1496,6 +1496,422 @@
         "src": "images/wyklady-biologiczne-podstawy-zachowan/w29-obraz-odwrocony.webp",
         "alt": "Schemat: wieża Eiffla, jej obraz w oku i obraz odbierany przez mózg"
       },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-54",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Ciało migdałowate nadaje bodźcom:"
+      ],
+      "correct": [
+        "koloryt emocjonalny i motywacyjny"
+      ],
+      "distractors": [
+        "lokalizację źródła w przestrzeni",
+        "rytm zgodny z porą doby",
+        "znaczenie słowne i nazwę",
+        "ostrość i kontrast krawędzi",
+        "barwę i kształt przedmiotu",
+        "wartość przestrzenną i odległość"
+      ],
+      "explanation": "Ciało migdałowate określa wartości emocjonalne bodźców (koloryt emocjonalny i motywacyjny), współdziała z hipokampem.",
+      "sourceExcerpt": "Ciało migdałowate: nadaje bodźcom koloryt emocjonalny i motywacyjny (określa wartości emocjonalne), współdziała z hipokampem.",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-55",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Jak chroniczny stres wpływa na ciało migdałowate?"
+      ],
+      "correct": [
+        "powiększa je, co daje nadwrażliwość emocjonalną"
+      ],
+      "distractors": [
+        "zmniejsza je, co daje obojętność emocjonalną",
+        "pobudza w nim neurogenezę i poprawia pamięć",
+        "całkowicie znosi reakcje strachu",
+        "przenosi jego funkcje do móżdżku",
+        "zwiększa w nim wydzielanie melatoniny",
+        "nie wpływa na nie, działa tylko na korę"
+      ],
+      "explanation": "Chroniczny stres powiększa ciało migdałowate (nadwrażliwość emocjonalna), a w hipokampie utrudnia regenerację i neurogenezę.",
+      "sourceExcerpt": "Chroniczny stres je powiększa (nadwrażliwość emocjonalna).",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-56",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Jak chroniczny stres wpływa na hipokamp?"
+      ],
+      "correct": [
+        "utrudnia w nim regenerację i neurogenezę, co pogarsza zapamiętywanie"
+      ],
+      "distractors": [
+        "powiększa go i poprawia pamięć przestrzenną",
+        "nasila w nim długotrwałe wzmocnienie synaptyczne",
+        "zwiększa jego wrażliwość emocjonalną na bodźce",
+        "przyspiesza przenoszenie wspomnień do pamięci długotrwałej",
+        "zastępuje w nim neurony komórkami glejowymi",
+        "pobudza w nim wydzielanie oksytocyny"
+      ],
+      "explanation": "Hipokamp przenosi informację z pamięci krótko- do długotrwałej; chroniczny stres utrudnia w nim regenerację i neurogenezę (gorsze zapamiętywanie).",
+      "sourceExcerpt": "Chroniczny stres utrudnia w nim regenerację i neurogenezę (gorsze zapamiętywanie).",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-57",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Która struktura przenosi informację z pamięci krótkotrwałej do długotrwałej?"
+      ],
+      "correct": [
+        "hipokamp"
+      ],
+      "distractors": [
+        "ciało migdałowate",
+        "zwoje podstawy",
+        "jądro nadskrzyżowaniowe",
+        "móżdżek",
+        "szyszynka",
+        "most"
+      ],
+      "explanation": "Hipokamp – przenosi informację z pamięci krótko- do długotrwałej, zachodzi w nim długotrwałe wzmocnienie synaptyczne; może się powiększać (taksówkarze).",
+      "sourceExcerpt": "Hipokamp: przenosi informację z pamięci krótko- do długotrwałej; zachodzi w nim długotrwałe wzmocnienie synaptyczne.",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-58",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Rozpoznajesz twarz w tłumie i przypominasz sobie, kim jest ta osoba. To drugie to pamięć:"
+      ],
+      "correct": [
+        "asocjacyjna"
+      ],
+      "distractors": [
+        "percepcyjna",
+        "proceduralna",
+        "nieopisowa",
+        "ruchowa",
+        "sensoryczna",
+        "przestrzenna"
+      ],
+      "explanation": "Dwa rodzaje pamięci wg prowadzącego: percepcyjna (poznajemy kogoś) i asocjacyjna (przypominamy sobie, kim jest).",
+      "sourceExcerpt": "Dwa rodzaje pamięci wg prowadzącego: percepcyjna (poznajemy kogoś) i asocjacyjna (przypominamy sobie, kim jest).",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-59",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Z amnezją następczą wiąże się uszkodzenie m.in.:"
+      ],
+      "correct": [
+        "hipokampu i przyśrodkowej części płata skroniowego"
+      ],
+      "distractors": [
+        "móżdżku i mostu",
+        "kory potylicznej i wzgórków przednich",
+        "jądra nadskrzyżowaniowego i szyszynki",
+        "rdzenia przedłużonego i nerwu błędnego",
+        "płata czołowego i kory ruchowej",
+        "rdzenia kręgowego i zwojów rdzeniowych"
+      ],
+      "explanation": "Struktury związane z amnezją następczą: kora węchowa, przyśrodkowa część płata skroniowego, hipokamp, ciało migdałowate; w międzymózgowiu – ciało sutkowate i wzgórze.",
+      "sourceExcerpt": "Struktury związane z amnezją następczą: kora węchowa, przyśrodkowa część płata skroniowego, hipokamp, ciało migdałowate. Międzymózgowie - ciało sutkowate i wzgórze.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-60",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Nerw wzrokowy (II) wychodzi z:"
+      ],
+      "correct": [
+        "międzymózgowia"
+      ],
+      "distractors": [
+        "kresomózgowia",
+        "śródmózgowia",
+        "rdzenia przedłużonego",
+        "móżdżku",
+        "rdzenia kręgowego",
+        "płata potylicznego"
+      ],
+      "explanation": "Miejsce wyjścia: I – kresomózgowie, II – międzymózgowie, III, IV i gałązka żuchwowa V – śródmózgowie, pozostałe – rdzeń przedłużony.",
+      "sourceExcerpt": "Miejsce wyjścia nerwów czaszkowych: I – kresomózgowie; II – międzymózgowie; III, IV i gałązka żuchwowa V – śródmózgowie; pozostałe – rdzeń przedłużony.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-61",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Droga odśrodkowa układu autonomicznego składa się zawsze z:"
+      ],
+      "correct": [
+        "dwóch neuronów: przedzwojowego i zazwojowego"
+      ],
+      "distractors": [
+        "jednego neuronu biegnącego wprost do narządu",
+        "trzech neuronów połączonych w zwojach",
+        "dwóch neuronów: czuciowego i ruchowego",
+        "neuronu piramidowego i motoneuronu alfa",
+        "jednego neuronu i jednej komórki glejowej",
+        "dwóch neuronów połączonych synapsą elektryczną"
+      ],
+      "explanation": "Droga odśrodkowa ma 2 neurony: przedzwojowy (z mieliną) i zazwojowy (bez mieliny). Układ autonomiczny nie ma własnych dróg dośrodkowych.",
+      "sourceExcerpt": "Droga odśrodkowa ma zawsze 2 neurony: przedzwojowy (z mieliną; długi w układzie przywspółczulnym) i zazwojowy (bez mieliny, wolny 1–3 m/s; długi w układzie współczulnym).",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-62",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Układ autonomiczny nie ma własnych dróg:"
+      ],
+      "correct": [
+        "dośrodkowych (czuciowych)"
+      ],
+      "distractors": [
+        "odśrodkowych (ruchowych)",
+        "przedzwojowych",
+        "zazwojowych",
+        "współczulnych",
+        "przywspółczulnych",
+        "cholinergicznych"
+      ],
+      "explanation": "Bodźce do układu autonomicznego idą włóknami czuciowymi układu somatycznego.",
+      "sourceExcerpt": "Układ autonomiczny nie ma własnych dróg dośrodkowych – bodźce idą włóknami czuciowymi układu somatycznego.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-63",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Rdzeń nadnerczy w układzie autonomicznym działa jak:"
+      ],
+      "correct": [
+        "zwój – dostaje impuls wprost od neuronu przedzwojowego"
+      ],
+      "distractors": [
+        "ośrodek przywspółczulny pnia mózgu",
+        "neuron zazwojowy wydzielający acetylocholinę",
+        "receptor czuciowy narządów wewnętrznych",
+        "synapsa elektryczna bez opóźnienia",
+        "ośrodek współczulny w słupach bocznych",
+        "część tylnego płata przysadki"
+      ],
+      "explanation": "Rdzeń nadnerczy działa jak zwój: dostaje impuls bezpośrednio od neuronu przedzwojowego i wydziela adrenalinę.",
+      "sourceExcerpt": "Rdzeń nadnerczy działa jak zwój: dostaje impuls bezpośrednio od neuronu przedzwojowego i wydziela adrenalinę.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-64",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Acetylocholina występuje zawsze we włóknach:"
+      ],
+      "correct": [
+        "przedzwojowych"
+      ],
+      "distractors": [
+        "zazwojowych współczulnych",
+        "czuciowych układu somatycznego",
+        "adrenergicznych",
+        "zazwojowych w rdzeniu nadnerczy",
+        "nerwu wzrokowego",
+        "dróg piramidowych"
+      ],
+      "explanation": "Acetylocholina – zawsze we włóknach przedzwojowych, we wszystkich zazwojowych przywspółczulnych i w niektórych współczulnych (układ cholinergiczny).",
+      "sourceExcerpt": "Acetylocholina – zawsze we włóknach przedzwojowych, we wszystkich zazwojowych przywspółczulnych i w niektórych współczulnych (np. wydzielanie potu).",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-65",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Niedobór witaminy A, z której powstaje barwnik pręcików (rodopsyna), powoduje:"
+      ],
+      "correct": [
+        "kurzą ślepotę"
+      ],
+      "distractors": [
+        "jaskrę",
+        "zaćmę",
+        "astygmatyzm",
+        "krótkowzroczność",
+        "zjawisko Purkiniego",
+        "prozopagnozję"
+      ],
+      "explanation": "Barwnik pręcików – rodopsyna (pochodna witaminy A); jej niedobór daje kurzą ślepotę (słabe widzenie o zmierzchu).",
+      "sourceExcerpt": "Barwnik pręcików to rodopsyna (pochodna witaminy A) – jej niedobór daje kurzą ślepotę.",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-66",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Pręciki w porównaniu z czopkami są:"
+      ],
+      "correct": [
+        "liczniejsze i znacznie bardziej wrażliwe na światło"
+      ],
+      "distractors": [
+        "mniej liczne i odpowiadają za widzenie barw",
+        "skupione głównie w plamce żółtej",
+        "liczniejsze, ale mniej wrażliwe na światło",
+        "mniej liczne, ale bardziej wrażliwe na światło",
+        "odpowiedzialne za najostrzejsze widzenie dzienne",
+        "pozbawione barwnika światłoczułego"
+      ],
+      "explanation": "W oku ok. 6 mln czopków i ok. 100 mln pręcików; pręcik jest ok. 500× wrażliwszy na światło.",
+      "sourceExcerpt": "W oku ok. 6 mln czopków i ok. 100 mln pręcików; pręcik jest ok. 500× wrażliwszy na światło.",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-67",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Komórki dwubiegunowe, poziome i amakrynowe tworzą w siatkówce warstwę:"
+      ],
+      "correct": [
+        "środkową (drugą), między fotoreceptorami a komórkami zwojowymi"
+      ],
+      "distractors": [
+        "zewnętrzną, razem z nabłonkiem barwnikowym i fotoreceptorami",
+        "wewnętrzną, razem z włóknami nerwu wzrokowego",
+        "naczyniową, razem z naczyniówką i tęczówką",
+        "włóknistą, razem z twardówką i rogówką",
+        "zewnętrzną, razem z ciałem rzęskowym",
+        "wewnętrzną, razem z plamką ślepą"
+      ],
+      "explanation": "Warstwa 1 – nabłonek barwnikowy, pręciki i czopki; 2 – komórki dwubiegunowe, poziome i amakrynowe; 3 – komórki zwojowe i włókna nerwu wzrokowego.",
+      "sourceExcerpt": "Warstwa 1 – nabłonek barwnikowy, pręciki i czopki; Warstwa 2 – komórki dwubiegunowe, poziome (łączą receptory) i amakrynowe; Warstwa 3 – komórki zwojowe i włókna nerwu wzrokowego.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-68",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Przenosisz wzrok z dalekiego budynku na książkę w ręku i źrenica się zmienia. To reakcja źrenicy:"
+      ],
+      "correct": [
+        "na nastawienie"
+      ],
+      "distractors": [
+        "na zbieżność",
+        "na światło",
+        "Purkiniego",
+        "Aschnera",
+        "na oczopląs",
+        "na ciemność"
+      ],
+      "explanation": "Reakcja na nastawienie – zmiana akomodacyjna przy przeniesieniu wzroku z dalekiego na bliski przedmiot; na zbieżność – przy zbliżającym się przedmiocie.",
+      "sourceExcerpt": "na nastawienie – zmiana akomodacyjna przy przeniesieniu wzroku z dalekiego na bliski przedmiot",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-cz-2-69",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy-cz-2",
+      "stems": [
+        "Nerw wzrokowy ma ok. 1 mln włókien, a fotoreceptorów jest ponad 100 mln. Co z tego wynika?"
+      ],
+      "correct": [
+        "sygnał jest wstępnie przetwarzany już w siatkówce"
+      ],
+      "distractors": [
+        "każdy fotoreceptor ma osobne włókno do kory",
+        "większość fotoreceptorów nie przekazuje sygnału",
+        "obraz analizuje dopiero móżdżek",
+        "komórki zwojowe nie biorą udziału w widzeniu",
+        "pręciki łączą się z mózgiem z pominięciem siatkówki",
+        "widzenie barwne odbywa się w nerwie wzrokowym"
+      ],
+      "explanation": "Na jedno włókno nerwu wzrokowego przypada ok. 125 fotoreceptorów, więc sygnał jest wstępnie przetwarzany w siatkówce (fotoreceptor → dwubiegunowa → zwojowa).",
+      "sourceExcerpt": "Nerw wzrokowy ma ok. 1 mln włókien; na jedno włókno przypada ok. 125 fotoreceptorów, więc sygnał jest wstępnie przetwarzany już w siatkówce.",
+      "difficulty": 2,
+      "status": "ok",
       "tags": [
         "Egzamin z Biologicznych Podstaw Zachowań"
       ]

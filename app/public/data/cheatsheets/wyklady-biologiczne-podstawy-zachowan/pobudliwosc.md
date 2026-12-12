@@ -6,8 +6,8 @@
 ## Budowa neuronu
 
 - **Ciało** (5–100 µm) · **akson** – **eferentny** (od ciała na zewnątrz), kończy się drzewkiem i **kolbkami synaptycznymi** · **dendryty** – **aferentne** (do ciała).
-- **Ciałka Nissla** – produkują neuroprzekaźniki, transportowane **aksonalnie** do kolbek.
-- **Wzgórek aksonu** – stąd startuje potencjał czynnościowy.
+- **Ciałka Nissla** – produkują neuroprzekaźniki, transportowane **aksonalnie** do kolbek; tylko w komórkach nerwowych.
+- **Wzgórek aksonu** – **najbardziej pobudliwa** część neuronu; stąd startuje potencjał czynnościowy.
 
 ## Potencjał spoczynkowy
 
@@ -29,6 +29,7 @@
 
 - **Otoczka mielinowa** – tłuszczowa, segmentowa; między segmentami **przewężenia Ranviera** → **przewodzenie skokowe** (szybsze niż ciągłe). Aktywny obszar błony tylko w przewężeniach.
 - Mielinę tworzą **oligodendrocyty** (OUN) i **komórki Schwanna** (obwodowy UN).
+- Włókna **bezrdzenne** (bez mieliny) – przewodzenie **ciągłe**; **rdzenne** (z mieliną) – **skokowe**.
 - **Ortodromowe** – fizjologiczne: od ciała (wzgórka) do zakończeń. **Antydromowe** – odwrotne; naturalnie nie zachodzi, pojawia się przy **sztucznej stymulacji** w środku aksonu (impuls idzie w obie strony; fala F w elektrofizjologii).
 - **Prędkość 0,2–120 m/s**, zależy od **średnicy** i **mieliny**: grube zmielinizowane v ≈ 6 × średnica (µm), cienkie ≈ 5 ×, bez mieliny ≈ 2 ×.
 - Choroba demielinizacyjna: **stwardnienie rozsiane**.
@@ -41,8 +42,13 @@
 | Opóźnienie | **brak** | jest |
 | Kierunek | **dwukierunkowy** | **jednokierunkowy** (synapsa asymetryczna) |
 | Funkcja | **synchronizacja** sieci | neuroprzekaźniki |
+| Plastyczność | **mniejsza**, proste komunikaty | większa |
 
 - Chemiczna: pęcherzyki w kolbce → neuroprzekaźnik do szczeliny → **receptory** błony postsynaptycznej → otwarcie kanałów → aktywacja. Brak „torebki” – przekaźnik może **dyfundować** daleko.
+
+- Synapsy **aferentne – konwergencja** informacji · **eferentne – dywergencja**.
+- **PSP** (pobudzające lub hamujące = hiperpolaryzacja) **sumują się przestrzennie i czasowo** – inaczej niż potencjał czynnościowy.
+- **Modulatory synaptyczne** – aktywne peptydy, które aktywują lub dezaktywują enzymy w błonach komórek.
 
 ### Typy synaps wg miejsca (ilustracja)
 - **Aksosekrecyjna** – wydziela bezpośrednio **do krwi** · **aksoaksonalna** · **aksodendrytyczna** – na **kolcu dendrytycznym** · **aksoekstracelularna** – bez połączenia, do **płynu zewnątrzkomórkowego** · **aksosomatyczna** – na **ciele** neuronu · **aksosynaptyczna**.
@@ -80,7 +86,8 @@
 - **Imipramina** – blokuje wychwyt zwrotny katecholamin, przedłuża ich działanie · **rezerpina** – przyspiesza ich rozkład przez MAO · **neuroleptyki** – blokują receptory **dopaminowe** (łagodzą schizofrenię) · **Prozac (fluoksetyna)** – hamuje wychwyt zwrotny **serotoniny**.
 - **Konformacja** – przestrzenny układ atomów; przekaźnik pasuje do receptora.
 - **Agonista** – łączy się **i aktywuje** · **antagonista** – łączy się, ale **blokuje**.
-- **Efekt odstawienia**: antagonista → **więcej** receptorów; agonista → **mniej** receptorów.
+- **Efekt odstawienia**: antagonista → **więcej** receptorów (po odstawieniu – **bardzo silne pobudzenie**); agonista → **mniej** receptorów (po odstawieniu – za mało w stosunku do przekaźnika).
+- **Amfetamina** – **pobudza receptory dopaminowe** (aktywność ruchowa ↑, zachowania stereotypowe).
 - **Kokaina** – blokuje wychwyt zwrotny **dopaminy** · **toksyna botulinowa** – blokuje **uwalnianie** acetylocholiny · **kurara** – blokuje **receptory** acetylocholiny (ten sam efekt, inny mechanizm).
 
 ## Wagi synaptyczne i plastyczność

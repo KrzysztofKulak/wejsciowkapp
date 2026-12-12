@@ -2,7 +2,7 @@
   "bookId": "wyklady-biologiczne-podstawy-zachowan",
   "chapterId": "29-11-2026",
   "chapterTitle": "29.11.2026",
-  "sourceHash": "7ee31e1f4de60adecefacf4e789f747fa0aadd4c",
+  "sourceHash": "b1ea008932ab8b27059fbba3a654e8f318bf4762",
   "questions": [
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-01",
@@ -1660,6 +1660,526 @@
         "alt": "Głowa widziana z góry przy obrocie, z kanałami półkolistymi w obu uszach; opisy zakryte, przy jednym znak zapytania",
         "reveal": "images/wyklady-biologiczne-podstawy-zachowan/w29-obrot-glowy-oryginal.webp"
       },
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-60",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Akomodacja oka odbywa się dzięki:"
+      ],
+      "correct": [
+        "mięśniowi rzęskowemu, który zmienia krzywiznę soczewki"
+      ],
+      "distractors": [
+        "tęczówce, która zmienia średnicę źrenicy",
+        "przesuwaniu soczewki do przodu i do tyłu",
+        "zmianie krzywizny rogówki",
+        "skurczom mięśni okoruchowych gałki",
+        "zmianie grubości siatkówki",
+        "ciśnieniu ciała szklistego na soczewkę"
+      ],
+      "explanation": "Akomodacja – mięsień rzęskowy zmienia krzywiznę soczewki (wiązadełka Zinna); zakres ok. 10 cm–6 m, słabnie z wiekiem. Ryby, płazy i węże przesuwają soczewkę.",
+      "sourceExcerpt": "Odbywa się dzięki mięśniowi rzęskowemu (gdy rozkurczony, wiązadełka Zinna są napięte). Zakres akomodacji: mniej więcej od 10 cm do 6 m; słabnie z wiekiem.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-61",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Niezborność oka to inaczej:"
+      ],
+      "correct": [
+        "astygmatyzm"
+      ],
+      "distractors": [
+        "jaskra",
+        "zaćma",
+        "krótkowzroczność",
+        "dalekowzroczność",
+        "kurza ślepota",
+        "oczopląs fizjologiczny"
+      ],
+      "explanation": "Wady refrakcji: oko niemiarowe (krótko- i dalekowzroczność) oraz niezborność (astygmatyzm).",
+      "sourceExcerpt": "Wady refrakcji wg materiałów: oko niemiarowe (krótko- i dalekowzroczność) oraz niezborność oka (astygmatyzm).",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-62",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Przewód słuchowy zewnętrzny (ok. 2,5 cm) zwiększa ciśnienie dźwięków 2–5 kHz przy błonie bębenkowej, ponieważ:"
+      ],
+      "correct": [
+        "działa jak rezonator o częstotliwości ok. 3 kHz"
+      ],
+      "distractors": [
+        "kosteczki słuchowe działają jak dźwignia",
+        "woskowina zagęszcza powietrze w przewodzie",
+        "trąbka Eustachiusza wyrównuje ciśnienie",
+        "odruch bębenkowy napina błonę",
+        "śródchłonka przewodzi tylko wysokie tony",
+        "małżowina tłumi dźwięki niskie i bardzo wysokie"
+      ],
+      "explanation": "Przewód zewnętrzny działa jak rezonator (~3 kHz), więc dla 2–5 kHz ciśnienie przy błonie jest ok. 2× większe niż na wejściu.",
+      "sourceExcerpt": "Ciśnienie przy błonie jest 2 razy większe niż na wejściu (dotyczy 2–5 kHz: przewód ma ok. 2,5 cm i działa jak rezonator o częstotliwości ok. 3 kHz).",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-63",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Głównym źródłem wzmocnienia dźwięku w uchu środkowym jest to, że:"
+      ],
+      "correct": [
+        "powierzchnia błony bębenkowej jest 15× większa od płytki strzemiączka"
+      ],
+      "distractors": [
+        "kosteczki słuchowe działają jak bardzo długa dźwignia",
+        "przewód słuchowy zewnętrzny rezonuje przy ok. 3 kHz",
+        "trąbka Eustachiusza wyrównuje ciśnienie po obu stronach błony",
+        "odruch bębenkowy napina błonę i wzmacnia jej drgania",
+        "okienko okrągłe jest dużo większe od okienka owalnego",
+        "śródchłonka wzmacnia drgania błony podstawnej ślimaka"
+      ],
+      "explanation": "Różnica powierzchni (błona 15× większa od płytki strzemiączka) daje ok. +23 dB, dźwignia kosteczek tylko ok. +2,5 dB – razem ok. +25 dB.",
+      "sourceExcerpt": "Wzmocnienie dźwięku w uchu środkowym: powierzchnia błony bębenkowej jest 15× większa niż płytki strzemiączka (ok. +23 dB), dźwignia kosteczek ok. +2,5 dB – razem ok. +25 dB.",
+      "difficulty": 3,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-64",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Narząd Cortiego leży w:"
+      ],
+      "correct": [
+        "przewodzie ślimakowym wypełnionym śródchłonką"
+      ],
+      "distractors": [
+        "schodach bębenka przy okienku okrągłym",
+        "kanałach półkolistych błędnika",
+        "łagiewce przedsionka z błoną kamyczkową",
+        "jamie bębenkowej ucha środkowego",
+        "trąbce Eustachiusza przy nosogardle",
+        "bańkach przewodów półkolistych"
+      ],
+      "explanation": "Ślimak (3,5 cm, 2¾ skrętu): schody przedsionka (okienko owalne), schody bębenka (okienko okrągłe), a między nimi przewód ślimakowy ze śródchłonką, narządem Cortiego i błoną nakrywkową.",
+      "sourceExcerpt": "Ślimak – 3,5 cm, skręcony 2¾ razy; schody przedsionka (okienko owalne) i schody bębenka (okienko okrągłe); przewód ślimakowy (śródchłonka) z narządem Cortiego i błoną nakrywkową.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-65",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Schody bębenka w ślimaku kończą się:"
+      ],
+      "correct": [
+        "okienkiem okrągłym"
+      ],
+      "distractors": [
+        "okienkiem owalnym",
+        "błoną bębenkową",
+        "trąbką Eustachiusza",
+        "przewodem ślimakowym",
+        "łagiewką",
+        "bańką przewodu półkolistego"
+      ],
+      "explanation": "Schody przedsionka zaczynają się przy okienku owalnym (strzemiączko), schody bębenka kończą się okienkiem okrągłym.",
+      "sourceExcerpt": "schody przedsionka (okienko owalne) i schody bębenka (okienko okrągłe)",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-66",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "W odruchu bębenkowym (strzemiączkowym) kurczą się:"
+      ],
+      "correct": [
+        "naprężacz błony bębenkowej i mięsień strzemiączkowy"
+      ],
+      "distractors": [
+        "mięśnie przywodziciele włosów w przewodzie słuchowym",
+        "mięśnie trąbki Eustachiusza i podniebienia",
+        "mięsień rzęskowy i zwieracz źrenicy",
+        "mięśnie małżowiny usznej",
+        "mięśnie okoruchowe i mięsień okrężny oka",
+        "mięśnie zginacze ramion i kolan"
+      ],
+      "explanation": "Skurcz naprężacza błony bębenkowej i mięśnia strzemiączkowego zmniejsza przewodzenie dźwięków i chroni narząd Cortiego.",
+      "sourceExcerpt": "Kurczą się dwa mięśnie: naprężacz błony bębenkowej i mięsień strzemiączkowy, co zmniejsza przewodzenie dźwięków i chroni narząd Cortiego.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-67",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Dlaczego odruch bębenkowy może nie ochronić ucha przed nagłym hukiem?"
+      ],
+      "correct": [
+        "tłumi tylko ok. 10 dB i działa z opóźnieniem ok. 0,05 s"
+      ],
+      "distractors": [
+        "działa tylko na dźwięki poniżej 1 kHz",
+        "rozluźnia kosteczki i zwiększa przewodzenie",
+        "uruchamia się dopiero po wyłączeniu hałasu",
+        "działa wyłącznie w czasie snu",
+        "zamyka trąbkę Eustachiusza i podnosi ciśnienie",
+        "chroni tylko kanały półkoliste, a nie ślimak"
+      ],
+      "explanation": "Odruch bębenkowy tłumi tylko ok. 10 dB i ma opóźnienie ok. 0,05 s, więc przy nagłym huku może być niewystarczający.",
+      "sourceExcerpt": "Tłumi tylko ok. 10 dB i działa z opóźnieniem ok. 0,05 s, więc może być niewystarczający.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-68",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Skóra pełni funkcję metaboliczną, ponieważ:"
+      ],
+      "correct": [
+        "magazynuje tłuszcz i produkuje witaminę D"
+      ],
+      "distractors": [
+        "produkuje melatoninę i serotoninę",
+        "wydziela insulinę i glukagon",
+        "wytwarza rodopsynę z witaminy A",
+        "produkuje hormony tarczycy",
+        "rozkłada kininy w uszkodzonej tkance",
+        "wydziela oksytocynę przy dotyku"
+      ],
+      "explanation": "Funkcje skóry: ochrona, termoregulacja, odbiór informacji, organ metaboliczny (tłuszcz, witamina D).",
+      "sourceExcerpt": "Organ metaboliczny: magazyn tłuszczu, produkcja witaminy D.",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-69",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "W starszej klasyfikacji receptorów skóry ucisk odbierają:"
+      ],
+      "correct": [
+        "ciałka blaszkowate Paciniego"
+      ],
+      "distractors": [
+        "ciałka dotykowe Meissnera",
+        "kolby końcowe Krausego",
+        "ciałka Ruffiniego",
+        "nagie zakończenia nerwowe",
+        "wrzecionka nerwowo-mięśniowe",
+        "ciałka buławkowate"
+      ],
+      "explanation": "Starsza klasyfikacja: Meissner – dotyk, Pacini – ucisk, Krause – spadek temp., Ruffini – wzrost temp., nagie zakończenia – ból.",
+      "sourceExcerpt": "ciałka blaszkowate Paciniego – ucisk",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-70",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "W starszej klasyfikacji receptorów skóry spadek temperatury odbierają:"
+      ],
+      "correct": [
+        "kolby końcowe Krausego"
+      ],
+      "distractors": [
+        "ciałka Ruffiniego",
+        "ciałka blaszkowate Paciniego",
+        "ciałka dotykowe Meissnera",
+        "nagie zakończenia nerwowe",
+        "ciałka buławkowate",
+        "komórki Merkela"
+      ],
+      "explanation": "Krause – zimno (spadek temperatury), Ruffini – ciepło (wzrost temperatury).",
+      "sourceExcerpt": "kolby końcowe Krausego – spadek temperatury; ciałka Ruffiniego – wzrost temperatury",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-71",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Gdy temperatura otoczenia równa się temperaturze skóry i termoreceptory nie są pobudzane, mówimy o:"
+      ],
+      "correct": [
+        "zerze fizjologicznym"
+      ],
+      "distractors": [
+        "progu bólu",
+        "homeostazie termicznej",
+        "potencjale spoczynkowym",
+        "zerze absolutnym",
+        "audioanalgezji",
+        "refrakcji bezwzględnej"
+      ],
+      "explanation": "Zero fizjologiczne – temperatura otoczenia = temperatura skóry; poniżej 25°C działają głównie receptory zimna, powyżej 35°C – ciepła.",
+      "sourceExcerpt": "Gdy temperatura otoczenia równa się temperaturze skóry – zero fizjologiczne (termoreceptory nie są pobudzane).",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-72",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Metalowa poręcz wydaje się zimniejsza niż drewniana o tej samej temperaturze, ponieważ:"
+      ],
+      "correct": [
+        "metal lepiej przewodzi ciepło, a termoreceptory reagują na zmianę temperatury skóry"
+      ],
+      "distractors": [
+        "metal pobudza receptory bólu, a drewno nie",
+        "termoreceptory mierzą temperaturę przedmiotu, a nie skóry",
+        "drewno pobudza receptory ciepła, a metal zimna niezależnie od temperatury",
+        "termoreceptory adaptują się do metalu bardzo wolno",
+        "metal drażni receptory chemicznie, jak mentol",
+        "receptory zimna działają tylko przy dotyku gładkich powierzchni"
+      ],
+      "explanation": "Termoreceptory szybko się adaptują i reagują na zmianę temperatury skóry; metal szybciej odbiera ciepło.",
+      "sourceExcerpt": "Szybko się adaptują i reagują na zmianę temperatury (metal wydaje się zimniejszy od drewna o tej samej temperaturze, bo lepiej przewodzi ciepło).",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-73",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Receptory bólu adaptują się:"
+      ],
+      "correct": [
+        "bardzo wolno, bo muszą stale ostrzegać"
+      ],
+      "distractors": [
+        "bardzo szybko, jak receptory węchu",
+        "szybko, jak termoreceptory",
+        "tylko w czasie snu",
+        "szybko, gdy ból pochodzi z trzewi",
+        "natychmiast po przekroczeniu progu",
+        "szybko, dzięki substancji P"
+      ],
+      "explanation": "Nocyceptory adaptują się bardzo wolno – muszą stale ostrzegać przed uszkodzeniem.",
+      "sourceExcerpt": "Receptory bólu adaptują się bardzo wolno – muszą stale ostrzegać.",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-74",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Prostaglandyny i substancja P:"
+      ],
+      "correct": [
+        "obniżają próg pobudliwości nocyceptorów"
+      ],
+      "distractors": [
+        "podwyższają próg pobudliwości nocyceptorów",
+        "blokują receptory opioidowe we wzgórzu",
+        "są opioidami endogennymi",
+        "hamują przewodzenie we włóknach typu C",
+        "przyspieszają adaptację receptorów bólu",
+        "znoszą ból piekący z trzewi"
+      ],
+      "explanation": "Prostaglandyny i substancja P uwrażliwiają nocyceptory (obniżają próg); opioidy endogenne (enkefaliny, β-endorfina, dynorfina) działają przeciwbólowo.",
+      "sourceExcerpt": "Prostaglandyny i substancja P obniżają próg pobudliwości nocyceptorów.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-75",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Do opioidów endogennych, wiążących się z receptorami opioidowymi neuronów bólowych, należą:"
+      ],
+      "correct": [
+        "enkefaliny, β-endorfina i dynorfina"
+      ],
+      "distractors": [
+        "serotonina, histamina i bradykinina",
+        "prostaglandyny i substancja P",
+        "adrenalina i noradrenalina",
+        "dopamina i GABA",
+        "oksytocyna i wazopresyna",
+        "melatonina i serotonina"
+      ],
+      "explanation": "Receptory opioidowe mają neurony bólowe we wzgórzu, podwzgórzu i układzie limbicznym; łączą się z nimi enkefaliny, β-endorfina, dynorfina.",
+      "sourceExcerpt": "Neurony przewodzące ból ... mają receptory opioidowe – przyłączają się do nich opioidy endogenne: enkefaliny, β-endorfina, dynorfina.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-76",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Bańki przewodów półkolistych zawierają:"
+      ],
+      "correct": [
+        "grzebień z osklepkiem"
+      ],
+      "distractors": [
+        "błonę kamyczkową z kryształkami",
+        "narząd Cortiego",
+        "błonę nakrywkową",
+        "kosteczki słuchowe",
+        "okienko owalne",
+        "plamkę żółtą"
+      ],
+      "explanation": "Przewody półkoliste (3 płaszczyzny, śródchłonka) kończą się bańkami z grzebieniem i osklepkiem; łagiewka i woreczek mają plamki z błoną kamyczkową.",
+      "sourceExcerpt": "3 przewody półkoliste w trzech płaszczyznach (wewnątrz śródchłonka), zakończone bańkami z grzebieniem i osklepkiem. W przedsionku łagiewka i woreczek z plamkami pokrytymi błoną kamyczkową.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-77",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Zdolność odczuwania ułożenia części ciała, ich ruchu i oporu pokonywanego przez mięśnie to:"
+      ],
+      "correct": [
+        "kinestezja"
+      ],
+      "distractors": [
+        "nocycepcja",
+        "stereoskopia",
+        "akomodacja",
+        "audioanalgezja",
+        "termorecepcja",
+        "habituacja"
+      ],
+      "explanation": "Kinestezja – receptory w torebkach stawowych i więzadłach; czucie głębokie (propriocepcja) obejmuje też receptory mięśniowe i narząd równowagi.",
+      "sourceExcerpt": "Kinestezja – zdolność odczuwania ułożenia części ciała, ich ruchu i oporu pokonywanego przez pracujące mięśnie (receptory w torebkach stawowych i więzadłach).",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-78",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Ból chorego narządu wewnętrznego odczuwany w odległej okolicy skóry to:"
+      ],
+      "correct": [
+        "promieniowanie trzewno-skórne"
+      ],
+      "distractors": [
+        "adaptacja receptorów bólowych",
+        "odruch skrzyżowany wyprostny",
+        "choroba lokomocyjna",
+        "zjawisko Purkiniego",
+        "audioanalgezja",
+        "zero fizjologiczne"
+      ],
+      "explanation": "Konwergencja impulsów z trzewi i skóry w rogach tylnych rdzenia (unerwienie metameryczne) → ból odczuwany w odległej okolicy skóry (przeczulica).",
+      "sourceExcerpt": "Promieniowanie trzewno-skórne – przez konwergencję impulsów z trzewi i skóry w rogach tylnych rdzenia oraz metameryczne unerwienie ból z chorego narządu odczuwany jest w odległych okolicach skóry.",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-29-11-2026-79",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "29-11-2026",
+      "stems": [
+        "Kichanie wywołuje pobudzenie wolnych zakończeń nerwu:"
+      ],
+      "correct": [
+        "trójdzielnego"
+      ],
+      "distractors": [
+        "węchowego",
+        "błędnego",
+        "twarzowego",
+        "językowo-gardłowego",
+        "podjęzykowego",
+        "przedsionkowo-ślimakowego"
+      ],
+      "explanation": "Kichanie wiąże się z wolnymi zakończeniami nerwu trójdzielnego w nosie; nabłonek węchowy człowieka ma ok. 5 cm².",
+      "sourceExcerpt": "Z tym zmysłem wiąże się kichanie (wolne zakończenia nerwu trójdzielnego).",
+      "difficulty": 2,
+      "status": "ok",
       "tags": [
         "Egzamin z Biologicznych Podstaw Zachowań"
       ]

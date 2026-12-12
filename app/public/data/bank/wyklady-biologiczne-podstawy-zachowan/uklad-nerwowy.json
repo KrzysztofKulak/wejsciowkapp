@@ -2,7 +2,7 @@
   "bookId": "wyklady-biologiczne-podstawy-zachowan",
   "chapterId": "uklad-nerwowy",
   "chapterTitle": "Układ nerwowy",
-  "sourceHash": "20df5fe89834eef0d8cf5ff9e2c521405f27dd45",
+  "sourceHash": "b7e507bd48b2c23a1d6dc989e95b28c3ebf61ac2",
   "questions": [
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-01",
@@ -300,8 +300,8 @@
         "płacie czołowym",
         "hipokampie"
       ],
-      "explanation": "Móżdżek zajmuje ok. 10% objętości, a zawiera ok. 80% z 96 mld neuronów.",
-      "sourceExcerpt": "96 mld neuronów (80% w móżdżku, który zajmuje 10% objętości).",
+      "explanation": "Móżdżek zajmuje ok. 10% objętości, a zawiera ok. 80% z 86 mld neuronów.",
+      "sourceExcerpt": "86 mld neuronów (80% w móżdżku, który zajmuje 10% objętości).",
       "difficulty": 3,
       "status": "ok"
     },
@@ -2327,6 +2327,305 @@
         "alt": "Schemat: noga nadeptuje na bolesny bodziec, przekrój rdzenia z neuronami, jedna noga zgina się, druga prostuje (tytuł slajdu odcięty)",
         "reveal": "images/wyklady-biologiczne-podstawy-zachowan/odruch-skrzyzowany-oryginal.webp"
       }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-96",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy",
+      "stems": [
+        "Układ nerwowy rozwija się z:"
+      ],
+      "correct": [
+        "ektodermy"
+      ],
+      "distractors": [
+        "mezodermy",
+        "endodermy",
+        "struny grzbietowej",
+        "pęcherzyka żółtkowego",
+        "trofoblastu",
+        "cewy pokarmowej"
+      ],
+      "explanation": "Układ nerwowy powstaje z ektodermy; ok. 25. dnia tworzy się cewa nerwowa z trzema pęcherzykami mózgowymi.",
+      "sourceExcerpt": "Układ nerwowy rozwija się z ektodermy (zewnętrznego listka zarodkowego). Ok. 25. dnia powstaje cewa nerwowa.",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-97",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy",
+      "stems": [
+        "Kresomózgowie stanowi mniej więcej:"
+      ],
+      "correct": [
+        "5/6 mózgowia"
+      ],
+      "distractors": [
+        "1/6 mózgowia",
+        "1/2 mózgowia",
+        "1/3 mózgowia",
+        "2/3 mózgowia",
+        "3/4 mózgowia",
+        "1/10 mózgowia"
+      ],
+      "explanation": "Kresomózgowie to ok. 5/6 mózgowia; pozostała 1/6 (ok. 230 g) przypomina mózgi ryb, płazów i gadów i odpowiada za rutynowe czynności fizjologiczne.",
+      "sourceExcerpt": "przodomózgowie → kresomózgowie (ok. 5/6 mózgowia) i międzymózgowie. Pozostała 1/6 mózgowia (ok. 230 g) ...",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-98",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy",
+      "stems": [
+        "Rdzeń kręgowy kończy się na wysokości kręgów:"
+      ],
+      "correct": [
+        "L1–L2"
+      ],
+      "distractors": [
+        "S1–S2",
+        "Th6–Th7",
+        "C7–Th1",
+        "L4–L5",
+        "Th1–Th2",
+        "kości ogonowej"
+      ],
+      "explanation": "Rdzeń kończy się na wysokości L1–L2 i przechodzi w nić końcową otoczoną „końskim ogonem”.",
+      "sourceExcerpt": "Rdzeń kończy się na wysokości kręgów L1–L2 i przechodzi w nić końcową otoczoną „końskim ogonem”.",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-99",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy",
+      "stems": [
+        "Rdzeń kręgowy kontroluje czynności całego ciała z wyjątkiem:"
+      ],
+      "correct": [
+        "twarzy i szyi"
+      ],
+      "distractors": [
+        "kończyn górnych",
+        "kończyn dolnych",
+        "przepony",
+        "mięśni brzucha",
+        "narządów miednicy",
+        "klatki piersiowej"
+      ],
+      "explanation": "Rdzeń zbiera impulsy z receptorów całego ciała poza głową i kontroluje czynności ciała oprócz twarzy i szyi.",
+      "sourceExcerpt": "Rdzeń zbiera impulsy z receptorów całego ciała poza głową i kontroluje czynności ciała oprócz twarzy i szyi.",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-100",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy",
+      "stems": [
+        "Odruch kolanowy (odruch na rozciąganie) jest odruchem:"
+      ],
+      "correct": [
+        "monosynaptycznym"
+      ],
+      "distractors": [
+        "polisynaptycznym",
+        "skrzyżowanym wyprostnym",
+        "warunkowym",
+        "mózgowym",
+        "wymagającym udziału kory",
+        "trzyneuronowym"
+      ],
+      "explanation": "Odruch na rozciąganie (miotatyczny, dwuneuronowy) – jedna synapsa między neuronem czuciowym a ruchowym; zachodzi bez udziału mózgu.",
+      "sourceExcerpt": "Monosynaptyczny – między neuronem czuciowym a ruchowym jest tylko jedna synapsa, np. odruch na rozciąganie (miotatyczny, dwuneuronowy), np. kolanowy.",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-101",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy",
+      "stems": [
+        "Polanie twarzy zimną wodą pobudza twór siatkowaty, bo bodziec dociera przez nerw:"
+      ],
+      "correct": [
+        "trójdzielny"
+      ],
+      "distractors": [
+        "błędny",
+        "twarzowy",
+        "wzrokowy",
+        "okoruchowy",
+        "podjęzykowy",
+        "dodatkowy"
+      ],
+      "explanation": "Twór siatkowaty to dyfuzyjny system wieloneuronalny; można go pobudzić np. zimną wodą na twarz (nerw trójdzielny).",
+      "sourceExcerpt": "Twór siatkowaty ... Można go pobudzić np. polaniem twarzy zimną wodą (przez nerw trójdzielny).",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-102",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy",
+      "stems": [
+        "Dwie półkule móżdżku połączone są:"
+      ],
+      "correct": [
+        "robakiem móżdżku"
+      ],
+      "distractors": [
+        "ciałem modzelowatym",
+        "blaszką czworaczą",
+        "konarami mózgu",
+        "sklepieniem",
+        "wzgórzem",
+        "spoidłem przednim"
+      ],
+      "explanation": "Móżdżek ma dwie półkule połączone robakiem; istota szara leży na zewnątrz. Półkule mózgu łączy ciało modzelowate.",
+      "sourceExcerpt": "Ma dwie półkule połączone robakiem móżdżku; istota szara leży na zewnątrz.",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-103",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy",
+      "stems": [
+        "Wyspa (płat wyspowy) odpowiada m.in. za:"
+      ],
+      "correct": [
+        "odbiór bólu i podstawowych emocji"
+      ],
+      "distractors": [
+        "pole wzrokowe i analizę barw",
+        "korę ruchową i hamowanie popędów",
+        "ośrodek ruchowy mowy",
+        "kontrolę rytmu dobowego",
+        "koordynację ruchów dowolnych",
+        "wydzielanie melatoniny"
+      ],
+      "explanation": "Wyspa – ból i podstawowe emocje (złość, strach, wstręt, szczęście, smutek); część przednia – węch, smak, układ limbiczny; tylna – funkcje słuchowo-ruchowe.",
+      "sourceExcerpt": "Wyspa odpowiada za odbiór bólu i podstawowych emocji (złość, strach, wstręt, szczęście, smutek).",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-104",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy",
+      "stems": [
+        "Po przecięciu spoidła wielkiego pacjent potrafi nazwać przedmiot, który zobaczył:"
+      ],
+      "correct": [
+        "w prawym polu widzenia (informacja trafia do lewej półkuli)"
+      ],
+      "distractors": [
+        "w lewym polu widzenia (informacja trafia do prawej półkuli)",
+        "w dowolnym polu widzenia, bo obie półkule mówią",
+        "tylko wtedy, gdy patrzy obydwoma oczami jednocześnie",
+        "w lewym polu widzenia (informacja trafia do lewej półkuli)",
+        "w prawym polu widzenia (informacja trafia do prawej półkuli)",
+        "w żadnym polu widzenia – traci zdolność nazywania"
+      ],
+      "explanation": "Informację z lewego pola widzenia (prawa półkula) pacjent potrafi pokazać, a z prawego pola (lewa półkula) – nazwać.",
+      "sourceExcerpt": "Po przecięciu spoidła wielkiego informację z prawej półkuli (lewe pole widzenia) pacjent potrafi pokazać, a z lewej – nazwać.",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-105",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy",
+      "stems": [
+        "Zakręt obręczy (część układu limbicznego) jest związany z:"
+      ],
+      "correct": [
+        "pamięcią krótkotrwałą i regulacją zachowań popędowo-emocjonalnych"
+      ],
+      "distractors": [
+        "pierwszorzędowym polem wzrokowym i analizą ruchu",
+        "korą ruchową i sterowaniem prawą stroną ciała",
+        "rozpoznawaniem twarzy i kojarzeniem intermodalnym",
+        "koordynacją ruchów dowolnych i równowagą",
+        "ośrodkami odruchów ssania i połykania",
+        "wydzielaniem hormonów tylnego płata przysadki"
+      ],
+      "explanation": "Do układu limbicznego należą m.in. sklepienie, hipokamp, ciało migdałowate, jądra przegrody, zakręt obręczy; zakręt obręczy – pamięć krótkotrwała i zachowania popędowo-emocjonalne.",
+      "sourceExcerpt": "sklepienie mózgu, hipokamp, ciało migdałowate, jądra przegrody, zakręt obręczy – związany z pamięcią krótkotrwałą i regulacją zachowań popędowo-emocjonalnych",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-106",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy",
+      "stems": [
+        "Zniszczenie korowych ośrodków ruchowych u człowieka (np. po udarze) powoduje niedowład spastyczny, czyli:"
+      ],
+      "correct": [
+        "zniesienie ruchów dowolnych przy zachowanym napięciu mięśni"
+      ],
+      "distractors": [
+        "zachowanie ruchów dowolnych przy utracie napięcia mięśni",
+        "całkowitą wiotkość wszystkich mięśni ciała",
+        "drżenie spoczynkowe i spowolnienie ruchów",
+        "mimowolne, obszerne ruchy pląsawicze",
+        "utratę czucia przy zachowanych ruchach",
+        "brak koordynacji ruchów przy zachowanej sile"
+      ],
+      "explanation": "Napięcie mięśni pozostaje dzięki układowi pozapiramidowemu; znikają ruchy dowolne sterowane drogami piramidowymi.",
+      "sourceExcerpt": "Zniszczenie ośrodków korowych u człowieka (np. wylew), inaczej niż u psa, powoduje niedowład spastyczny: zniesienie ruchów dowolnych przy zachowanym napięciu mięśni (dzięki układowi pozapiramidowemu).",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-107",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy",
+      "stems": [
+        "Pląsawica Huntingtona i choroba Parkinsona wiążą się z zaburzeniami:"
+      ],
+      "correct": [
+        "jąder (zwojów) podstawy"
+      ],
+      "distractors": [
+        "móżdżku",
+        "płata potylicznego",
+        "rdzenia kręgowego",
+        "hipokampa",
+        "jądra nadskrzyżowaniowego",
+        "nerwu błędnego"
+      ],
+      "explanation": "Jądra podstawy (układ pozapiramidowy) – schorzenia: Parkinson (spadek dopaminy na drodze istota czarna–prążkowie), ruchy pląsawicze, pląsawica Huntingtona.",
+      "sourceExcerpt": "Jądra (zwoje) podstawy ... Schorzenia: choroba Parkinsona ...; pląsawica Huntingtona – obszerne ruchy, grymasy twarzy.",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-nerwowy-108",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-nerwowy",
+      "stems": [
+        "Gałka blada jest ośrodkiem:"
+      ],
+      "correct": [
+        "ruchów pierwotnych i popędowych"
+      ],
+      "distractors": [
+        "rytmu dobowego i snu",
+        "widzenia i analizy barw",
+        "pragnienia i głodu",
+        "mowy i pisania",
+        "odruchów oddechowych i kaszlu",
+        "pamięci przestrzennej i nawigacji"
+      ],
+      "explanation": "Gałka blada (układ pozapiramidowy) – ośrodek ruchów pierwotnych i popędowych; prążkowie kontroluje gałkę bladą i istotę czarną.",
+      "sourceExcerpt": "Gałka blada – ośrodek ruchów pierwotnych i popędowych; prążkowie kontroluje gałkę bladą i istotę czarną.",
+      "difficulty": 2,
+      "status": "ok"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "bookId": "wyklady-biologiczne-podstawy-zachowan",
   "chapterId": "uklad-ruchu-i-fizjologia-miesni",
   "chapterTitle": "Układ ruchu i fizjologia mięśni",
-  "sourceHash": "cf3dcc397f9ef972f552e061ebe92563361b6772",
+  "sourceHash": "53b94dffc2d37e36d3254c2b8760015035a3607e",
   "questions": [
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-uklad-ruchu-i-fizjologia-miesni-01",
@@ -641,6 +641,193 @@
         "alt": "Schemat mięśnia ze ścięgnem połączonego nerwami z rdzeniem kręgowym; nazwy dwóch receptorów zakryte, przy jednej znak zapytania",
         "reveal": "images/wyklady-biologiczne-podstawy-zachowan/kontrola-skurczu-oryginal.webp"
       }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-ruchu-i-fizjologia-miesni-28",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-ruchu-i-fizjologia-miesni",
+      "stems": [
+        "Mięśnie antagonistyczne:"
+      ],
+      "correct": [
+        "działają przeciwnie, dzięki czemu ruch jest płynny i precyzyjny",
+        "wykonują ruchy przeciwne, przez co ruch jest płynny, a nie skokowy"
+      ],
+      "distractors": [
+        "odpowiadają za ten sam ruch i ułatwiają pracę mięśnia głównego",
+        "utrzymują postawę ciała i stabilizują stawy",
+        "kurczą się razem z mięśniem głównym, wzmacniając jego siłę",
+        "przyczepiają się do skóry, a nie do kości",
+        "są unerwiane wyłącznie przez neurony gamma",
+        "kurczą się powoli i niezależnie od woli"
+      ],
+      "explanation": "Antagonistyczne działają przeciwnie (zginacz–prostownik: czworogłowy prostuje, dwugłowy zgina nogę w kolanie); dzięki nim ruch jest płynny i precyzyjny.",
+      "sourceExcerpt": "Antagonistyczne - działają przeciwnie (np. zginacz–prostownik); dzięki nim ruch jest płynny i precyzyjny, a nie skokowy.",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-ruchu-i-fizjologia-miesni-29",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-ruchu-i-fizjologia-miesni",
+      "stems": [
+        "Mięśnie synergiczne:"
+      ],
+      "correct": [
+        "odpowiadają za ten sam ruch i ułatwiają pracę mięśnia głównego"
+      ],
+      "distractors": [
+        "działają przeciwnie do mięśnia głównego, wygładzając ruch",
+        "utrzymują postawę ciała i stabilizują stawy",
+        "hamują nadmierny skurcz mięśnia głównego",
+        "wywołują dany ruch, zmieniając położenie przyczepu dalszego",
+        "kurczą się wyłącznie izometrycznie",
+        "unerwiane są przez największe jednostki motoryczne"
+      ],
+      "explanation": "Synergiczne – ten sam ruch, ułatwiają pracę mięśnia głównego; antagonistyczne – przeciwnie; stabilizujące – postawa i stawy; protagonistyczne – ich skurcz wywołuje ruch.",
+      "sourceExcerpt": "Synergiczne - odpowiadają za ten sam ruch i ułatwiają pracę mięśnia głównego.",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-ruchu-i-fizjologia-miesni-30",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-ruchu-i-fizjologia-miesni",
+      "stems": [
+        "Każdy gruby filament miozynowy jest otoczony przez:"
+      ],
+      "correct": [
+        "sześć cienkich filamentów aktynowych"
+      ],
+      "distractors": [
+        "cztery cienkie filamenty aktynowe",
+        "dwa cienkie filamenty aktynowe",
+        "osiem cienkich filamentów aktynowych",
+        "dwanaście cienkich filamentów aktynowych",
+        "sześć grubych filamentów miozynowych",
+        "trzy filamenty tropomiozyny"
+      ],
+      "explanation": "Grube filamenty to miozyna, cienkie – aktyna (z tropomiozyną); każdy gruby otaczają 6 cienkich.",
+      "sourceExcerpt": "Każdy gruby filament miozynowy otoczony jest sześcioma cienkimi filamentami aktynowymi.",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-ruchu-i-fizjologia-miesni-31",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-ruchu-i-fizjologia-miesni",
+      "stems": [
+        "W mechanizmie ślizgowym skurczu mięśnia jony wapnia:"
+      ],
+      "correct": [
+        "wiążą się z troponiną, przez co tropomiozyna zsuwa się z aktyny",
+        "łączą się z troponiną, co odsuwa tropomiozynę i odsłania aktynę"
+      ],
+      "distractors": [
+        "wiążą się z miozyną i skracają jej grube filamenty",
+        "rozkładają tropomiozynę na krótsze fragmenty",
+        "odczepiają główki miozyny od filamentów aktyny",
+        "skracają same filamenty aktynowe w sarkomerze",
+        "oddalają od siebie sąsiednie błony graniczne Z",
+        "przenoszą acetylocholinę do wnętrza włókna"
+      ],
+      "explanation": "Ca²⁺ + troponina → tropomiozyna zsuwa się z aktyny → główki miozyny zaczepiają o aktynę i wciągają ją → błony Z się zbliżają, sarkomer się skraca.",
+      "sourceExcerpt": "Przebieg: Ca²⁺ wiąże się z troponiną → tropomiozyna zsuwa się z aktyny → główki miozyny zaczepiają o aktynę i wciągają ją między filamenty miozyny → maleje odległość między błonami Z → sarkomer się skraca.",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-ruchu-i-fizjologia-miesni-32",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-ruchu-i-fizjologia-miesni",
+      "stems": [
+        "Sarkomer obejmuje:"
+      ],
+      "correct": [
+        "prążek anizotropowy i dwie połówki sąsiednich prążków izotropowych"
+      ],
+      "distractors": [
+        "prążek izotropowy i dwie połówki sąsiednich prążków anizotropowych",
+        "dwa pełne prążki anizotropowe połączone błoną Z",
+        "całe włókno mięśniowe od ścięgna do ścięgna",
+        "jedną komórkę mięśniową wraz z jądrem",
+        "neuron ruchowy z unerwianymi włóknami",
+        "tylko cienkie filamenty między dwiema błonami Z"
+      ],
+      "explanation": "Sarkomer – najmniejsza kurczliwa jednostka miofibryli: prążek anizotropowy (miozyna) i dwie połówki prążka izotropowego (aktyna przyczepiona do błony Z).",
+      "sourceExcerpt": "sarkomer → najmniejsza kurczliwa jednostka miofibryli – prążek anizotropowy (miozyna) i dwie sąsiadujące połówki prążka izotropowego (aktyna przyczepiona do błony granicznej Z)",
+      "difficulty": 3,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-ruchu-i-fizjologia-miesni-33",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-ruchu-i-fizjologia-miesni",
+      "stems": [
+        "Mięśnie gałki ocznej mają małe jednostki motoryczne (jeden nerw unerwia kilka komórek), ponieważ:"
+      ],
+      "correct": [
+        "zapewnia to dużą precyzję ruchu",
+        "pozwala to na bardzo precyzyjne ruchy"
+      ],
+      "distractors": [
+        "zapewnia to największą siłę skurczu",
+        "pozwala to kurczyć się bez acetylocholiny",
+        "chroni to mięśnie przed zmęczeniem",
+        "pozwala to na skurcze wyłącznie izometryczne",
+        "umożliwia to skurcz niezależny od woli",
+        "zastępuje to receptory długości mięśnia"
+      ],
+      "explanation": "Małe jednostki (1 nerw → kilka komórek) – precyzja; duże (1 nerw → 100 i więcej komórek) – gdy precyzja nie jest potrzebna.",
+      "sourceExcerpt": "Małe jednostki (1 nerw → kilka komórek, np. mięśnie gałki ocznej) – precyzja; duże (1 nerw → 100 i więcej komórek) – gdy precyzja nie jest potrzebna.",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-ruchu-i-fizjologia-miesni-34",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-ruchu-i-fizjologia-miesni",
+      "stems": [
+        "Wrzecionka nerwowo-mięśniowe zbudowane są z komórek intrafuzalnych unerwianych przez neurony:"
+      ],
+      "correct": [
+        "gamma"
+      ],
+      "distractors": [
+        "alfa",
+        "piramidowe kory ruchowej",
+        "przywspółczulne",
+        "dopaminergiczne",
+        "zwojowe siatkówki",
+        "współczulne zazwojowe"
+      ],
+      "explanation": "Wrzecionka (receptory długości) – komórki intrafuzalne unerwiane przez neurony gamma; chronią mięsień przed zerwaniem. Nerw alfa wywołuje skurcz mięśnia.",
+      "sourceExcerpt": "Wrzecionko nerwowo-mięśniowe ... Zbudowane z komórek intrafuzalnych unerwianych przez neurony gamma; chronią mięsień przed zerwaniem.",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-uklad-ruchu-i-fizjologia-miesni-35",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "uklad-ruchu-i-fizjologia-miesni",
+      "stems": [
+        "Gdy skurcz jest zbyt silny, ciałka buławkowate w ścięgnach wywołują:"
+      ],
+      "correct": [
+        "rozkurcz mięśnia i pobudzenie jego antagonisty"
+      ],
+      "distractors": [
+        "silniejszy skurcz mięśnia i rozkurcz antagonisty",
+        "skurcz tężcowy całego mięśnia",
+        "pobudzenie neuronów gamma we wrzecionkach",
+        "zahamowanie wydzielania wapnia w całym ciele",
+        "jednoczesny skurcz mięśnia i jego antagonisty",
+        "zablokowanie receptorów acetylocholiny"
+      ],
+      "explanation": "Ciałka buławkowate (receptor napięcia) blokują nadmierne kurczenie: wywołują rozkurcz mięśnia i pobudzenie antagonisty.",
+      "sourceExcerpt": "Ciałka buławkowate w ścięgnach - (receptor napięcia) ... Przy zbyt silnym skurczu wywołują rozkurcz mięśnia i pobudzenie jego antagonisty.",
+      "difficulty": 2,
+      "status": "ok"
     }
   ]
 }

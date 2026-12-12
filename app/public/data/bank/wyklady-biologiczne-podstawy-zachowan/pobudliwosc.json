@@ -2,7 +2,7 @@
   "bookId": "wyklady-biologiczne-podstawy-zachowan",
   "chapterId": "pobudliwosc",
   "chapterTitle": "Pobudliwość",
-  "sourceHash": "64da2c5567486b75853cf196822dcb2852124008",
+  "sourceHash": "7cd13824a27bdbc98f63bdf12dd46bba4a12c7eb",
   "questions": [
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-pobudliwosc-01",
@@ -1610,6 +1610,218 @@
         "alt": "Trzy rysunki cząsteczki dopasowanej do receptora: (a) neuroprzekaźnik, (b) i (c) inne cząsteczki; tytuł i podpisy (b), (c) zakryte, przy jednej znak zapytania",
         "reveal": "images/wyklady-biologiczne-podstawy-zachowan/agonista-antagonista-oryginal.webp"
       }
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-pobudliwosc-67",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "pobudliwosc",
+      "stems": [
+        "Wzgórek aksonalny to miejsce neuronu, w którym:",
+        "Czym wyróżnia się wzgórek aksonalny?"
+      ],
+      "correct": [
+        "powstaje impuls, bo jest to najbardziej pobudliwa część neuronu",
+        "rodzi się impuls nerwowy – to najbardziej pobudliwy fragment neuronu"
+      ],
+      "distractors": [
+        "neuroprzekaźnik jest uwalniany do szczeliny synaptycznej",
+        "neuroprzekaźnik jest wychwytywany zwrotnie do kolbki",
+        "impulsy od innych neuronów są odbierane przez kolce",
+        "komórki Schwanna wytwarzają otoczkę mielinową",
+        "kończy się transport aksonalny neuroprzekaźników",
+        "impuls przeskakuje między przewężeniami Ranviera"
+      ],
+      "explanation": "Wzgórek aksonalny jest najbardziej pobudliwą częścią neuronu – tu powstaje impuls, który biegnie wzdłuż aksonu do drzewka końcowego.",
+      "sourceExcerpt": "Wzgórek aksonalny – najbardziej pobudliwa część neuronu; tu powstaje impuls, który biegnie wzdłuż aksonu w stronę drzewka końcowego.",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-pobudliwosc-68",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "pobudliwosc",
+      "stems": [
+        "Ciałka Nissla w neuronie:"
+      ],
+      "correct": [
+        "wytwarzają neuroprzekaźniki, które trafiają do kolbek",
+        "produkują neurotransmitery transportowane do kolbek"
+      ],
+      "distractors": [
+        "wytwarzają otoczkę mielinową wokół aksonu",
+        "usuwają neuroprzekaźnik ze szczeliny synaptycznej",
+        "tworzą wypustkami barierę krew–mózg",
+        "rozkładają obumarłe neurony dzięki właściwościom żernym",
+        "pompują jony sodu na zewnątrz komórki",
+        "łączą błony dwóch neuronów białkowymi porami"
+      ],
+      "explanation": "Ciałka Nissla produkują neurotransmitery, które transportem aksonalnym trafiają do kolbek synaptycznych; występują tylko w komórkach nerwowych.",
+      "sourceExcerpt": "Ciałka Nissla - produkują neurotransmitery - są transportowane transportem aksonalnym do kolbek synaptycznych aksonu. Występują tylko w komórkach nerwowych.",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-pobudliwosc-69",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "pobudliwosc",
+      "stems": [
+        "We włóknach bezrdzennych (bez mieliny) impuls przewodzony jest:"
+      ],
+      "correct": [
+        "w sposób ciągły"
+      ],
+      "distractors": [
+        "w sposób skokowy",
+        "wyłącznie antydromowo",
+        "saltatoryjnie",
+        "tylko przez synapsy elektryczne",
+        "metabotropowo",
+        "skokowo między przewężeniami"
+      ],
+      "explanation": "Ze względu na włókno: przewodzenie ciągłe we włóknach bezrdzennych, skokowe we włóknach rdzennych (z mieliną).",
+      "sourceExcerpt": "Ze względu na włókno: przewodzenie ciągłe we włóknach bezrdzennych (bez mieliny) i skokowe we włóknach rdzennych (z mieliną).",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-pobudliwosc-70",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "pobudliwosc",
+      "stems": [
+        "Synapsy aferentne (zbierające informację) służą:"
+      ],
+      "correct": [
+        "konwergencji informacji"
+      ],
+      "distractors": [
+        "dywergencji informacji",
+        "rozsyłaniu informacji do wielu komórek",
+        "hamowaniu presynaptycznemu",
+        "przewodzeniu antydromowemu",
+        "habituacji",
+        "wychwytowi zwrotnemu"
+      ],
+      "explanation": "Synapsy aferentne – konwergencja (zbieganie się) informacji; synapsy eferentne – dywergencja (rozbieganie się).",
+      "sourceExcerpt": "Synapsy aferentne – konwergencja informacji; synapsy eferentne – dywergencja informacji.",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-pobudliwosc-71",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "pobudliwosc",
+      "stems": [
+        "Potencjały postsynaptyczne (PSP), w odróżnieniu od potencjału czynnościowego:"
+      ],
+      "correct": [
+        "sumują się przestrzennie i czasowo",
+        "mogą się sumować w czasie i w przestrzeni"
+      ],
+      "distractors": [
+        "działają na zasadzie „wszystko albo nic”",
+        "mają zawsze tę samą amplitudę",
+        "są zawsze pobudzające",
+        "przewodzą się skokowo wzdłuż aksonu",
+        "nie mogą wywołać hiperpolaryzacji",
+        "powstają tylko we wzgórku aksonalnym"
+      ],
+      "explanation": "PSP sumują się przestrzennie i czasowo; mogą być pobudzające lub hamujące (hamujące = hiperpolaryzacja). Potencjał czynnościowy działa na zasadzie „wszystko albo nic”.",
+      "sourceExcerpt": "Potencjały postsynaptyczne (PSP) sumują się przestrzennie i czasowo (inaczej niż potencjał czynnościowy); mogą być pobudzające lub hamujące (hamujące = hiperpolaryzacja).",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-pobudliwosc-72",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "pobudliwosc",
+      "stems": [
+        "Amfetamina zwiększa aktywność ruchową i wywołuje zachowania stereotypowe, ponieważ:"
+      ],
+      "correct": [
+        "pobudza receptory dopaminowe"
+      ],
+      "distractors": [
+        "blokuje receptory dopaminowe",
+        "blokuje receptory acetylocholiny",
+        "przyspiesza rozkład dopaminy przez MAO",
+        "wzmacnia działanie GABA",
+        "hamuje wydzielanie noradrenaliny",
+        "blokuje wychwyt zwrotny serotoniny"
+      ],
+      "explanation": "Amfetamina pobudza receptory dopaminowe (wzrost aktywności ruchowej, zachowania stereotypowe). Receptory dopaminowe blokują np. neuroleptyki.",
+      "sourceExcerpt": "Amfetamina pobudza receptory dopaminowe (zwiększa aktywność ruchową, zachowania stereotypowe).",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-pobudliwosc-73",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "pobudliwosc",
+      "stems": [
+        "Aktywne peptydy, które aktywują lub dezaktywują enzymy występujące w błonach komórek, to:"
+      ],
+      "correct": [
+        "modulatory synaptyczne"
+      ],
+      "distractors": [
+        "koneksyny",
+        "receptory jonotropowe",
+        "białka wychwytu zwrotnego",
+        "pompy sodowo-potasowe",
+        "kanały jonowe bramkowane napięciem",
+        "ciałka Nissla"
+      ],
+      "explanation": "Modulatory synaptyczne – aktywne peptydy aktywujące lub dezaktywujące enzymy w błonach komórek.",
+      "sourceExcerpt": "Modulatory synaptyczne – aktywne peptydy, które aktywują lub dezaktywują enzymy występujące w błonach komórek.",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-pobudliwosc-74",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "pobudliwosc",
+      "stems": [
+        "Po odstawieniu długo przyjmowanego antagonisty receptorów pojawia się bardzo silne pobudzenie, ponieważ:"
+      ],
+      "correct": [
+        "receptorów jest wtedy za dużo w stosunku do neuroprzekaźnika",
+        "liczba receptorów wzrosła w czasie przyjmowania antagonisty"
+      ],
+      "distractors": [
+        "receptorów jest wtedy za mało w stosunku do neuroprzekaźnika",
+        "neuroprzekaźnik przestaje być wychwytywany zwrotnie",
+        "enzym MAO przestaje rozkładać neuroprzekaźnik",
+        "synapsy chemiczne zamieniają się w elektryczne",
+        "receptory przestają być jonotropowe",
+        "neuroprzekaźnik przestaje być produkowany"
+      ],
+      "explanation": "Antagonista powoduje wzrost liczby receptorów; po odstawieniu jest ich za dużo → bardzo silne pobudzenie. Po odstawieniu agonisty receptorów jest za mało.",
+      "sourceExcerpt": "Mechanizm: po odstawieniu antagonisty receptorów jest za dużo → bardzo silne pobudzenie; po odstawieniu agonisty receptorów jest za mało w stosunku do ilości neuroprzekaźnika.",
+      "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-pobudliwosc-75",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "pobudliwosc",
+      "stems": [
+        "W porównaniu z synapsami chemicznymi synapsy elektryczne są:"
+      ],
+      "correct": [
+        "mniej plastyczne i przekazują proste komunikaty"
+      ],
+      "distractors": [
+        "bardziej plastyczne i przekazują złożone komunikaty",
+        "wolniejsze, bo wymagają uwolnienia przekaźnika",
+        "jednokierunkowe, bo są asymetryczne",
+        "zależne od wychwytu zwrotnego przekaźnika",
+        "oparte na receptorach metabotropowych",
+        "obecne tylko w obwodowym układzie nerwowym"
+      ],
+      "explanation": "Synapsy elektryczne (koneksyny) – bez opóźnienia, dwukierunkowe, mniej plastyczne, przekazują proste komunikaty.",
+      "sourceExcerpt": "Synapsy elektryczne ... Mniej plastyczne, przekazują proste komunikaty.",
+      "difficulty": 2,
+      "status": "ok"
     }
   ]
 }

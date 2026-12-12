@@ -2,7 +2,7 @@
   "bookId": "wyklady-biologiczne-podstawy-zachowan",
   "chapterId": "organizacja-ludzkiego-ciala",
   "chapterTitle": "Organizacja ludzkiego ciała",
-  "sourceHash": "9e3baf24a158a87849ffea15ff02c539950a4c64",
+  "sourceHash": "e71bfd45d9702dd214a6c1fdb4e2e2f70ffa82d7",
   "questions": [
     {
       "id": "wyklady-biologiczne-podstawy-zachowan-organizacja-ludzkiego-ciala-01",
@@ -376,6 +376,52 @@
       "explanation": "„Podstawą zainteresowania biologii jest informacja, nie materia, bo materia przez nas przepływa.”",
       "sourceExcerpt": "Istotę organizmu stanowi jego struktura informacyjna. „Podstawą zainteresowania biologii jest informacja, nie materia, bo materia przez nas przepływa.”",
       "difficulty": 2,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-organizacja-ludzkiego-ciala-17",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "organizacja-ludzkiego-ciala",
+      "stems": [
+        "W którym okresie życia przeważa katabolizm nad anabolizmem?"
+      ],
+      "correct": [
+        "w starości"
+      ],
+      "distractors": [
+        "w okresie rozwoju",
+        "w okresie wzrostu",
+        "w dzieciństwie",
+        "w okresie dojrzewania",
+        "w dorosłości",
+        "w życiu płodowym"
+      ],
+      "explanation": "W okresie rozwoju przeważa anabolizm, w dorosłości procesy się równoważą, w starości przeważa katabolizm.",
+      "sourceExcerpt": "W okresie rozwoju przeważa anabolizm, w dorosłości procesy się równoważą, w starości przeważa katabolizm.",
+      "difficulty": 1,
+      "status": "ok"
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-organizacja-ludzkiego-ciala-18",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "organizacja-ludzkiego-ciala",
+      "stems": [
+        "W okresie rozwoju i wzrostu organizmu przeważa:"
+      ],
+      "correct": [
+        "anabolizm"
+      ],
+      "distractors": [
+        "katabolizm",
+        "apoptoza",
+        "glikoliza",
+        "sprzężenie zwrotne dodatnie",
+        "emergentyzm",
+        "homologia"
+      ],
+      "explanation": "Anabolizm (budowa organizmu z pokarmu) przeważa w okresie rozwoju; w starości przeważa katabolizm.",
+      "sourceExcerpt": "W okresie rozwoju przeważa anabolizm, w dorosłości procesy się równoważą, w starości przeważa katabolizm.",
+      "difficulty": 1,
       "status": "ok"
     }
   ]

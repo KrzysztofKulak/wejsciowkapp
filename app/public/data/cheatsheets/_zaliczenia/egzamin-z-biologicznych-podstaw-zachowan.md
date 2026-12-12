@@ -1,4 +1,4 @@
-> Zakres: całe **Fiszki Profesora** (8 rozdziałów: organizacja i neuron, mięśnie i rdzeń, mózgowie, układ autonomiczny, zmysły, hormony, krążenie i oddychanie, genetyka i płeć) oraz wykłady **„Układ nerwowy (cz. 2)”** i **„29.11.2026”** (pamięć, rytm dobowy, wzrok, słuch, skóra, smak, węch, równowaga – z pytaniami z obrazkami ze slajdów). Pełne ściągi są przy każdym rozdziale – tu tylko **pary, które najłatwiej pomylić**.
+> Zakres: całe **Fiszki Profesora** (8 rozdziałów: organizacja i neuron, mięśnie i rdzeń, mózgowie, układ autonomiczny, zmysły, hormony, krążenie i oddychanie, genetyka i płeć) oraz wykłady **„Układ nerwowy (cz. 2)”**, **„29.11.2026”** (pamięć, rytm dobowy, wzrok, słuch, skóra, smak, węch, równowaga – z pytaniami z obrazkami ze slajdów) i **„12.12.2026”** (hormony). Pełne ściągi są przy każdym rozdziale – tu tylko **pary, które najłatwiej pomylić**.
 
 ## Najczęstsze pułapki
 
@@ -29,6 +29,10 @@
 | kolby Krausego / ciałka Ruffiniego | **zimno** / **ciepło** |
 | włókna bólowe z mieliną / typu C | ból **ostry, kłujący** / **piekący, rozlany** |
 | hipertrofia kompensacyjna / zanik wyrównawczy / odbicie | hormonu **za mało** → rozrost / hormon **z zewnątrz** → zanik / **odstawienie** → wyrzut ACTH |
+| liberyny / hormony tylnego płata | do **przedniego** płata **żyłami wrotnymi** / do **tylnego** **wzdłuż aksonów** z podwzgórza |
+| sterydowe / aminokwasowe | **cholesterol**: kora nadnerczy, gonady, ciałko żółte / podwzgórze, szyszynka, tarczyca, przytarczyce, wyspy Langerhansa |
+| kora / rdzeń nadnerczy w stresie | **CRH → ACTH → glikokortykoidy** / nerwy współczulne → **adrenalina, noradrenalina** |
+| melatonina a hormony | **hamuje** gonadotropiny, T3 i T4 / **pobudza** prolaktynę |
 | wazopresyna / oksytocyna | **zatrzymuje wodę**, kurczy naczynia / **poród**, wypływ mleka |
 | FSH / LH (kobiety) | **dojrzewanie** pęcherzyka / **owulacja**, ciałko żółte |
 | parathormon / kalcytonina | wapń **z kości** / wapń **do kości** |

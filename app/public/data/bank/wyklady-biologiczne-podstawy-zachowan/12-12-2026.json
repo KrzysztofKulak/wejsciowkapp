@@ -1,0 +1,841 @@
+{
+  "bookId": "wyklady-biologiczne-podstawy-zachowan",
+  "chapterId": "12-12-2026",
+  "chapterTitle": "12.12.2026",
+  "sourceHash": "2a2fd5fb5ba593d2e13c1639920d7516c0849609",
+  "questions": [
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-12-12-2026-01",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "12-12-2026",
+      "stems": [
+        "Hormon to:"
+      ],
+      "correct": [
+        "przekaźnik chemiczny regulujący funkcje życiowe organizmu"
+      ],
+      "distractors": [
+        "neuroprzekaźnik działający tylko w szczelinie synaptycznej",
+        "enzym rozkładający składniki pokarmowe",
+        "białko budujące błony komórkowe",
+        "receptor w błonie komórki docelowej",
+        "jon regulujący potencjał spoczynkowy",
+        "komórka gruczołu wydzielania wewnętrznego"
+      ],
+      "explanation": "Hormon (gr. hormao – „pobudzać”) – przekaźnik chemiczny regulujący funkcje życiowe; zwykle pobudza zmiany aktywności metabolicznej tkanek. Układ dokrewny – gruczoły i tkanki wydzielające hormony.",
+      "sourceExcerpt": "Ilustracja (slajd „Definicje”): Hormon (gr. hormao – „pobudzać”) – przekaźnik chemiczny regulujący funkcje życiowe organizmu. Jego działanie polega zwykle na pobudzaniu zmian aktywności metabolicznej tkanek.",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-12-12-2026-02",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "12-12-2026",
+      "stems": [
+        "Hormony charakteryzują się specyficznością, co oznacza, że:"
+      ],
+      "correct": [
+        "działają tylko na komórki, które mają odpowiednie receptory"
+      ],
+      "distractors": [
+        "każdy hormon działa na wszystkie komórki ciała",
+        "każdy gruczoł wydziela tylko jeden hormon",
+        "działają wyłącznie w miejscu wydzielenia",
+        "każdy hormon ma własny gruczoł w mózgu",
+        "działają tylko w określonej porze doby",
+        "wydzielane są wyłącznie pod wpływem stresu"
+      ],
+      "explanation": "Działanie hormonu jest uwarunkowane obecnością odpowiednich receptorów w komórkach docelowych.",
+      "sourceExcerpt": "Ilustracja (slajd „Definicje”): Hormony charakteryzują się specyficznością – ich działanie uwarunkowane jest obecnością odpowiednich receptorów w komórkach docelowych.",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-12-12-2026-03",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "12-12-2026",
+      "stems": [
+        "Hormony sterydowe są pochodnymi:"
+      ],
+      "correct": [
+        "cholesterolu"
+      ],
+      "distractors": [
+        "aminokwasów",
+        "glukozy",
+        "kwasów nukleinowych",
+        "serotoniny",
+        "białek osocza",
+        "witaminy A"
+      ],
+      "explanation": "Sterydowe – pochodne cholesterolu (kora nadnerczy, gonady, ciałko żółte); druga grupa – hormony z aminokwasów lub ich pochodnych.",
+      "sourceExcerpt": "Podział hormonów ze względu na budowę: sterydowe – pochodne cholesterolu; z kory nadnerczy, gonad, ciałka żółtego.",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-12-12-2026-04",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "12-12-2026",
+      "stems": [
+        "Hormony sterydowe produkowane są m.in. w:"
+      ],
+      "correct": [
+        "korze nadnerczy, gonadach i ciałku żółtym"
+      ],
+      "distractors": [
+        "tarczycy, przytarczycach i szyszynce",
+        "podwzgórzu i wyspach Langerhansa",
+        "rdzeniu nadnerczy i tylnym płacie przysadki",
+        "szyszynce i podwzgórzu",
+        "przytarczycach i wyspach Langerhansa",
+        "tarczycy i rdzeniu nadnerczy"
+      ],
+      "explanation": "Sterydowe: kora nadnerczy, gonady, ciałko żółte. Aminokwasowe: podwzgórze, szyszynka, tarczyca, przytarczyce, wyspy Langerhansa.",
+      "sourceExcerpt": "sterydowe – pochodne cholesterolu; z kory nadnerczy, gonad, ciałka żółtego; aminokwasowe (lub pochodne) – z podwzgórza, szyszynki, tarczycy, przytarczyc, wysp Langerhansa",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-12-12-2026-05",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "12-12-2026",
+      "stems": [
+        "Hormony zbudowane z aminokwasów (lub ich pochodnych) produkowane są m.in. w:"
+      ],
+      "correct": [
+        "tarczycy, szyszynce i wyspach Langerhansa"
+      ],
+      "distractors": [
+        "korze nadnerczy, gonadach i ciałku żółtym",
+        "korze nadnerczy i ciałku żółtym",
+        "gonadach i korze nadnerczy",
+        "ciałku żółtym i jajnikach",
+        "jądrach i korze nadnerczy",
+        "ciałku żółtym i jądrach"
+      ],
+      "explanation": "Aminokwasowe: podwzgórze, szyszynka, tarczyca, przytarczyce, wyspy Langerhansa. Sterydowe: kora nadnerczy, gonady, ciałko żółte.",
+      "sourceExcerpt": "aminokwasowe (lub pochodne) – z podwzgórza, szyszynki, tarczycy, przytarczyc, wysp Langerhansa",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-12-12-2026-06",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "12-12-2026",
+      "stems": [
+        "Hormony sterydowe mogą wpływać na ekspresję genów, ponieważ:"
+      ],
+      "correct": [
+        "mają drobne cząsteczki, które wnikają do wnętrza komórek"
+      ],
+      "distractors": [
+        "wiążą się tylko z receptorami w błonie komórkowej",
+        "są wydzielane wprost do szczeliny synaptycznej",
+        "są zbudowane z aminokwasów jak białka",
+        "nie przenikają przez błony, więc działają długo",
+        "są transportowane wzdłuż aksonów z podwzgórza",
+        "rozkładają się na nukleotydy w cytoplazmie"
+      ],
+      "explanation": "Sterydy mają drobne cząsteczki, wnikają do komórek i wpływają na ekspresję genów.",
+      "sourceExcerpt": "Sterydy mają drobne cząsteczki, przez co wnikają do komórek i wpływają na ekspresję genów",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-12-12-2026-07",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "12-12-2026",
+      "stems": [
+        "Liberyny z podwzgórza docierają do przedniego płata przysadki:"
+      ],
+      "correct": [
+        "żyłami wrotnymi przysadki"
+      ],
+      "distractors": [
+        "wzdłuż aksonów",
+        "z płynem mózgowo-rdzeniowym",
+        "przez szczeliny synaptyczne",
+        "naczyniami chłonnymi",
+        "przez tylny płat",
+        "przez krążenie ogólne"
+      ],
+      "explanation": "Liberyny płyną żyłami wrotnymi do przedniego płata; hormony tylnego płata (oksytocyna, wazopresyna) są transportowane wzdłuż aksonów z podwzgórza.",
+      "sourceExcerpt": "Liberyny z podwzgórza płyną żyłami wrotnymi do przedniego płata przysadki, gdzie pobudzają lub hamują wydzielanie jego hormonów.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-12-12-2026-08",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "12-12-2026",
+      "stems": [
+        "Hormonem podwzgórza, który hamuje wydzielanie hormonów przedniego płata przysadki, jest:"
+      ],
+      "correct": [
+        "somatostatyna"
+      ],
+      "distractors": [
+        "kortykoliberyna",
+        "tyreoliberyna",
+        "luliberyna",
+        "somatokrynina",
+        "oksytocyna",
+        "wazopresyna"
+      ],
+      "explanation": "Uwalniające: kortykoliberyna (CRF-41), tyreoliberyna (TRH), luliberyny (LH-RH), somatokrynina (GRF-44). Hamujące: somatostatyna (SOM), prolaktostatyna (PIF).",
+      "sourceExcerpt": "Uwalniające: kortykoliberyna (CRF-41), tyreoliberyna (TRH), luliberyny (LH-RH), somatokrynina (GRF-44). Hamujące: somatostatyna (SOM), prolaktostatyna (PIF).",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-12-12-2026-09",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "12-12-2026",
+      "stems": [
+        "Tylny płat przysadki gromadzi i wydziela:"
+      ],
+      "correct": [
+        "oksytocynę i wazopresynę (ADH)"
+      ],
+      "distractors": [
+        "FSH i LH",
+        "ACTH i tyreotropinę",
+        "hormon wzrostu i prolaktynę",
+        "melatoninę i serotoninę",
+        "liberyny i statyny",
+        "kortyzol i adrenalinę"
+      ],
+      "explanation": "Oksytocyna i wazopresyna powstają w podwzgórzu, są transportowane aksonami i magazynowane w tylnym płacie przysadki.",
+      "sourceExcerpt": "Tylny płat przysadki – oksytocyna i wazopresyna (transportowane wzdłuż aksonów z podwzgórza).",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-12-12-2026-10",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "12-12-2026",
+      "stems": [
+        "Oksytocyna i wazopresyna są wytwarzane:"
+      ],
+      "correct": [
+        "w podwzgórzu, skąd wędrują aksonami do tylnego płata przysadki"
+      ],
+      "distractors": [
+        "w tylnym płacie przysadki, który je produkuje i wydziela",
+        "w przednim płacie, skąd płyną żyłami wrotnymi do tylnego",
+        "w korze nadnerczy pod wpływem ACTH",
+        "w szyszynce, z serotoniny",
+        "w tarczycy pod wpływem tyreotropiny",
+        "w ciałku żółtym, z cholesterolu"
+      ],
+      "explanation": "Neurohormony produkowane w podwzgórzu i magazynowane w tylnym płacie: aksony neuronów podwzgórza sięgają tylnego płata, hormony płyną w pęcherzykach neurosekrecyjnych.",
+      "sourceExcerpt": "Ilustracja (slajd „Tylny płat przysadki”): Aksony komórek neuronalnych z podwzgórza sięgają do tylnego płatu przysadki. Hormony transportowane są wzdłuż aksonów w pęcherzykach neurosekrecyjnych.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-12-12-2026-11",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "12-12-2026",
+      "stems": [
+        "Po utracie krwi osmodetektory podwzgórza wykrywają wzrost ciśnienia osmotycznego i uwalniana jest wazopresyna. Jak działa?"
+      ],
+      "correct": [
+        "zwiększa zwrotne wchłanianie wody w nerkach i kurczy naczynia"
+      ],
+      "distractors": [
+        "zwiększa wydalanie wody z moczem i rozszerza naczynia",
+        "wywołuje skurcze mięśniówki macicy",
+        "obniża ciśnienie krwi przez rozkurcz naczyń",
+        "pobudza wydzielanie mleka przez gruczoły",
+        "przyspiesza rozpad tłuszczów w tkankach",
+        "hamuje wydzielanie hormonu wzrostu"
+      ],
+      "explanation": "Wazopresyna (AVP, ADH) obkurcza naczynia i zwiększa resorpcję zwrotną w kanalikach nerkowych – hamuje utratę wody.",
+      "sourceExcerpt": "Wazopresyna (AVP, ADH) – obkurcza naczynia i zwiększa zwrotne wchłanianie wody w nerkach; uwalnia się, gdy osmodetektory podwzgórza wykryją wzrost ciśnienia osmotycznego (np. utrata krwi).",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-12-12-2026-12",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "12-12-2026",
+      "stems": [
+        "Oksytocyna wywołuje m.in.:"
+      ],
+      "correct": [
+        "skurcze mięśniówki macicy w trakcie porodu"
+      ],
+      "distractors": [
+        "zwrotne wchłanianie wody w nerkach",
+        "pęknięcie pęcherzyka Graafa",
+        "wzrost kanalików nasiennych",
+        "obkurczenie naczyń krwionośnych",
+        "wzrost chrząstki wzrostowej",
+        "wydzielanie testosteronu"
+      ],
+      "explanation": "Oksytocyna – skurcze macicy przy porodzie, wypływ mleka przy drażnieniu brodawki, wydzielanie odruchowe i przy stosunku.",
+      "sourceExcerpt": "Oksytocyna – skurcze mięśniówki macicy przy porodzie, wypływ mleka przy drażnieniu brodawki, wydzielanie odruchowe i przy stosunku.",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-12-12-2026-13",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "12-12-2026",
+      "stems": [
+        "W osi podwzgórze–przysadka–tarczyca hormony tarczycy T3 i T4 hamują zwrotnie wydzielanie:"
+      ],
+      "correct": [
+        "tyreotropiny i tyreoliberyny"
+      ],
+      "distractors": [
+        "tylko własnych hormonów w tarczycy",
+        "insuliny przez wyspy Langerhansa",
+        "ACTH i kortykoliberyny",
+        "oksytocyny i wazopresyny",
+        "melatoniny przez szyszynkę",
+        "hormonu wzrostu i prolaktyny"
+      ],
+      "explanation": "Sprzężenie zwrotne ujemne: spadek BMR → więcej TSH-RF (podwzgórze) → więcej tyreotropiny → więcej T3 i T4 → szybsza przemiana materii; T3 i T4 hamują wydzielanie tyreotropiny i tyreoliberyny.",
+      "sourceExcerpt": "Ilustracja (slajd „Przykład sprzężenia zwrotnego ujemnego”): spadek BMR → wzrost wydzielania tyreoliberyny TSH-RF przez podwzgórze → tyreotropiny przez przysadkę → hormonów tarczycy T3 i T4 → wzrost tempa przemiany materii; strzałki (–) od T3/T4 do tyreotropiny i tyreoliberyny.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-12-12-2026-14",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "12-12-2026",
+      "stems": [
+        "W reakcji na stres podwzgórze wydziela CRH, które pobudza przysadkę do wydzielania:"
+      ],
+      "correct": [
+        "ACTH"
+      ],
+      "distractors": [
+        "tyreotropiny",
+        "folikulostymuliny",
+        "hormonu luteinizującego",
+        "hormonu wzrostu",
+        "prolaktyny",
+        "oksytocyny"
+      ],
+      "explanation": "Stres: podwzgórze → CRH → przysadka → ACTH → kora nadnerczy → glikokortykoidy; równolegle nerwy współczulne → rdzeń nadnerczy → adrenalina i noradrenalina.",
+      "sourceExcerpt": "Ilustracja (slajd „Reakcja na stres – rola nadnerczy”): podwzgórze → CRH → przysadka → ACTH → kora nadnerczy → glikokortykoidy; podwzgórze → nerwy współczulne → rdzeń nadnerczy → adrenalina, noradrenalina.",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-12-12-2026-15",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "12-12-2026",
+      "stems": [
+        "ACTH pobudza korę nadnerczy do wydzielania:"
+      ],
+      "correct": [
+        "glikokortykoidów"
+      ],
+      "distractors": [
+        "adrenaliny i noradrenaliny",
+        "melatoniny",
+        "tyroksyny",
+        "insuliny",
+        "oksytocyny",
+        "prolaktyny"
+      ],
+      "explanation": "Kora nadnerczy (pod wpływem ACTH) – glikokortykoidy; rdzeń nadnerczy (nerwy współczulne) – adrenalina i noradrenalina.",
+      "sourceExcerpt": "Ilustracja (slajd „Reakcja na stres”): ACTH → kora nadnerczy → glikokortykoidy; nerwy współczulne → rdzeń nadnerczy → adrenalina, noradrenalina.",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-12-12-2026-16",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "12-12-2026",
+      "stems": [
+        "Do skutków działania glikokortykoidów w stresie należy:"
+      ],
+      "correct": [
+        "redukcja stanu zapalnego i hamowanie reakcji alergicznych"
+      ],
+      "distractors": [
+        "nasilenie stanu zapalnego i reakcji alergicznych",
+        "spadek poziomu cukru we krwi",
+        "gromadzenie rezerw tłuszczowych",
+        "spadek pojemności minutowej serca",
+        "rozszerzenie naczyń skóry i nerek",
+        "podwyższenie progu pobudliwości tworu siatkowatego"
+      ],
+      "explanation": "Glikokortykoidy: mobilizacja rezerw tłuszczowych, substraty do oddychania komórkowego, wzrost cukru we krwi, redukcja stanu zapalnego, hamowanie reakcji alergicznych.",
+      "sourceExcerpt": "Ilustracja (slajd „Reakcja na stres”): glikokortykoidy – mobilizacja rezerw tłuszczowych, dostarczenie substratów dla oddychania komórkowego, wzrost poziomu cukru we krwi, redukcja stanu zapalnego, hamowanie reakcji alergicznych.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-12-12-2026-17",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "12-12-2026",
+      "stems": [
+        "Adrenalina i noradrenalina z rdzenia nadnerczy powodują w stresie m.in.:"
+      ],
+      "correct": [
+        "rozszerzenie naczyń w mózgu i mięśniach oraz zwężenie naczyń skóry i nerek"
+      ],
+      "distractors": [
+        "zwężenie naczyń w mózgu i mięśniach oraz rozszerzenie naczyń skóry i nerek",
+        "spadek pojemności minutowej serca",
+        "podwyższenie progu pobudliwości tworu siatkowatego",
+        "spadek poziomu cukru we krwi",
+        "redukcję stanu zapalnego i hamowanie alergii",
+        "rozszerzenie wszystkich naczyń krwionośnych w ciele"
+      ],
+      "explanation": "Adrenalina i noradrenalina: wzrost pojemności minutowej serca, obniżenie progu pobudliwości tworu siatkowatego i rdzenia przedłużonego, zwężenie naczyń skóry i nerek, rozszerzenie naczyń mózgu i mięśni, wzrost cukru.",
+      "sourceExcerpt": "Ilustracja (slajd „Reakcja na stres”): adrenalina, noradrenalina – wzrost pojemności minutowej serca; obniżenie progu pobudliwości tworu siatkowatego mózgu i rdzenia przedłużonego; zwężenie naczyń krwionośnych skóry i nerek; rozszerzenie naczyń w mózgu i w mięśniach; wzrost poziomu cukru we krwi.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-12-12-2026-18",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "12-12-2026",
+      "stems": [
+        "Hipertrofia kompensacyjna to:"
+      ],
+      "correct": [
+        "przerost gruczołu dokrewnego pod wpływem odpowiedniego hormonu tropowego",
+        "namnażanie komórek gruczołu, gdy stężenie jego hormonu jest stale za niskie"
+      ],
+      "distractors": [
+        "zanik gruczołu po przewlekłym podawaniu jego hormonu z zewnątrz",
+        "przejściowy wyrzut hormonu nadrzędnego po odstawieniu hormonu",
+        "nadmierne wydzielanie prolaktyny przez guz przysadki",
+        "przerost mięśni szkieletowych pod wpływem treningu",
+        "spadek liczby receptorów po długim działaniu agonisty",
+        "zahamowanie wydzielania hormonu tropowego przez kortyzon"
+      ],
+      "explanation": "Gdy hormonu właściwego jest stale za mało, hormon tropowy pobudza namnażanie komórek gruczołu (np. wole); przerost wyrównawczy może też wystąpić po usunięciu części gruczołu.",
+      "sourceExcerpt": "Hipertrofia kompensacyjna (przerost wyrównawczy): gdy stężenie hormonu właściwego jest stale za niskie, komórki produkujące go się namnażają (np. powstaje wole). W bazie: „przerost gruczołu dokrewnego pod wpływem odpowiedniego hormonu tropowego”.",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-12-12-2026-19",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "12-12-2026",
+      "stems": [
+        "Przykładem hipertrofii kompensacyjnej jest:"
+      ],
+      "correct": [
+        "powstanie wola (powiększenie tarczycy)"
+      ],
+      "distractors": [
+        "zanik kory nadnerczy po kortyzonie",
+        "mlekotok przy guzie przysadki",
+        "kurza ślepota",
+        "wyrzut ACTH po odstawieniu leku",
+        "skurcz macicy przy porodzie",
+        "zahamowanie rozwoju umysłowego"
+      ],
+      "explanation": "Wole – namnażanie komórek tarczycy przy stale niskim stężeniu jej hormonów.",
+      "sourceExcerpt": "Gdy stężenie hormonu właściwego ciągle małe to następuje namnażanie komórek do jego produkcji (np. powstanie wola). Zjawisko to nazywamy hipertrofią kompensacyjną.",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-12-12-2026-20",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "12-12-2026",
+      "stems": [
+        "Przewlekłe podawanie hormonu z zewnątrz (np. kortyzonu) hamuje wydzielanie hormonu tropowego i prowadzi do zaniku miejsca produkcji. To:"
+      ],
+      "correct": [
+        "zanik wyrównawczy"
+      ],
+      "distractors": [
+        "hipertrofia kompensacyjna",
+        "zjawisko odbicia",
+        "sprzężenie zwrotne dodatnie",
+        "hiperprolaktynemia",
+        "przerost wyrównawczy",
+        "apoptoza"
+      ],
+      "explanation": "Zanik wyrównawczy – hormon podany z zewnątrz hamuje hormon tropowy; przy przewlekłym podawaniu gruczoł zanika.",
+      "sourceExcerpt": "Zanik wyrównawczy: hormon podawany z zewnątrz (np. kortyzon) hamuje wydzielanie hormonu tropowego; przewlekłe podawanie prowadzi do zaniku miejsca produkcji.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-12-12-2026-21",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "12-12-2026",
+      "stems": [
+        "„Zjawisko odbicia” to:"
+      ],
+      "correct": [
+        "przejściowy wyrzut hormonu nadrzędnego (np. ACTH) po odstawieniu hormonu"
+      ],
+      "distractors": [
+        "zanik gruczołu po długim podawaniu jego hormonu z zewnątrz",
+        "namnażanie komórek gruczołu przy stałym niedoborze hormonu",
+        "trwały spadek wydzielania hormonu tropowego po leczeniu",
+        "wzrost wydzielania mleka po porodzie pod wpływem prolaktyny",
+        "pulsacyjne, nocne wydzielanie hormonu wzrostu przez przysadkę",
+        "hamowanie tyreotropiny przez hormony tarczycy T3 i T4"
+      ],
+      "explanation": "Po zaprzestaniu podawania hormonu dochodzi do przejściowego wyrzutu hormonu nadrzędnego (np. ACTH).",
+      "sourceExcerpt": "Zjawisko odbicia: po odstawieniu hormonu następuje przejściowy wyrzut hormonu nadrzędnego (np. ACTH).",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-12-12-2026-22",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "12-12-2026",
+      "stems": [
+        "Hormony tropowe regulują:"
+      ],
+      "correct": [
+        "wydzielanie hormonów właściwych i wzrost gruczołów obwodowych"
+      ],
+      "distractors": [
+        "wyłącznie wydzielanie liberyn i statyn przez podwzgórze",
+        "tylko wydzielanie hormonów tylnego płata przysadki",
+        "wyłącznie przemianę materii w mięśniach szkieletowych",
+        "tylko pracę układu autonomicznego i rdzenia nadnerczy",
+        "wydzielanie neuroprzekaźników w synapsach chemicznych",
+        "wyłącznie wzrost chrząstki wzrostowej w dzieciństwie"
+      ],
+      "explanation": "Hormony tropowe (nadrzędne) regulują nie tylko wydzielanie hormonów właściwych, ale też wzrost obwodowych gruczołów dokrewnych.",
+      "sourceExcerpt": "Hormony tropowe regulują nie tylko wydzielanie hormonów właściwych, ale też wzrost obwodowych gruczołów dokrewnych.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-12-12-2026-23",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "12-12-2026",
+      "stems": [
+        "Hormon wzrostu (GH) jest wydzielany:"
+      ],
+      "correct": [
+        "pulsacyjnie, najsilniej w nocy"
+      ],
+      "distractors": [
+        "stale, w równym tempie przez całą dobę",
+        "najsilniej rano po przebudzeniu",
+        "tylko w czasie wysiłku",
+        "pulsacyjnie, najsilniej w południe",
+        "przez tylny płat przysadki",
+        "wyłącznie w okresie płodowym"
+      ],
+      "explanation": "GH – przedni płat przysadki, pulsacyjny charakter wydzielania, największe w nocy.",
+      "sourceExcerpt": "Ilustracja (slajd „Hormon wzrostu (GH) – przedni płat przysadki”): Pulsacyjny charakter wydzielania hormonu (największe wydzielanie w nocy).",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-12-12-2026-24",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "12-12-2026",
+      "stems": [
+        "Proces wzrastania hamuje m.in.:"
+      ],
+      "correct": [
+        "przewlekły stres (choroba sieroca)"
+      ],
+      "distractors": [
+        "wysoki poziom hormonów tarczycy",
+        "wysoki poziom hormonów płciowych",
+        "hormon wzrostu działający na chrząstkę",
+        "czynnik IGF-I wytwarzany pod wpływem GH",
+        "nocne, pulsacyjne wydzielanie GH",
+        "somatokrynina z podwzgórza"
+      ],
+      "explanation": "Hormony tarczycy i płciowe pobudzają oś podwzgórze–przysadka i chrząstkę wzrostową; przewlekły stres (choroba sieroca) hamuje ją, a glikokortykosterydy hamują chrząstkę.",
+      "sourceExcerpt": "Ilustracja (slajd „Hormonalna regulacja procesu wzrastania”): przewlekły stres, choroba sieroca – hamowanie podwzgórza–przysadki; hormony tarczycy, hormony płciowe – pobudzanie; glikokortykosterydy i inne inhibitory hamują chrząstkę wzrostową.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-12-12-2026-25",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "12-12-2026",
+      "stems": [
+        "Objawem hiperprolaktynemii (nadmiaru prolaktyny) jest m.in.:"
+      ],
+      "correct": [
+        "mlekotok i brak miesiączek"
+      ],
+      "distractors": [
+        "wole i przyspieszona przemiana materii",
+        "nadmierne wydzielanie testosteronu",
+        "zwiększone libido",
+        "przyspieszony wzrost w dzieciństwie",
+        "kurza ślepota",
+        "nadmierne wydalanie wody"
+      ],
+      "explanation": "Hiperprolaktynemia: mlekotok, brak miesiączek, spadek libido/impotencja, mniej testosteronu i progesteronu, czasem zwiększona pobudliwość nerwowa.",
+      "sourceExcerpt": "Ilustracja (slajd „Prolaktyna i hiperprolaktynemia”): Objawy: mlekotok, brak miesiączek, zmniejszenie libido lub impotencja u mężczyzn, zmniejszone wydzielanie testosteronu u mężczyzn i progesteronu u kobiet.",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-12-12-2026-26",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "12-12-2026",
+      "stems": [
+        "Patologiczną przyczyną nadmiernego wydzielania prolaktyny może być:"
+      ],
+      "correct": [
+        "guz przysadki lub niedoczynność tarczycy"
+      ],
+      "distractors": [
+        "ciąża i drażnienie brodawek sutkowych",
+        "przyjmowanie leków opioidowych",
+        "przewlekły niedobór witaminy A",
+        "intensywny wysiłek fizyczny",
+        "uszkodzenie robaka móżdżku",
+        "nadmiar witaminy D w skórze"
+      ],
+      "explanation": "Pobudzają wydzielanie prolaktyny: fizjologicznie – ciąża, drażnienie brodawek; farmakologicznie – opioidy; patologicznie – guzy przysadki, niedoczynność tarczycy.",
+      "sourceExcerpt": "Ilustracja (slajd „Prolaktyna”): Fizjologiczne: np. ciąża czy drażnienie brodawek sutkowych; Farmakologiczne: np. opioidy; Patologiczne: np. guzy przysadki, niedoczynność tarczycy.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-12-12-2026-27",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "12-12-2026",
+      "stems": [
+        "Gonadotropiną jest:"
+      ],
+      "correct": [
+        "folikulostymulina (FSH)"
+      ],
+      "distractors": [
+        "somatotropina (GH)",
+        "tyreotropina (TSH)",
+        "prolaktyna (PRL)",
+        "oksytocyna z tylnego płata",
+        "melatonina z szyszynki",
+        "wazopresyna (ADH)"
+      ],
+      "explanation": "Gonadotropiny to FSH (folikulostymulina) i LH (hormon luteinizujący).",
+      "sourceExcerpt": "Gonadotropiny - FSH i LH [E: egzamin 04.02.2024, pyt. 21 – „Gonadotropiną jest: folikulostymulina”]",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-12-12-2026-28",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "12-12-2026",
+      "stems": [
+        "U kobiet folikulostymulina (FSH) odpowiada za:"
+      ],
+      "correct": [
+        "wzrost i dojrzewanie pęcherzyków Graafa"
+      ],
+      "distractors": [
+        "pęknięcie pęcherzyka i przekształcenie go w ciałko żółte",
+        "wydzielanie progesteronu przez ciałko żółte",
+        "skurcze mięśniówki macicy przy porodzie",
+        "wypływ mleka przy drażnieniu brodawki",
+        "zwrotne wchłanianie wody w nerkach",
+        "pulsacyjne nocne pobudzanie wzrostu"
+      ],
+      "explanation": "FSH (kobiety): wzrost i dojrzewanie pęcherzyka Graafa, wydzielanie hormonów; LH: pęknięcie pęcherzyka, ciałko żółte, progesteron.",
+      "sourceExcerpt": "FSH (folikulostymulina) – kobiety: wzrost i dojrzewanie pęcherzyka Graafa, wydzielanie hormonów; LH – pęknięcie pęcherzyka, przekształcenie w ciałko żółte, wydzielanie progesteronu.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-12-12-2026-29",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "12-12-2026",
+      "stems": [
+        "U mężczyzn hormon luteinizujący (LH):"
+      ],
+      "correct": [
+        "pobudza jądra do wydzielania testosteronu"
+      ],
+      "distractors": [
+        "przyspiesza spermatogenezę i wzrost kanalików",
+        "hamuje wydzielanie testosteronu",
+        "pobudza wydzielanie progesteronu",
+        "wywołuje mlekotok i spadek libido",
+        "zwiększa wchłanianie wody w nerkach",
+        "hamuje wydzielanie hormonu wzrostu"
+      ],
+      "explanation": "LH (mężczyźni): rozwój tkanki śródmiąższowej (interstycjalnej) jądra – pobudza wydzielanie testosteronu; FSH: wzrost kanalików nasiennych, spermatogeneza.",
+      "sourceExcerpt": "LH (hormon luteinizujący) – mężczyźni: rozwój tkanki śródmiąższowej jądra, pobudza wydzielanie testosteronu; FSH – wzrost kanalików nasiennych, przyspiesza spermatogenezę.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-12-12-2026-30",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "12-12-2026",
+      "stems": [
+        "Hormony tarczycy:"
+      ],
+      "correct": [
+        "pobudzają utlenianie w tkankach i rozpad tłuszczów"
+      ],
+      "distractors": [
+        "hamują wchłanianie glukozy z przewodu pokarmowego",
+        "obniżają tempo przemiany materii",
+        "hamują rozpad tłuszczów do kwasów tłuszczowych",
+        "zmniejszają zużycie glukozy przez komórki",
+        "zwiększają zwrotne wchłanianie wody w nerkach",
+        "wywołują skurcze mięśniówki macicy"
+      ],
+      "explanation": "Hormony tarczycy pobudzają procesy utleniania i rozpad tłuszczów, wzmagają wchłanianie i zużycie glukozy; niedobór w okresie dojrzewania hamuje rozwój umysłowy.",
+      "sourceExcerpt": "Ilustracja (slajd „Hormony tarczycy”): Pobudzają procesy utleniania w tkankach, rozpad tłuszczów do kwasów tłuszczowych i glicerolu, wzmagają wchłanianie glukozy z przewodu pokarmowego i jej zużycie przez komórki.",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-12-12-2026-31",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "12-12-2026",
+      "stems": [
+        "Niedobór hormonów tarczycy w okresie dojrzewania prowadzi do:"
+      ],
+      "correct": [
+        "zahamowania rozwoju umysłowego"
+      ],
+      "distractors": [
+        "przyspieszonego dojrzewania płciowego",
+        "mlekotoku",
+        "kurzej ślepoty",
+        "nadmiernego wzrostu",
+        "przyspieszonej przemiany materii",
+        "przewlekłej bezsenności"
+      ],
+      "explanation": "Niedobór hormonów tarczycy podczas dojrzewania – zahamowanie rozwoju umysłowego.",
+      "sourceExcerpt": "Ilustracja (slajd „Hormony tarczycy”): Niedobór podczas dojrzewania – zahamowanie rozwoju umysłowego.",
+      "difficulty": 1,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    },
+    {
+      "id": "wyklady-biologiczne-podstawy-zachowan-12-12-2026-32",
+      "bookId": "wyklady-biologiczne-podstawy-zachowan",
+      "chapterId": "12-12-2026",
+      "stems": [
+        "Melatonina wydzielana przez szyszynkę pobudza wydzielanie:"
+      ],
+      "correct": [
+        "prolaktyny"
+      ],
+      "distractors": [
+        "gonadotropin",
+        "T3 i T4",
+        "FSH",
+        "LH",
+        "tyroksyny",
+        "trójjodotyroniny"
+      ],
+      "explanation": "Melatonina („hormon snu”) reguluje zegary organizmu: hamuje gonadotropiny oraz T3 i T4, pobudza prolaktynę; działa też przez receptory związane z białkiem G.",
+      "sourceExcerpt": "Ilustracja (slajd „Szyszynka”): Melatonina – „hormon snu” (szyszynka wydziela także serotoninę). Reguluje wydzielanie hormonów: gonadotropin (–), T3, T4 (–), prolaktyny (+).",
+      "difficulty": 2,
+      "status": "ok",
+      "tags": [
+        "Egzamin z Biologicznych Podstaw Zachowań"
+      ]
+    }
+  ]
+}

@@ -535,42 +535,48 @@
         {
           "id": "organizacja-ludzkiego-ciala",
           "title": "Organizacja ludzkiego ciała",
-          "questionCount": 16,
+          "questionCount": 18,
           "cheatsheet": true
         },
         {
           "id": "pobudliwosc",
           "title": "Pobudliwość",
-          "questionCount": 66,
+          "questionCount": 75,
           "imageCount": 12,
           "cheatsheet": true
         },
         {
           "id": "uklad-ruchu-i-fizjologia-miesni",
           "title": "Układ ruchu i fizjologia mięśni",
-          "questionCount": 27,
+          "questionCount": 35,
           "imageCount": 2,
           "cheatsheet": true
         },
         {
           "id": "uklad-nerwowy",
           "title": "Układ nerwowy",
-          "questionCount": 95,
+          "questionCount": 108,
           "imageCount": 23,
           "cheatsheet": true
         },
         {
           "id": "uklad-nerwowy-cz-2",
           "title": "Układ nerwowy (cz. 2)",
-          "questionCount": 53,
+          "questionCount": 69,
           "imageCount": 23,
           "cheatsheet": true
         },
         {
           "id": "29-11-2026",
           "title": "29.11.2026",
-          "questionCount": 59,
+          "questionCount": 79,
           "imageCount": 26,
+          "cheatsheet": true
+        },
+        {
+          "id": "12-12-2026",
+          "title": "12.12.2026",
+          "questionCount": 32,
           "cheatsheet": true
         }
       ]
@@ -695,7 +701,7 @@
       "id": "egzamin-z-biologicznych-podstaw-zachowan",
       "title": "Egzamin z Biologicznych Podstaw Zachowań",
       "tag": "Egzamin z Biologicznych Podstaw Zachowań",
-      "questionCount": 293,
+      "questionCount": 361,
       "sources": [
         {
           "bookId": "fiszki-profesora",
@@ -739,14 +745,19 @@
         },
         {
           "bookId": "wyklady-biologiczne-podstawy-zachowan",
+          "chapterId": "12-12-2026",
+          "questionCount": 32
+        },
+        {
+          "bookId": "wyklady-biologiczne-podstawy-zachowan",
           "chapterId": "29-11-2026",
-          "questionCount": 59,
+          "questionCount": 79,
           "imageCount": 26
         },
         {
           "bookId": "wyklady-biologiczne-podstawy-zachowan",
           "chapterId": "uklad-nerwowy-cz-2",
-          "questionCount": 53,
+          "questionCount": 69,
           "imageCount": 23
         }
       ],
